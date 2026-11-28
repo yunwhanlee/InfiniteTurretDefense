@@ -1,4 +1,3 @@
-using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -14,7 +13,16 @@ public struct EnemyStat
 
 public class StageManager : MonoBehaviour
 {
-    const int STAGE_LOOP_MAX = 10; // 스테이지 일반, 엘리트, 보스 패턴 순환 MAX
+    public enum WAVE_STATE
+    {
+        NORMAL,     // 1 ~ 9웨이브 진행 중 (1분마다 자동 웨이브 증가)
+        BOSS_FIGHT  // 10웨이브 보스전 진행 중 (제한시간 5분, 잡몹 스폰 중지)
+    }
+
+    public const int MAX_WAVE = 10;             // 1스테이지당 웨이브 수 (1~9 일반/엘리트, 10 보스)
+    const float WAVE_DURATION = 60f;            // 1웨이브 = 1분(60초)
+    const float STAT_UPDATE_INTERVAL = 10f;     // 적 스탯 보간 갱신 주기(초)
+    const float BOSS_TIME_LIMIT = 300f;         // 보스 제한시간 5분(300초)
 
     [Header("UI Component")]
     public TextMeshProUGUI stageTxt;
@@ -26,190 +34,349 @@ public class StageManager : MonoBehaviour
     [Header("스테이지1. 보스 스프라이트 에셋")]
     public SpriteLibraryAsset[] stage1_BossSprLibAstArr;
 
-    [Header("Value")]
+    [Header("현재 진행 상태")]
     public MAP_TYPE mapType;
-    public int stage; // 스테이지 = 분
-    public int prevStageLoopIdx; // 이전 스테이지 순환 인덱스
-    public int curStageLoopIdx; // 0~9까지의 스테이지 순환 인덱스
-    private Dictionary<int, int> hpCache = new Dictionary<int, int>(); // 거듭 제곱 체력을 저장할 캐시 딕셔너리
-    private int startStage;
-    private float time;
+    public int stage = 1;                       // 큰 스테이지 (= 테마 단위: 1, 2, 3...)
+    public int wave = 1;                        // 스테이지 내 웨이브 (1 ~ 10)
+    [SerializeField] WAVE_STATE waveState;
+    public WAVE_STATE WaveState => waveState;
+
+    /// <summary> 누적 웨이브 번호 (1-1 = 1, 1-10 = 10, 2-1 = 11 ...) — 밸런스 수식용 </summary>
+    public int TotalWave => (stage - 1) * MAX_WAVE + wave;
+
+    /// <summary> 일반 잡몹 스폰 가능 여부 (보스전 중에는 false) </summary>
+    public bool CanSpawnNormalMonster => waveState != WAVE_STATE.BOSS_FIGHT;
 
     [Header("적 스테이지 밸런스 변수")]
     [SerializeField] EnemyStat normal; public EnemyStat Normal => normal;
     [SerializeField] EnemyStat elite; public EnemyStat Elite => elite;
     [SerializeField] EnemyStat boss; public EnemyStat Boss => boss;
 
+    // 내부 타이머 & 캐시
+    float waveTime = 0f;
+    float statUpdateTimer = 0f;
+    float bossRemainTime = 0f;
+    int lastDisplayedSec = -1;
+    readonly Dictionary<int, int> hpCache = new Dictionary<int, int>();
+
 #region 적 HP
-    const int DEF_HP = 3; // 기본 적 HP
-    public const float ELITE_INC_HP_RATE = 5; // 엘리트 체력 증가 배율
-    public const float BOSS_INC_HP_RATE = 20; // 보스 체력 증가 배율
-    const float MIN_HP_RATE = 1.04f; // 스테이지당 HP 증가율 최소값
-    public const float INC_HP_RATE = 1.5f; // 스테이지당 HP 증가량
-    public const float HP_DECAY = 0.005f; // 스테이지당 HP 배율 감소폭
+    const int DEF_HP = 3;                       // 기본 적 HP
+    public const float ELITE_INC_HP_RATE = 5f;  // 엘리트 체력 배율
+    public const float BOSS_INC_HP_RATE = 20f;  // 보스 체력 배율
+    const float MIN_HP_RATE = 1.04f;            // 웨이브당 HP 증가율 최소값
+    public const float INC_HP_RATE = 1.5f;      // 웨이브당 HP 증가량
+    public const float HP_DECAY = 0.005f;       // 웨이브당 HP 배율 감소폭
 #endregion
 #region 적 공격력
-    const int DEF_DMG = 1; // 기본 적 공격력
+    const int DEF_DMG = 1;                      // 기본 적 공격력
     public const float ELITE_INC_DMG_RATE = 1.75f;
     const float BOSS_INC_DMG_RATE = 3.5f;
-    public const int INC_DMG_VAL = 2; // 공격력 증가량 (정수)
+    public const int INC_DMG_VAL = 2;           // 공격력 증가량 (정수)
 #endregion
-#region 적 처지시 획득 골드량
-    const int DEFCOIN = 1; // 기본 코인
-    const float ELITE_INC_COIN_RATE = 2.0f; // 엘리트 몬스터 코인 획득 배율
-    const float BOSS_INC_COIN_RATE = 4.0f; // 보스 코인 획득 배율
-    const float COIN_MULT = 2.0f; // 코인 배율
-    const float STAGE_RATE = 0.01f; // 스테이지당 추가 코인 증가량
+#region 적 처치시 획득 골드량
+    const int DEF_COIN = 1;                     // 기본 코인
+    const float ELITE_INC_COIN_RATE = 2.0f;     // 엘리트 코인 배율
+    const float BOSS_INC_COIN_RATE = 4.0f;      // 보스 코인 배율
+    const float COIN_MULT = 2.0f;               // 코인 배율
+    const float WAVE_COIN_RATE = 0.01f;         // 누적 웨이브당 추가 코인 증가량
 #endregion
 
     void Start()
     {
-        stage = DB._.stage;
-        startStage = stage;
-        prevStageLoopIdx = stage % STAGE_LOOP_MAX;
-        curStageLoopIdx = prevStageLoopIdx;
-        mapType = (MAP_TYPE)(stage / (int)MAP_TYPE.MAX);
-
-        time = 0;
-        Time.timeScale = 1;
-
-        stageTxt.text = $"{mapType} : 스테이지 {stage}";
-
-        // 스테이지 타미어 시작
-        StartCoroutine(CoTimer());
+        Time.timeScale = 1f;
+        int stage = Mathf.Max(1, DB._.stage);
+        EnterStage(stage, 1);
     }
 
-#region FUNC
-    /// <summary>
-    /// 타이머 코루틴
-    /// </summary>
-    IEnumerator CoTimer()
+    void Update()
     {
-        while (true)
+        //! TEST
+        if(Input.GetKeyDown(KeyCode.Space))
         {
-            if(GM._.tower.State != Tower.STATE.DEAD)
-            {
-                // 현재 분과 초 먼저 계산
-                int minute = Mathf.FloorToInt(time / 60f); // 순수하게 경과한 '분'
-                int sec = (int)time % 60;
+            Time.timeScale = Time.timeScale == 1? 5 : 1;
+        }
 
-                // 스테이지는 베이스 스테이지(startStage) + 경과한 분(passedMinute)으로 동기화
-                stage = startStage + minute;
-                prevStageLoopIdx = stage % STAGE_LOOP_MAX;
+        if (GM._.tower.State == Tower.STATE.DEAD)
+            return;
 
-                // 다음 스테이지로 갱신될 때
-                if(prevStageLoopIdx != curStageLoopIdx)
-                {
-                    curStageLoopIdx = prevStageLoopIdx;
+        switch (waveState)
+        {
+            case WAVE_STATE.NORMAL:
+                TickNormalWave(Time.deltaTime);
+                break;
 
-                    switch (curStageLoopIdx)
-                    {
-                        case 2: case 4: case 6: case 8:
-                            Debug.Log($"{curStageLoopIdx} => 적 소환 : 엘리트 몬스터");
-                            // TODO
-                            break;
-                        case 0: // 10, 20, 30 스테이지는 나머지가 무조건 0
-                            Debug.Log($"{curStageLoopIdx} => 적 소환 : 보스");
-                            // TODO
-                            break;
-                        default:
-                            break;
-                    }
-                }
+            case WAVE_STATE.BOSS_FIGHT:
+                TickBossWave(Time.deltaTime);
+                break;
+        }
+    }
 
-                // 맵 타입 캐스팅 시 범위 초과 방지 (순환 구조)
-                mapType = (MAP_TYPE)(stage % (int)MAP_TYPE.MAX);
-                stageTxt.text = $"{mapType} : 스테이지 {stage}";
+#region STAGE / WAVE FLOW
+    /// <summary>
+    /// 특정 스테이지-웨이브로 진입 (시작 / 다음 스테이지 / 게임오버 재시작 공용)
+    /// </summary>
+    public void EnterStage(int targetStage, int targetWave)
+    {
+        stage = Mathf.Max(1, targetStage);
+        wave = Mathf.Clamp(targetWave, 1, MAX_WAVE);
 
-                // 진행도 계산 (10초마다 0.2씩 증가)
-                float progressPer = sec / 10 * 0.2f;
+        // 스테이지 1개 = 테마 1개 순환 (1:FIELD, 2:FOREST, ... 9:FIELD)
+        mapType = (MAP_TYPE)((stage - 1) % (int)MAP_TYPE.MAX);
 
-                // 적 HP
-                float curStageHp = GetStageHp(stage);
-                float nextStageHp = GetStageHp(stage + 1);
-                normal.hp = Mathf.RoundToInt((float)(curStageHp + (nextStageHp - curStageHp) * progressPer));
-                elite.hp = Mathf.RoundToInt(normal.hp * ELITE_INC_HP_RATE);
-                boss.hp = Mathf.RoundToInt(normal.hp * BOSS_INC_HP_RATE);
-                Debug.Log($"적 HP= {curStageHp} + ({nextStageHp} - {curStageHp}) * {progressPer} = {normal.hp}");
+        waveTime = 0f;
+        statUpdateTimer = 0f;
+        lastDisplayedSec = -1;
+        waveState = (wave >= MAX_WAVE) ? WAVE_STATE.BOSS_FIGHT : WAVE_STATE.NORMAL;
 
-                // 적 공격력
-                int curStageDmg = DEF_DMG + (stage - 1) * INC_DMG_VAL; // 현재 스테이지 공격력
-                int nextStageDmg = DEF_DMG + stage * INC_DMG_VAL; // 다음 스테이지 공격력
-                normal.dmg = Mathf.RoundToInt((float)(curStageDmg + (nextStageDmg - curStageDmg) * progressPer));
-                elite.dmg = Mathf.RoundToInt(normal.dmg * ELITE_INC_DMG_RATE);
-                boss.dmg = Mathf.RoundToInt(normal.dmg * BOSS_INC_DMG_RATE);
-                Debug.Log($"적 공격력= {curStageDmg} + ({nextStageDmg} - {curStageDmg}) * {progressPer} = {normal.dmg}");
+        OnWaveEntered();
+    }
 
-                // 일반 적 코인 획득량
-                normal.coin = GetStageCoin(normal.hp, ENEMY_TYPE.NORMAL);
-                elite.coin = GetStageCoin(normal.hp, ENEMY_TYPE.ELITE);
-                boss.coin = GetStageCoin(normal.hp, ENEMY_TYPE.BOSS);
+    /// <summary>
+    /// 일반 웨이브(1~9) 타이머 진행
+    /// </summary>
+    void TickNormalWave(float dt)
+    {
+        waveTime += dt;
+        statUpdateTimer += dt;
 
-                // UI
-                UI._.timeTxt.text = $"{minute + startStage} : {sec}";
-                UI._.EnemyHpTxt.text = $"체력 : {normal.hp}";
-                UI._.EnemyDmgTxt.text = $"데미지 : {normal.dmg}";
+        // 10초마다 웨이브 내 적 스탯 부드럽게 보간 갱신
+        if (statUpdateTimer >= STAT_UPDATE_INTERVAL)
+        {
+            statUpdateTimer -= STAT_UPDATE_INTERVAL;
+            UpdateEnemyStats(Mathf.Clamp01(waveTime / WAVE_DURATION));
+        }
 
-                yield return WFS_10; // 10초마다 갱신
-                time += 10;
-            }
-            else
-            {
-                yield return null;
-            }
+        // 1초마다 시간/진행도 UI 갱신
+        int curSec = Mathf.FloorToInt(waveTime);
+        if (curSec != lastDisplayedSec)
+        {
+            lastDisplayedSec = curSec;
+            UpdateTimeAndProgressUI();
+        }
+
+        // 1분(60초) 경과 시 다음 웨이브로 이동
+        if (waveTime >= WAVE_DURATION)
+        {
+            AdvanceWave();
         }
     }
 
     /// <summary>
-    /// 기획표와 일치하는 스테이지별 HP 누적 계산 함수
+    /// 다음 웨이브로 진행 (1-1 → 1-2 → ... → 1-10)
     /// </summary>
-    private int GetStageHp(int targetStage)
+    void AdvanceWave()
     {
-        // 1. 초기 1스테이지 기본값 세팅
-        if (hpCache.Count == 0) 
+        wave = Mathf.Min(wave + 1, MAX_WAVE);
+        waveTime = 0f;
+        statUpdateTimer = 0f;
+        lastDisplayedSec = -1;
+
+        if (wave >= MAX_WAVE)
+        {
+            waveState = WAVE_STATE.BOSS_FIGHT;
+        }
+
+        OnWaveEntered();
+    }
+
+    /// <summary>
+    /// 웨이브 진입 시 이벤트 처리 (스탯/UI 먼저 갱신 후 엘리트/보스 트리거)
+    /// </summary>
+    void OnWaveEntered()
+    {
+        if (wave >= MAX_WAVE)
+        {
+            bossRemainTime = BOSS_TIME_LIMIT;
+        }
+
+        stageTxt.text = $"{mapType} : {stage}-{wave}";
+        UpdateEnemyStats(0f);
+        UpdateTimeAndProgressUI();
+
+        switch (wave)
+        {
+            case >= 2 and < MAX_WAVE:
+                Debug.Log($"[{stage}-{wave}] 엘리트 몬스터 소환!");
+                GM._.emm.SpawnElite();
+                break;
+
+            case MAX_WAVE:
+                Debug.Log($"[{stage}-{wave}] 보스전 자동 시작! (제한시간 5분)");
+                GM._.emm.SpawnBoss();
+                break;
+        }
+    }
+
+    /// <summary>
+    /// 보스전 제한시간(5분) 카운트다운
+    /// </summary>
+    void TickBossWave(float dt)
+    {
+        bossRemainTime -= dt;
+
+        int remainSec = Mathf.CeilToInt(Mathf.Max(0f, bossRemainTime));
+        if (remainSec != lastDisplayedSec)
+        {
+            lastDisplayedSec = remainSec;
+            UpdateTimeAndProgressUI();
+        }
+
+        if (bossRemainTime <= 0f)
+        {
+            OnBossFail();
+        }
+    }
+
+    /// <summary>
+    /// 보스 격파 시 호출 → 다음 스테이지 1웨이브(예: 1-10 → 2-1)로 이동
+    /// </summary>
+    public void OnBossClear()
+    {
+        int nextStage = stage + 1;
+        DB._.stage = nextStage;
+
+        Debug.Log($"[{stage} 스테이지 보스 클리어!] → {nextStage}-1 진입");
+        EnterStage(nextStage, 1);
+    }
+
+    /// <summary>
+    /// 보스전 실패(시간 초과) 시 호출 → 9웨이브로 1웨이브 후퇴 (파밍 후 자동 재도전 루프)
+    /// </summary>
+    public void OnBossFail()
+    {
+        Debug.Log($"[{stage}-{wave}] 보스전 시간 초과! {stage}-{MAX_WAVE - 1}로 후퇴");
+        GM._.emm.ClearBoss();
+        EnterStage(stage, MAX_WAVE - 1);
+    }
+
+    /// <summary>
+    /// 게임오버 시 재시작 (일반 웨이브는 현재 웨이브 처음부터, 보스 웨이브는 9웨이브로 후퇴)
+    /// </summary>
+    public void RestartCurrentWave()
+    {
+        if (wave >= MAX_WAVE)
+        {
+            GM._.emm.ClearBoss();
+            EnterStage(stage, MAX_WAVE - 1);
+        }
+        else
+        {
+            EnterStage(stage, wave);
+        }
+    }
+#endregion
+
+#region UI
+    /// <summary>
+    /// 시간 텍스트 및 스테이지 진행도 슬라이더 갱신
+    /// </summary>
+    void UpdateTimeAndProgressUI()
+    {
+        if (waveState == WAVE_STATE.BOSS_FIGHT)
+        {
+            int remain = Mathf.CeilToInt(Mathf.Max(0f, bossRemainTime));
+            int min = remain / 60;
+            int sec = remain % 60;
+            UI._.timeTxt.text = $"{min:D2} : {sec:D2}";
+        }
+        else
+        {
+            int min = wave - 1;
+            int sec = Mathf.FloorToInt(waveTime) % 60;
+            UI._.timeTxt.text = $"{min:D2} : {sec:D2}";
+        }
+
+        // 진행도 슬라이더 (1-1 시작 = 0.0 ~ 1-10 보스 도달 = 1.0)
+        if (progressSlider != null)
+        {
+            float progress = (wave >= MAX_WAVE)
+                ? 1f
+                : ((wave - 1) + Mathf.Clamp01(waveTime / WAVE_DURATION)) / (MAX_WAVE - 1);
+            progressSlider.value = progress;
+        }
+    }
+#endregion
+
+#region STAT CALC
+    /// <summary>
+    /// 현재 누적 웨이브(TotalWave) 기준 적 스탯 갱신
+    /// </summary>
+    void UpdateEnemyStats(float waveProgress)
+    {
+        int curTotalWave = TotalWave;
+        // 보스 웨이브(10)에서는 다음 스테이지 스탯으로 넘어가지 않고 고정
+        float lerpT = (wave >= MAX_WAVE) ? 0f : Mathf.Clamp01(waveProgress);
+
+        // 적 HP
+        float curWaveHp = GetWaveHp(curTotalWave);
+        float nextWaveHp = GetWaveHp(curTotalWave + 1);
+        normal.hp = Mathf.RoundToInt(Mathf.Lerp(curWaveHp, nextWaveHp, lerpT));
+        elite.hp = Mathf.RoundToInt(normal.hp * ELITE_INC_HP_RATE);
+        boss.hp = Mathf.RoundToInt(normal.hp * BOSS_INC_HP_RATE);
+
+        // 적 공격력
+        int curWaveDmg = DEF_DMG + (curTotalWave - 1) * INC_DMG_VAL;
+        int nextWaveDmg = DEF_DMG + curTotalWave * INC_DMG_VAL;
+        normal.dmg = Mathf.RoundToInt(Mathf.Lerp(curWaveDmg, nextWaveDmg, lerpT));
+        elite.dmg = Mathf.RoundToInt(normal.dmg * ELITE_INC_DMG_RATE);
+        boss.dmg = Mathf.RoundToInt(normal.dmg * BOSS_INC_DMG_RATE);
+
+        // 적 처치 시 코인 획득량
+        normal.coin = GetWaveCoin(normal.hp, ENEMY_TYPE.NORMAL);
+        elite.coin = GetWaveCoin(normal.hp, ENEMY_TYPE.ELITE);
+        boss.coin = GetWaveCoin(normal.hp, ENEMY_TYPE.BOSS);
+
+        // 스탯 UI 갱신
+        UI._.EnemyHpTxt.text = $"체력 : {normal.hp}";
+        UI._.EnemyDmgTxt.text = $"데미지 : {normal.dmg}";
+    }
+
+    /// <summary>
+    /// 기획표와 일치하는 누적 웨이브별 HP 계산 함수
+    /// </summary>
+    int GetWaveHp(int targetTotalWave)
+    {
+        if (hpCache.Count == 0)
             hpCache[1] = DEF_HP;
 
-        // 2. 이미 계산해서 저장해둔 스테이지면 for문 없이 딕셔너리에서 즉시 반환 (연산 비용 0)
-        if (hpCache.ContainsKey(targetStage)) 
-            return hpCache[targetStage];
+        if (hpCache.ContainsKey(targetTotalWave))
+            return hpCache[targetTotalWave];
 
-        // 3. 캐시에 없는 스테이지라면, '가장 마지막으로 저장된 스테이지'부터 이어서 계산
-        int lastCachedStage = hpCache.Count;
-        int hp = hpCache[lastCachedStage];
+        int lastCachedWave = hpCache.Count;
+        int hp = hpCache[lastCachedWave];
 
-        for (int i = lastCachedStage; i < targetStage; i++)
+        for (int i = lastCachedWave; i < targetTotalWave; i++)
         {
             float rate = CalcIncHpRate(i);
             hp = Mathf.RoundToInt(hp * rate);
-
-            // 지나가는 모든 스테이지의 정수 HP 수치를 전부 딕셔너리에 저장
             hpCache[i + 1] = hp;
         }
 
-        return hpCache[targetStage];
+        return hpCache[targetTotalWave];
     }
 
     /// <summary>
     /// HP 증가 배율 계산
     /// </summary>
-    private float CalcIncHpRate(int stage) => Mathf.Max(MIN_HP_RATE, INC_HP_RATE - (stage - 1) * HP_DECAY);
+    float CalcIncHpRate(int totalWave) => Mathf.Max(MIN_HP_RATE, INC_HP_RATE - (totalWave - 1) * HP_DECAY);
 
     /// <summary>
-    /// 적 처치시 획득 골드량
+    /// 적 처치 시 획득 골드량
     /// </summary>
-    private int GetStageCoin(int hp, ENEMY_TYPE enemyType)
+    int GetWaveCoin(int normalHp, ENEMY_TYPE enemyType)
     {
-        int eliteHp = Mathf.RoundToInt(hp * ELITE_INC_HP_RATE);
-        int bossHp = Mathf.RoundToInt(hp * BOSS_INC_HP_RATE);
+        int eliteHp = Mathf.RoundToInt(normalHp * ELITE_INC_HP_RATE);
+        int bossHp = Mathf.RoundToInt(normalHp * BOSS_INC_HP_RATE);
 
-        // 타입에 따른 HP 증가률
-        float resultHp = enemyType == ENEMY_TYPE.NORMAL? hp : enemyType == ENEMY_TYPE.ELITE? eliteHp : bossHp;
-        // 타입에 따른 추가 곱연산 변수
-        float extraMulti = enemyType == ENEMY_TYPE.NORMAL? 1 : enemyType == ENEMY_TYPE.ELITE? ELITE_INC_COIN_RATE : BOSS_INC_COIN_RATE;
-        // 코인 획득량 계산
-        int coin = DEFCOIN + Mathf.RoundToInt(Mathf.Sqrt(resultHp) * COIN_MULT * (1 + (stage-1) * STAGE_RATE));
+        float resultHp = enemyType == ENEMY_TYPE.NORMAL ? normalHp
+                       : enemyType == ENEMY_TYPE.ELITE ? eliteHp
+                       : bossHp;
 
-        // 최종 결과 계산
+        float extraMulti = enemyType == ENEMY_TYPE.NORMAL ? 1f
+                         : enemyType == ENEMY_TYPE.ELITE ? ELITE_INC_COIN_RATE
+                         : BOSS_INC_COIN_RATE;
+
+        int coin = DEF_COIN + Mathf.RoundToInt(Mathf.Sqrt(resultHp) * COIN_MULT * (1f + (TotalWave - 1) * WAVE_COIN_RATE));
         return Mathf.RoundToInt(coin * extraMulti);
     }
 #endregion

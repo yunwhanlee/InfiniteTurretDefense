@@ -1,23 +1,19 @@
 using System.Collections.Generic;
-using System.Net.WebSockets;
 using UnityEngine;
 using UnityEngine.Pool;
+using UnityEngine.U2D.Animation;
 
 public class EnemyManager : MonoBehaviour
 {
     // 오브젝트 풀링
     public Transform enemyGroupTf;
-    IObjectPool<Enemy> pool;    public IObjectPool<Enemy> Pool {get => pool;}
+    IObjectPool<Enemy> pool;    public IObjectPool<Enemy> Pool { get => pool; }
 
-    const int ELITE_SPAN = 20; // 엘리트몬스터 소환주기
-    const int BOSS_SPAN = ELITE_SPAN * 10; // 엘리트몬스터 소환주기
-
-    [SerializeField] float span = 1; // 일반몬스터 소환주기
-    [SerializeField] float totalTime;
+    [SerializeField] float span = 1f;       // 일반 몬스터 소환주기
     [SerializeField] float time;
-    [SerializeField] float eliteTime;
-    [SerializeField] float spawnRadius; // 몬스터 생성 원 크기
-    [SerializeField] Enemy enemyPref; // 몬스터 프리팹
+    [SerializeField] float spawnRadius;     // 몬스터 생성 원 크기
+    [SerializeField] Enemy enemyPref;       // 몬스터 프리팹
+
     [SerializeField] int killCnt;   public int KillCnt
     {
         get => killCnt;
@@ -36,15 +32,16 @@ public class EnemyManager : MonoBehaviour
     }
 
     StageManager stm;
+    Enemy curBoss; // 현재 보스전 중인 보스 참조
+
+    void Awake()
+    {
+        pool = new ObjectPool<Enemy>(Create, OnGet, OnRelease, OnDelete, maxSize: 100);
+    }
 
     void Start()
     {
-        const int OFFSET_SEC = 15;
-
         stm = GM._.stm;
-        pool = new ObjectPool<Enemy>(Create, OnGet, OnRelease, OnDelete, maxSize: 20);
-
-        totalTime = 0 - OFFSET_SEC;
         time = span;
 
         KillCnt = 0;
@@ -53,55 +50,20 @@ public class EnemyManager : MonoBehaviour
 
     void Update()
     {
-        var stm = GM._.stm;
+        if (GM._.tower.State == Tower.STATE.DEAD)
+            return;
 
-        float deltaTime = Time.deltaTime;
-        totalTime += deltaTime;
-        time += deltaTime;
-        eliteTime += deltaTime;
+        // 보스전 중에는 일반 잡몹 스폰 중지
+        if (!stm.CanSpawnNormalMonster)
+            return;
+
+        time += Time.deltaTime;
 
         // 일반 몬스터 소환
-        if(time > span)
+        if (time > span)
         {
-            time = 0;
-
-            // 적 생성
-            EnemyStat normal = stm.Normal;
-            Enemy enemy = SpawnEnemy(normal.hp, normal.dmg, normal.coin);
-            enemy.moveSpeed = 1;
-            enemy.transform.localScale = new Vector3(1,1,1);
-            enemy.SetSprLibAst(stm.stage1_MonsterSprLibAstArr);
-
-            // 카운트 증가
-            EnemyCnt++;
-
-            // (이벤트 구독) 죽었을시 오브젝트풀링 회수 
-            enemy.OnDeadEvent = (enemy) => {
-                pool.Release(enemy);
-            };
-        }
-        // 엘리트 몬스터 소환
-        else if(eliteTime > ELITE_SPAN)
-        {
-            Debug.Log("엘리트 몬스터 소환");
-            eliteTime = 0;
-            time = 0; // 몬스터 소환도 한 주기 안되도록
-
-            // 적 체력 및 공격력 업데이트
-            EnemyStat elite = stm.Elite;
-            Enemy enemy = SpawnEnemy(elite.hp, elite.dmg, elite.coin);
-            enemy.moveSpeed = 0.5f;
-            enemy.transform.localScale = new Vector3(3,3,3);
-            enemy.SetSprLibAst(stm.stage1_BossSprLibAstArr);
-
-            // (이벤트 구독) 죽었을시 오브젝트풀링 회수 
-            enemy.OnDeadEvent = (enemy) => {
-                pool.Release(enemy);
-            };
-        }
-        else
-        {
-            //TODO BOSS
+            time = 0f;
+            SpawnNormal();
         }
     }
 
@@ -118,18 +80,85 @@ public class EnemyManager : MonoBehaviour
         enemy.gameObject.SetActive(false);
     }
 
-    void OnDelete(Enemy enemy) => Destroy(enemy);
+    void OnDelete(Enemy enemy)
+    {
+        if (enemy != null)
+            Destroy(enemy.gameObject);
+    }
 
-    public Enemy SpawnEnemy(int maxHp, int dmg, int coin)
+    /// <summary>
+    /// 공통 적 생성 (moveSpeed는 Init 전에 적용해 originMoveSpeed가 정상 저장되도록 함)
+    /// </summary>
+    public Enemy SpawnEnemy(int maxHp, int dmg, int coin, float moveSpeed, float scale, SpriteLibraryAsset[] sprLibAstArr)
     {
         Enemy enemy = pool.Get();
         enemy.transform.position = GetRandomCirclePosition(spawnRadius);
+        enemy.transform.localScale = Vector3.one * scale;
+        enemy.moveSpeed = moveSpeed;
+        enemy.SetSprLibAst(sprLibAstArr);
         enemy.Init(maxHp, dmg, coin);
 
+        EnemyCnt++;
         return enemy;
     }
-    #endregion
-    #region FUNC
+#endregion
+
+#region SPAWN
+    /// <summary> 일반 몬스터 소환 </summary>
+    void SpawnNormal()
+    {
+        var curStm = GM._.stm;
+        EnemyStat normal = curStm.Normal;
+        Enemy enemy = SpawnEnemy(normal.hp, normal.dmg, normal.coin, moveSpeed: 1f, scale: 1f, curStm.stage1_MonsterSprLibAstArr);
+        enemy.OnDeadEvent = (e) => pool.Release(e);
+    }
+
+    /// <summary> 엘리트 몬스터 소환 (StageManager 2, 4, 6, 8웨이브 진입 시 호출) </summary>
+    public void SpawnElite()
+    {
+        Debug.Log("엘리트 몬스터 소환");
+        var curStm = GM._.stm;
+        EnemyStat elite = curStm.Elite;
+        Enemy enemy = SpawnEnemy(elite.hp, elite.dmg, elite.coin, moveSpeed: 0.5f, scale: 3f, curStm.stage1_BossSprLibAstArr);
+        enemy.OnDeadEvent = (e) => pool.Release(e);
+    }
+
+    /// <summary> 보스 몬스터 소환 (StageManager 보스전 시작 시 호출) </summary>
+    public void SpawnBoss()
+    {
+        Debug.Log("보스 몬스터 소환");
+        var curStm = GM._.stm;
+        EnemyStat boss = curStm.Boss;
+        curBoss = SpawnEnemy(boss.hp, boss.dmg, boss.coin, moveSpeed: 0.4f, scale: 4f, curStm.stage1_BossSprLibAstArr);
+        curBoss.OnDeadEvent = (e) =>
+        {
+            if (curBoss == e)
+                curBoss = null;
+
+            pool.Release(e);
+            GM._.stm.OnBossClear(); // 보스 격파 → 다음 스테이지(예: 2-1)로 이동
+        };
+    }
+
+    /// <summary> 보스전 시간 초과 시 보스 오브젝트 정리 </summary>
+    public void ClearBoss()
+    {
+        if (curBoss == null)
+            return;
+
+        Enemy bossToClear = curBoss;
+        curBoss = null;
+
+        if (bossToClear.IsAlive)
+        {
+            EnemyCnt = Mathf.Max(0, EnemyCnt - 1);
+            bossToClear.OnDeadEvent = null;
+            pool.Release(bossToClear);
+        }
+    }
+#endregion
+
+#region FUNC
     Vector3 GetRandomCirclePosition(float radius)
     {
         float angle = Random.Range(0f, 360f);
@@ -165,8 +194,10 @@ public class EnemyManager : MonoBehaviour
         return enemyList;
     }
 #endregion
+
 #region GIZMOS
-    void OnDrawGizmosSelected() {
+    void OnDrawGizmosSelected()
+    {
         const int SEGMENTS = 64;
         Gizmos.color = Color.green;
         Vector2 prev = new Vector2(spawnRadius, 0f);
