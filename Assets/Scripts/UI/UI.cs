@@ -1,3 +1,5 @@
+using System.Collections;
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -30,6 +32,11 @@ public class UI : MonoBehaviour
     public TextMeshProUGUI towerArmorTxt;
     public TextMeshProUGUI towerSheildTxt;
 
+    //* 게임오버 팝업
+    public GameObject gameoverPopUp;
+    public TextMeshProUGUI restartTxt;
+    private Coroutine waitRestartTimerCorId;
+
     //* 외부 컴포넌트
     [HideInInspector] public TowerUpgradeUIManager towerUpgUI; // 타워 업그레이드 UI 매니저
     [HideInInspector] public CharaUpgradeUIManager charaUpgUI; // 캐릭터 업그레이드 UI 매니저
@@ -45,8 +52,17 @@ public class UI : MonoBehaviour
 
     void Start()
     {
+        gameoverPopUp.SetActive(false);
         menuPanel.SetActive(false);
         towerSheildSlider.gameObject.SetActive(false);
+    }
+
+    void Update() {
+        //# 단축키
+        if(Input.GetKeyDown(KeyCode.Space))
+        {
+            Time.timeScale = Time.timeScale == 1? 5 : 1;
+        }
     }
 
 #region EVENT
@@ -67,6 +83,19 @@ public class UI : MonoBehaviour
     public void OnClickCollectionBtn()
     {
         charaCltUI.ShowPanel();
+    }
+    public void OnClickGameoverPopUpScreen()
+    {
+        // 실행 중인 5초 자동 재시작 타이머 중단!
+        if (waitRestartTimerCorId != null)
+        {
+            StopCoroutine(waitRestartTimerCorId);
+            waitRestartTimerCorId = null;
+        }
+
+        // 게임오버 팝업 스크린 클릭시 즉시 재시작
+        GM._.emm.ClearAllEnemies();
+        ResetData();
     }
 #endregion
 #region FUNC
@@ -106,6 +135,57 @@ public class UI : MonoBehaviour
     public void SetTowerArmorTxt(int armor)
     {
         towerArmorTxt.text = armor.ToString();
+    }
+
+    /// <summary>
+    /// 게임오버 팝업 표시
+    /// </summary>
+    public void ShowGameoverPopUp()
+    {
+        // 활성화
+        gameoverPopUp.SetActive(true);
+
+        // 애니메이션 재생
+        DOTweenAnimation[] gameoverDOTAnims = gameoverPopUp.GetComponentsInChildren<DOTweenAnimation>(true);
+        foreach (DOTweenAnimation anim in gameoverDOTAnims)
+        {
+            anim.DORestart();
+        }
+
+        // 코루틴 재시작 타이머
+        restartTxt.text = "잠시후 게임이 재시작됩니다... 5";
+        if(waitRestartTimerCorId != null)
+        {
+            StopCoroutine(waitRestartTimerCorId);
+            waitRestartTimerCorId = null;
+        }
+        waitRestartTimerCorId = StartCoroutine(CorWaitRestartTimer());
+    }
+
+    private IEnumerator CorWaitRestartTimer()
+    {
+        GM._.emm.ClearAllEnemies(); // 필드 적 전체 풀 회수 + EnemyCnt = 0
+
+        yield return Config.WFS_RT_1;
+        restartTxt.text = "잠시후 게임이 재시작됩니다... 4";
+        yield return Config.WFS_RT_1;
+        restartTxt.text = "잠시후 게임이 재시작됩니다... 3";
+        yield return Config.WFS_RT_1;
+        restartTxt.text = "잠시후 게임이 재시작됩니다... 2";
+        yield return Config.WFS_RT_1;
+        restartTxt.text = "잠시후 게임이 재시작됩니다... 1";
+        yield return Config.WFS_RT_1;
+
+        ResetData();
+    }
+
+    private void ResetData()
+    {
+        GM._.tower.InitData(); // TOWER 데이터 초기화
+        GM._.stm.RestartCurrentWave(); // 일반=현재 웨이브 재시작
+
+        gameoverPopUp.SetActive(false);
+        waitRestartTimerCorId = null;
     }
 #endregion
 }

@@ -20,9 +20,8 @@ public class Archer : Chara
     const int PHOENIX_ARROW_COOLTIME = 63;
     [SerializeField] float phoenixArrowTime = 0;
 
-    protected void Update()
+    protected override void UpdateSkill()
     {
-        base.Update();
 
         // 스킬4 관통샷
         if(Grade >= CHR_GRADE.UNIQUE) {

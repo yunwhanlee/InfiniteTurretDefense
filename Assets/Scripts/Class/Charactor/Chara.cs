@@ -64,21 +64,32 @@ public abstract class Chara : MonoBehaviour
         SetOutline(false); // 아웃라인 비활성화 (셰이더)
     }
 
-    protected void Update()
+    protected bool IsGameOver => GM._.tower.State == Tower.STATE.DEAD;
+
+    void Update()
     {
+        if (IsGameOver)
+        {
+            if (targetFinder != null)
+                targetFinder.CurrentTarget = null;
+            return;
+        }
+
         time += Time.deltaTime;
 
         Enemy target = targetFinder.CurrentTarget;
-        if(target == null)
-            return;
-
-        // 공격
-        if(time > Util.GetAttackPerSecond(AttackSpeed))
+        if (target != null && time > Util.GetAttackPerSecond(AttackSpeed))
         {
             Attack(target);
             time = 0;
         }
+
+        // 자식 직업별 스킬 쿨타임 갱신
+        UpdateSkill();
     }
+
+    /// <summary> 자식 클래스에서 직업별 스킬 쿨타임 로직 오버라이드 </summary>
+    protected virtual void UpdateSkill() { }
 
 #region FUNC
     public void Init(CharaDataAsset charaDataAsset, UserCharaData userData)

@@ -10,6 +10,9 @@ using static Config;
 [RequireComponent(typeof(Animator))]
 public class Enemy : MonoBehaviour
 {
+    public const int ORIGIN_COLOR = 0;
+    public const int WHITE_COLOR = 1;
+
     public enum STATE { MOVE, ATTACK, DEAD, KNOCKBACK }
 
     // 이벤트 액션
@@ -176,6 +179,8 @@ public class Enemy : MonoBehaviour
     {
         hpSlider.gameObject.SetActive(false); // HP슬라이더 비표시
         sprRdr.color = Color.white;
+        ResetFlash(); // 풀 재사용 시 피격 흰색 플래시(_IsHit) 잔류 방지
+        corAttackId = null;
         time = 0;
         stunTime = 0;
         slowTime = 0;
@@ -366,6 +371,31 @@ public class Enemy : MonoBehaviour
         OnDeadEvent?.Invoke(this);
     }
 
+    void OnDisable()
+    {
+        ResetFlash();
+        corAttackId = null;
+    }
+
+    /// <summary>
+    /// 피격 흰색 플래시(_IsHit) 강제 원복 (풀 반환/재사용 시 흰색 잔류 방지)
+    /// </summary>
+    void ResetFlash()
+    {
+        if (corFlashId != null)
+        {
+            StopCoroutine(corFlashId);
+            corFlashId = null;
+        }
+
+        if (sprRdr != null && propBlock != null)
+        {
+            sprRdr.GetPropertyBlock(propBlock);
+            propBlock.SetFloat(hitFlashMat_IsHit, ORIGIN_COLOR);
+            sprRdr.SetPropertyBlock(propBlock);
+        }
+    }
+
     /// <summary>
     /// 피격시 이미지 흰색번쩍 효과
     /// </summary>
@@ -381,8 +411,7 @@ public class Enemy : MonoBehaviour
     /// </summary>
     IEnumerator CorFlash()
     {
-        const int ORIGIN_COLOR = 0;
-        const int WHITE_COLOR = 1;
+
 
         // 흰색으로 만들기
         sprRdr.GetPropertyBlock(propBlock);

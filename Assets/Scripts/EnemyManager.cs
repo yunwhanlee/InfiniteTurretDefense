@@ -9,6 +9,8 @@ public class EnemyManager : MonoBehaviour
     public Transform enemyGroupTf;
     IObjectPool<Enemy> pool;    public IObjectPool<Enemy> Pool { get => pool; }
 
+    const int MAX_ENEMY_CNT = 99;           // 필드 최대 몬스터 수 (초과 시 게임오버)
+
     [SerializeField] float span = 1f;       // 일반 몬스터 소환주기
     [SerializeField] float time;
     [SerializeField] float spawnRadius;     // 몬스터 생성 원 크기
@@ -28,6 +30,13 @@ public class EnemyManager : MonoBehaviour
         set {
             enemyCnt = value;
             UI._.EnemyCntTxt.text = $" : {value}";
+
+            // 몬스터 99마리 초과 시 게임오버
+            if (enemyCnt > MAX_ENEMY_CNT && GM._.tower.State != Tower.STATE.DEAD)
+            {
+                Debug.Log($"몬스터 {MAX_ENEMY_CNT}마리 초과 → 게임오버!");
+                GM._.tower.OnGameOver();
+            }
         }
     }
 
@@ -159,20 +168,6 @@ public class EnemyManager : MonoBehaviour
 #endregion
 
 #region FUNC
-    Vector3 GetRandomCirclePosition(float radius)
-    {
-        float angle = Random.Range(0f, 360f);
-        float rad = angle * Mathf.Deg2Rad;
-
-        Vector3 dir = new Vector3(
-            Mathf.Cos(rad),
-            Mathf.Sin(rad),
-            0
-        );
-
-        return Vector3.zero + dir * radius;
-    }
-
     /// <summary>
     /// 현재 필드의 모든 적 리스트 반환
     /// </summary>
@@ -190,8 +185,48 @@ public class EnemyManager : MonoBehaviour
                 enemyList.Add(enemy);
             }
         }
-
         return enemyList;
+    }
+
+    /// <summary>
+    /// 필드 모든 적 풀 회수
+    /// </summary>
+    public void ClearAllEnemies()
+    {
+        curBoss = null;
+
+        for (int i = enemyGroupTf.childCount - 1; i >= 0; i--)
+        {
+            Transform child = enemyGroupTf.GetChild(i);
+
+            // 비활성화된 경우에는 패스
+            if (!child.gameObject.activeSelf)
+                continue;
+
+            // 적 객체 초기화 및 회수
+            Enemy enemy = child.GetComponent<Enemy>();
+            enemy.StopAllCoroutines();
+            enemy.CancelInvoke();
+            enemy.OnDeadEvent = null;
+            pool.Release(enemy);
+        }
+
+        EnemyCnt = 0;
+        time = span;
+    }
+    
+    Vector3 GetRandomCirclePosition(float radius)
+    {
+        float angle = Random.Range(0f, 360f);
+        float rad = angle * Mathf.Deg2Rad;
+
+        Vector3 dir = new Vector3(
+            Mathf.Cos(rad),
+            Mathf.Sin(rad),
+            0
+        );
+
+        return Vector3.zero + dir * radius;
     }
 #endregion
 

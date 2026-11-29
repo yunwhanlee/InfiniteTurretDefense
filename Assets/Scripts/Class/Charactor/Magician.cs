@@ -27,9 +27,8 @@ public class Magician : Chara
     const int BLIZZARD_TIME = 67;
     [SerializeField] float blizzardTime;
 
-    protected void Update()
+    protected override void UpdateSkill()
     {
-        base.Update();
 
         // 매직오브
         if(Grade >= CHR_GRADE.EPIC) {

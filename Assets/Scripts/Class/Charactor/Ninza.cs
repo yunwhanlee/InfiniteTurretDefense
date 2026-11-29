@@ -28,9 +28,8 @@ public class Ninza : Chara
     [SerializeField] float bladeDanceTime = 0;
 
 
-    protected void Update()
+    protected override void UpdateSkill()
     {
-        base.Update();
 
         // 스킬4 풍차수리검
         if(Grade >= CHR_GRADE.UNIQUE) {

@@ -100,9 +100,8 @@ public class Warrior : Chara
         }
     }
 
-    protected void Update()
+    protected override void UpdateSkill()
     {
-        base.Update();
 
         // 강타 카운트팅만 => 처리는 Attack()에서
         if(Grade >= CHR_GRADE.RARE)

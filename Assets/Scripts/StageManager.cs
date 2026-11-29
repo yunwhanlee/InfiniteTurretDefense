@@ -97,12 +97,6 @@ public class StageManager : MonoBehaviour
 
     void Update()
     {
-        //! TEST 시간 배율
-        if(Input.GetKeyDown(KeyCode.Space))
-        {
-            Time.timeScale = Time.timeScale == 1? 5 : 1;
-        }
-
         if (GM._.tower.State == Tower.STATE.DEAD)
             return;
 
@@ -122,7 +116,7 @@ public class StageManager : MonoBehaviour
     /// <summary>
     /// 특정 스테이지-웨이브로 진입 (시작 / 다음 스테이지 / 게임오버 재시작 공용)
     /// </summary>
-    public void EnterStage(int targetStage, int targetWave)
+    public void EnterStage(int targetStage, int targetWave, bool isRestart = false)
     {
         stage = Mathf.Max(1, targetStage);
         wave = Mathf.Clamp(targetWave, 1, MAX_WAVE);
@@ -135,7 +129,7 @@ public class StageManager : MonoBehaviour
         lastDisplayedSec = -1;
         waveState = (wave >= MAX_WAVE) ? WAVE_STATE.BOSS_FIGHT : WAVE_STATE.NORMAL;
 
-        OnWaveEntered();
+        OnWaveEntered(isRestart);
     }
 
     /// <summary>
@@ -189,7 +183,7 @@ public class StageManager : MonoBehaviour
     /// <summary>
     /// 웨이브 진입 시 이벤트 처리 (스탯/UI 먼저 갱신 후 엘리트/보스 트리거)
     /// </summary>
-    void OnWaveEntered()
+    void OnWaveEntered(bool isRestart = false)
     {
         if (wave >= MAX_WAVE)
         {
@@ -204,8 +198,12 @@ public class StageManager : MonoBehaviour
         switch (wave)
         {
             case >= 2 and < MAX_WAVE:
-                Debug.Log($"[{stage}-{wave}] 엘리트 몬스터 소환!");
-                GM._.emm.SpawnElite();
+                // 재시작 직후 0초에는 엘리트 소환 스킵 (다음 웨이브 진입 시 정상 소환)
+                if (!isRestart)
+                {
+                    Debug.Log($"[{stage}-{wave}] 엘리트 몬스터 소환!");
+                    GM._.emm.SpawnElite();
+                }
                 break;
 
             case MAX_WAVE:
@@ -240,6 +238,10 @@ public class StageManager : MonoBehaviour
     /// </summary>
     public void OnBossClear()
     {
+        // 이미 게임오버 상태라면 보스 클리어 무시
+        if (GM._.tower.State == Tower.STATE.DEAD)
+            return;
+
         int nextStage = stage + 1;
         DB._.stage = nextStage;
 
@@ -254,7 +256,7 @@ public class StageManager : MonoBehaviour
     {
         Debug.Log($"[{stage}-{wave}] 보스전 시간 초과! {stage}-{MAX_WAVE - 1}로 후퇴");
         GM._.emm.ClearBoss();
-        EnterStage(stage, MAX_WAVE - 1);
+        EnterStage(stage, MAX_WAVE - 1, isRestart: true);
     }
 
     /// <summary>
@@ -265,11 +267,11 @@ public class StageManager : MonoBehaviour
         if (wave >= MAX_WAVE)
         {
             GM._.emm.ClearBoss();
-            EnterStage(stage, MAX_WAVE - 1);
+            EnterStage(stage, MAX_WAVE - 1, isRestart: true);
         }
         else
         {
-            EnterStage(stage, wave);
+            EnterStage(stage, wave, isRestart: true);
         }
     }
 #endregion

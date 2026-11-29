@@ -6,8 +6,8 @@ using static Config;
 
 public class Tower : MonoBehaviour
 {
-    const float BLINK_TIME = 0.05f; // 피격시 플래시 지속시간
-    const int DEF_HP = 50000;             // 기본 체력
+    const float BLINK_TIME = 0.05f;     // 피격시 플래시 지속시간
+    const int DEF_HP = 100;             // 기본 체력
     const int HEAL_SPAN_SEC = 5;        // 자동 회복 간격(초)
 
     public enum STATE {IDLE, DEAD}
@@ -52,8 +52,7 @@ public class Tower : MonoBehaviour
     }
     // 쉴드
     [SerializeField] int maxShield; public int MaxSheild {get => maxShield;}
-    [SerializeField] int shield; public int Sheild
-    {
+    [SerializeField] int shield; public int Sheild {
         get => shield;
         set
         {
@@ -87,18 +86,14 @@ public class Tower : MonoBehaviour
         propBlock = new MaterialPropertyBlock();
         waitSec = new WaitForSeconds(BLINK_TIME);
 
-        state = STATE.IDLE;
-        healVal = 1; // 회복력
-        shield = 0; // 쉴드
-        Armor = 0; // 방어력
-        Hp = maxHp = DEF_HP; // 체력
-
         // (이벤트 등록) 방어력 변경시 UI 업데이트
         OnArmorChanged += (_armor) => UI._.SetTowerArmorTxt(_armor);
         // (이벤트 등록) 체력 변경시 UI 업데이트
         OnHpChanged += (_hp, _maxHp) => UI._.SetTowerHpSlider(_hp, _maxHp);
         // (이벤트 등록) 쉴드 변경시 UI 업데이트
         OnSheildChanged += (_sheild, _maxSheild) => UI._.SetSheildHpSlider(_sheild, _maxSheild);
+
+        InitData();
     }
     
     void Update(){
@@ -115,6 +110,36 @@ public class Tower : MonoBehaviour
     }
 
 #region FUNC
+    public void InitData()
+    {
+        if (corBlinkID != null)
+        {
+            StopCoroutine(corBlinkID);
+            corBlinkID = null;
+        }
+        Blink(false);
+
+        state = STATE.IDLE;
+        healTime = 0f;
+        healVal = 1; // 회복력
+        Sheild = 0; // 쉴드 (UI 및 보호막 이펙트 동기화)
+        Armor = 0; // 방어력
+        maxHp = DEF_HP;
+        Hp = maxHp; // 체력
+    }
+
+    /// <summary>
+    /// 게임오버 처리 (성벽 체력 0 또는 몬스터 99마리 초과 시 공용 호출)
+    /// </summary>
+    public void OnGameOver()
+    {
+        if (state == STATE.DEAD)
+            return;
+
+        state = STATE.DEAD;
+        UI._.ShowGameoverPopUp();
+    }
+    
     IEnumerator CoBlink()
     {
         // 블링크 처리
@@ -169,22 +194,20 @@ public class Tower : MonoBehaviour
             Hp -= dmg;
         }
 
+        // 블링크 효과
         if(hp > 0)
         {
-            // 블링크
             if(corBlinkID == null)
-            {
                 corBlinkID = StartCoroutine(CoBlink());
-            }
         }
+        // 게임오버
         else
         {
-            state = STATE.DEAD;
             Hp = 0;
-
-            //TODO ReStart Game
+            OnGameOver();
         }
     }
+
     /// <summary>
     /// 최대체력 증가
     /// </summary>

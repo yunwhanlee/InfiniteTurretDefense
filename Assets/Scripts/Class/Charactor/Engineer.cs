@@ -29,9 +29,8 @@ public class Enginner : Chara
     const int AIRRAID_TIME = 62;
     [SerializeField] float airRaidTime;
 
-    protected void Update()
+    protected override void UpdateSkill()
     {
-        base.Update();
 
         // SK3. 포탑설치
         if(Grade >= CHR_GRADE.EPIC) {

@@ -49,7 +49,7 @@ public class Turret : MonoBehaviour
 
     void Update()
     {
-        if(state == STATE.DEAD) return;
+        if (state == STATE.DEAD || GM._.tower.State == Tower.STATE.DEAD) return;
 
         time += Time.deltaTime;
         lifeTime += Time.deltaTime;
@@ -86,6 +86,15 @@ public class Turret : MonoBehaviour
 #region FUNC
     public void Init(int dmg, int _hp, Vector3 pos)
     {
+        if (corFlashId != null)
+        {
+            StopCoroutine(corFlashId);
+            corFlashId = null;
+        }
+        sprRdr.GetPropertyBlock(propBlock);
+        propBlock.SetFloat(hitFlashMat_IsHit, Enemy.ORIGIN_COLOR);
+        sprRdr.SetPropertyBlock(propBlock);
+
         anim.SetTrigger(ANIM_TRG_IS_IDLE);
         boxCollider.enabled = true;
         state = STATE.IDLE;

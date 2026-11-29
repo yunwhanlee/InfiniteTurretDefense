@@ -80,9 +80,8 @@ public class HolyKnight : Chara
         enemy.OnHit(damage, isCritical); // 타겟 공격
     }
 
-    protected void Update()
+    protected override void UpdateSkill()
     {
-        base.Update();
 
         // 빛의 보호막
         if(Grade >= CHR_GRADE.RARE)
