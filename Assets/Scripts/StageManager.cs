@@ -25,8 +25,10 @@ public class StageManager : MonoBehaviour
     const float BOSS_TIME_LIMIT = 300f;         // 보스 제한시간 5분(300초)
 
     [Header("UI Component")]
-    public TextMeshProUGUI stageTxt;
-    public Slider progressSlider;
+    public TextMeshProUGUI stageTxt;            // 스테이지 텍스트
+    public Slider progressSlider;               // 현재 웨이브 진행 슬라이더 (Min 0~Max 10, Whole Numbers)
+    public Image[] waveIconArr;                 // 웨이브 아이콘 1~10 (인덱스 9가 보스)
+    public Sprite[] waveIconSprArr;             // 웨이브 아이콘 스프라이트 배열 : [0] OFF, [1] ON, [2] BOSS
 
     [Header("스테이지1. 몬스터 스프라이트 에셋")]
     public SpriteLibraryAsset[] stage1_MonsterSprLibAstArr;
@@ -84,13 +86,18 @@ public class StageManager : MonoBehaviour
     void Start()
     {
         Time.timeScale = 1f;
+        if (progressSlider != null)
+        {
+            progressSlider.minValue = 0;
+            progressSlider.maxValue = MAX_WAVE - 1; // 10개 아이콘 사이 구간 = 9칸 (0 ~ 9)
+        }
         int stage = Mathf.Max(1, DB._.stage);
         EnterStage(stage, 1);
     }
 
     void Update()
     {
-        //! TEST
+        //! TEST 시간 배율
         if(Input.GetKeyDown(KeyCode.Space))
         {
             Time.timeScale = Time.timeScale == 1? 5 : 1;
@@ -192,6 +199,7 @@ public class StageManager : MonoBehaviour
         stageTxt.text = $"{mapType} : {stage}-{wave}";
         UpdateEnemyStats(0f);
         UpdateTimeAndProgressUI();
+        UpdateWaveIconUI();
 
         switch (wave)
         {
@@ -286,13 +294,39 @@ public class StageManager : MonoBehaviour
             UI._.timeTxt.text = $"{min:D2} : {sec:D2}";
         }
 
-        // 진행도 슬라이더 (1-1 시작 = 0.0 ~ 1-10 보스 도달 = 1.0)
+        // 진행도 슬라이더 (0 ~ 9, 10개 아이콘 사이 9칸 구간에 wave - 1 매칭)
         if (progressSlider != null)
         {
-            float progress = (wave >= MAX_WAVE)
-                ? 1f
-                : ((wave - 1) + Mathf.Clamp01(waveTime / WAVE_DURATION)) / (MAX_WAVE - 1);
-            progressSlider.value = progress;
+            progressSlider.value = wave - 1;
+        }
+    }
+
+    /// <summary>
+    /// 현재 wave에 맞춰 웨이브 아이콘 스프라이트 갱신 ([0] OFF, [1] ON, [2] BOSS)
+    /// </summary>
+    void UpdateWaveIconUI()
+    {
+        if (waveIconArr == null || waveIconArr.Length == 0)
+            return;
+        if (waveIconSprArr == null || waveIconSprArr.Length < 3)
+            return;
+
+        int bossIdx = waveIconArr.Length - 1;
+
+        for (int i = 0; i < waveIconArr.Length; i++)
+        {
+            bool isReached = (i + 1) <= wave;
+
+            if (i == bossIdx)
+            {
+                // 마지막 보스 아이콘: 10웨이브 도달 시 [2] BOSS, 미도달 시 [0] OFF
+                waveIconArr[i].sprite = isReached ? waveIconSprArr[2] : waveIconSprArr[0];
+            }
+            else
+            {
+                // 1~9 일반/엘리트 아이콘: 현재 wave 이하 [1] ON, 초과 [0] OFF
+                waveIconArr[i].sprite = isReached ? waveIconSprArr[1] : waveIconSprArr[0];
+            }
         }
     }
 #endregion
