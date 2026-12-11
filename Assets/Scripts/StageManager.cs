@@ -1,3 +1,18 @@
+/*
+[게임 시작] Start()
+    └─ EnterStage(1, 1)  ──→  OnWaveEntered() (UI/스탯 갱신 + 엘리트/보스 소환)
+                                    │
+                ┌───────────────────┴───────────────────┐
+                ▼                                       ▼
+        [NORMAL: 1~9웨이브]                     [BOSS_FIGHT: 10웨이브]
+        TickNormalWave()                        TickBossWave()
+        · 1초마다: 시간 UI 갱신                  · 5분 카운트다운
+        · 10초마다: 적 스탯 조금씩 상승           · 잡몹 스폰 중지
+        · 60초 되면: NextWave()                  · 보스 처치 → OnBossClear() → EnterStage(stage+1, 1)
+                │                                 · 시간 초과 → OnBossFail() → EnterStage(stage, 9, isRestart: true)
+                └─ wave == 10이면 BOSS_FIGHT 전환
+*/
+
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -5,12 +20,18 @@ using UnityEngine.U2D.Animation;
 using UnityEngine.UI;
 using static Config;
 
+/// <summary>
+/// 적 스탯 구조체
+/// </summary>
 [System.Serializable]
 public struct EnemyStat
 {
     public int hp, dmg, coin;
 }
 
+/// <summary>
+/// 스테이지 매니저
+/// </summary>
 public class StageManager : MonoBehaviour
 {
     public enum WAVE_STATE
@@ -59,7 +80,7 @@ public class StageManager : MonoBehaviour
     float statUpdateTimer = 0f;
     float bossRemainTime = 0f;
     int lastDisplayedSec = -1;
-    readonly Dictionary<int, int> hpCache = new Dictionary<int, int>();
+    readonly Dictionary<int, int> hpCacheDic = new Dictionary<int, int>();
 
 #region 적 HP
     const int DEF_HP = 3;                       // 기본 적 HP
@@ -120,8 +141,6 @@ public class StageManager : MonoBehaviour
     {
         stage = Mathf.Max(1, targetStage);
         wave = Mathf.Clamp(targetWave, 1, MAX_WAVE);
-
-        // 스테이지 1개 = 테마 1개 순환 (1:FIELD, 2:FOREST, ... 9:FIELD)
         mapType = (MAP_TYPE)((stage - 1) % (int)MAP_TYPE.MAX);
 
         waveTime = 0f;
@@ -135,10 +154,10 @@ public class StageManager : MonoBehaviour
     /// <summary>
     /// 일반 웨이브(1~9) 타이머 진행
     /// </summary>
-    void TickNormalWave(float dt)
+    void TickNormalWave(float time)
     {
-        waveTime += dt;
-        statUpdateTimer += dt;
+        waveTime += time;
+        statUpdateTimer += time;
 
         // 10초마다 웨이브 내 적 스탯 부드럽게 보간 갱신
         if (statUpdateTimer >= STAT_UPDATE_INTERVAL)
@@ -158,14 +177,14 @@ public class StageManager : MonoBehaviour
         // 1분(60초) 경과 시 다음 웨이브로 이동
         if (waveTime >= WAVE_DURATION)
         {
-            AdvanceWave();
+            NextWave();
         }
     }
 
     /// <summary>
     /// 다음 웨이브로 진행 (1-1 → 1-2 → ... → 1-10)
     /// </summary>
-    void AdvanceWave()
+    void NextWave()
     {
         wave = Mathf.Min(wave + 1, MAX_WAVE);
         waveTime = 0f;
@@ -216,9 +235,9 @@ public class StageManager : MonoBehaviour
     /// <summary>
     /// 보스전 제한시간(5분) 카운트다운
     /// </summary>
-    void TickBossWave(float dt)
+    void TickBossWave(float time)
     {
-        bossRemainTime -= dt;
+        bossRemainTime -= time;
 
         int remainSec = Mathf.CeilToInt(Mathf.Max(0f, bossRemainTime));
         if (remainSec != lastDisplayedSec)
@@ -339,13 +358,14 @@ public class StageManager : MonoBehaviour
     /// </summary>
     void UpdateEnemyStats(float waveProgress)
     {
-        int curTotalWave = TotalWave;
+        int curTotalWave = TotalWave; // (stage - 1) * 10 + wave
+
         // 보스 웨이브(10)에서는 다음 스테이지 스탯으로 넘어가지 않고 고정
         float lerpT = (wave >= MAX_WAVE) ? 0f : Mathf.Clamp01(waveProgress);
 
         // 적 HP
-        float curWaveHp = GetWaveHp(curTotalWave);
-        float nextWaveHp = GetWaveHp(curTotalWave + 1);
+        float curWaveHp = GetWaveHp(curTotalWave); // 현재 웨이브 기준 HP
+        float nextWaveHp = GetWaveHp(curTotalWave + 1); // 다음 웨이브 기준 HP (10초 보간용)
         normal.hp = Mathf.RoundToInt(Mathf.Lerp(curWaveHp, nextWaveHp, lerpT));
         elite.hp = Mathf.RoundToInt(normal.hp * ELITE_INC_HP_RATE);
         boss.hp = Mathf.RoundToInt(normal.hp * BOSS_INC_HP_RATE);
@@ -372,23 +392,23 @@ public class StageManager : MonoBehaviour
     /// </summary>
     int GetWaveHp(int targetTotalWave)
     {
-        if (hpCache.Count == 0)
-            hpCache[1] = DEF_HP;
+        if (hpCacheDic.Count == 0)
+            hpCacheDic[1] = DEF_HP; // [1] 은 KEY값
 
-        if (hpCache.ContainsKey(targetTotalWave))
-            return hpCache[targetTotalWave];
+        if (hpCacheDic.ContainsKey(targetTotalWave))
+            return hpCacheDic[targetTotalWave];
 
-        int lastCachedWave = hpCache.Count;
-        int hp = hpCache[lastCachedWave];
+        int lastCachedWave = hpCacheDic.Count;
+        int hp = hpCacheDic[lastCachedWave];
 
         for (int i = lastCachedWave; i < targetTotalWave; i++)
         {
             float rate = CalcIncHpRate(i);
             hp = Mathf.RoundToInt(hp * rate);
-            hpCache[i + 1] = hp;
+            hpCacheDic[i + 1] = hp;
         }
 
-        return hpCache[targetTotalWave];
+        return hpCacheDic[targetTotalWave];
     }
 
     /// <summary>

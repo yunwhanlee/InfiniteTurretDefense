@@ -40,8 +40,8 @@ public static class Config
     public enum ENEMY_TYPE { NORMAL, ELITE, BOSS }
     /// <summary> 맵 타입 </summary>
     public enum MAP_TYPE {
-        FIELD,          // 황무지
         FOREST,         // 초원
+        FIELD,          // 황무지
         TOMB,           // 무덤
         OCEAN,          // 해양
         LAVAZONE,       // 용암지대

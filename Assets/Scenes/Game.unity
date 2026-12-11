@@ -33175,6 +33175,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Stage1_TileMap_Grid
       objectReference: {fileID: 0}
+    - target: {fileID: 5364468559166134653, guid: 162200a843e226946accfc72a06aacca, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -46050,7 +46054,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &821950102738993255
 RectTransform:
   m_ObjectHideFlags: 0

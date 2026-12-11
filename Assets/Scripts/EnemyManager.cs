@@ -116,9 +116,8 @@ public class EnemyManager : MonoBehaviour
     /// <summary> 일반 몬스터 소환 </summary>
     void SpawnNormal()
     {
-        var curStm = GM._.stm;
-        EnemyStat normal = curStm.Normal;
-        Enemy enemy = SpawnEnemy(normal.hp, normal.dmg, normal.coin, moveSpeed: 1f, scale: 1f, curStm.stage1_MonsterSprLibAstArr);
+        EnemyStat normal = GM._.stm.Normal;
+        Enemy enemy = SpawnEnemy(normal.hp, normal.dmg, normal.coin, moveSpeed: 1f, scale: 1f, GM._.stm.stage1_MonsterSprLibAstArr);
         enemy.OnDeadEvent = (e) => pool.Release(e);
     }
 
@@ -126,9 +125,8 @@ public class EnemyManager : MonoBehaviour
     public void SpawnElite()
     {
         Debug.Log("엘리트 몬스터 소환");
-        var curStm = GM._.stm;
-        EnemyStat elite = curStm.Elite;
-        Enemy enemy = SpawnEnemy(elite.hp, elite.dmg, elite.coin, moveSpeed: 0.5f, scale: 3f, curStm.stage1_BossSprLibAstArr);
+        EnemyStat elite = GM._.stm.Elite;
+        Enemy enemy = SpawnEnemy(elite.hp, elite.dmg, elite.coin, moveSpeed: 0.5f, scale: 3f, GM._.stm.stage1_BossSprLibAstArr);
         enemy.OnDeadEvent = (e) => pool.Release(e);
     }
 
@@ -136,9 +134,8 @@ public class EnemyManager : MonoBehaviour
     public void SpawnBoss()
     {
         Debug.Log("보스 몬스터 소환");
-        var curStm = GM._.stm;
-        EnemyStat boss = curStm.Boss;
-        curBoss = SpawnEnemy(boss.hp, boss.dmg, boss.coin, moveSpeed: 0.4f, scale: 4f, curStm.stage1_BossSprLibAstArr);
+        EnemyStat boss = GM._.stm.Boss;
+        curBoss = SpawnEnemy(boss.hp, boss.dmg, boss.coin, moveSpeed: 0.4f, scale: 4f, GM._.stm.stage1_BossSprLibAstArr);
         curBoss.OnDeadEvent = (e) =>
         {
             if (curBoss == e)
