@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_WingedReaper_Normal-sheet_0
-      m_Hash: 945434866
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: 8659045612552181101, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 8659045612552181101, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_1
-      m_Hash: 257753188
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: 5766031613192843309, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 5766031613192843309, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_2
-      m_Hash: 374624734
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: -6112156400470561378, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -6112156400470561378, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_3
-      m_Hash: 559112520
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: -1532428943816150572, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1532428943816150572, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_4
-      m_Hash: 1060631787
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: -1665806691935187455, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1665806691935187455, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_5
-      m_Hash: 137413757
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: 5840640127530717041, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 5840640127530717041, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_WingedReaper_Normal-sheet_6
-      m_Hash: 288986567
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: -123195180383258315, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -123195180383258315, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_7
-      m_Hash: 641639761
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: 1509808808589352482, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1509808808589352482, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_8
-      m_Hash: 914471104
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: -8683773857614219870, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -8683773857614219870, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_9
-      m_Hash: 25593942
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: 1551176524431106221, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1551176524431106221, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_10
-      m_Hash: 1045112672
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: 5916220804223925856, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 5916220804223925856, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_11
-      m_Hash: 155981814
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: -7206229580100304409, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -7206229580100304409, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_WingedReaper_Normal-sheet_12
-      m_Hash: 272975436
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: -8181456400866475423, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -8181456400866475423, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_13
-      m_Hash: 658667226
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: 5744097215651596799, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 5744097215651596799, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_14
-      m_Hash: 958849913
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: -6430442398452026108, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -6430442398452026108, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_15
-      m_Hash: 237097967
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: 7176633477281431212, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 7176633477281431212, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_16
-      m_Hash: 388530773
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: 6913653751660880452, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 6913653751660880452, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
-    - m_Name: 01_WingedReaper_Normal-sheet_17
-      m_Hash: 539996867
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: -2771218677199988873, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2771218677199988873, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}

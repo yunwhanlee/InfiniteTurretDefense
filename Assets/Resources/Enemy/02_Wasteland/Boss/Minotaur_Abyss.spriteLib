@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: Minotaur_Abyss_6
-      m_Hash: 721784949
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: 1363674932, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1363674932, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_7
-      m_Hash: 469934307
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: 598028942, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 598028942, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_8
-      m_Hash: 213761394
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: -2114605045, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2114605045, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_9
-      m_Hash: 1002081764
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: 2019099321, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2019099321, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_10
-      m_Hash: 455002565
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: 38205876, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 38205876, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_11
-      m_Hash: 739899731
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: -2115983004, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2115983004, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: Minotaur_Abyss_18
-      m_Hash: 365249015
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: 1065440627, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1065440627, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_19
-      m_Hash: 583168353
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: -1774284733, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1774284733, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_20
-      m_Hash: 808688134
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: 1782807647, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1782807647, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_21
-      m_Hash: 120892048
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: -1483857699, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1483857699, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_22
-      m_Hash: 507378474
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: -28157205, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -28157205, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_23
-      m_Hash: 691719100
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: 396259072, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 396259072, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: Minotaur_Abyss_30
-      m_Hash: 690531143
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: 290298958, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 290298958, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_31
-      m_Hash: 506436561
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: -527281563, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -527281563, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_32
-      m_Hash: 119982699
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: 1272541670, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1272541670, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_33
-      m_Hash: 807533309
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: 296741197, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 296741197, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_34
-      m_Hash: 776302430
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: -1422822352, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1422822352, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
-    - m_Name: Minotaur_Abyss_35
-      m_Hash: 423780296
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: 1501989954, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1501989954, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}

@@ -144,7 +144,7 @@ public class Enemy : MonoBehaviour
                 knockbackPower = 0;
                 knockbackDir = Vector3.zero;
                 direction = (curTarget.position - transform.position).normalized;
-                sprRdr.flipX = direction.x < 0? true : false;;
+                sprRdr.flipX = direction.x < 0? true : false;
             }
         }
         // 공격

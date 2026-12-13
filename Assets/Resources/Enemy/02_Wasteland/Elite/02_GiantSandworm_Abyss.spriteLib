@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 02_GiantSandworm_Abyss_6
-      m_Hash: 834835395
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: 2031777142, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2031777142, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_7
-      m_Hash: 113615701
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: -762316643, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -762316643, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_8
-      m_Hash: 377142980
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: -963921000, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -963921000, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_9
-      m_Hash: 561876562
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: 652272594, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 652272594, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_10
-      m_Hash: 969283711
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: -1939363501, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1939363501, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_11
-      m_Hash: 247539945
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: -1975754425, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1975754425, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 02_GiantSandworm_Abyss_18
-      m_Hash: 924684365
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: -823601004, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -823601004, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_19
-      m_Hash: 1745115
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: -549481217, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -549481217, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_20
-      m_Hash: 317410236
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: 602072531, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 602072531, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_21
-      m_Hash: 636255018
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: 1815055222, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1815055222, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_22
-      m_Hash: 1021651600
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: 670000062, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 670000062, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_23
-      m_Hash: 199367174
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: -1246440601, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1246440601, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 02_GiantSandworm_Abyss_30
-      m_Hash: 200309501
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: 540130432, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 540130432, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_31
-      m_Hash: 1022839403
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: -605582216, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -605582216, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_32
-      m_Hash: 637410257
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: -245699766, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -245699766, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_33
-      m_Hash: 318319431
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: 1809739765, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1809739765, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_34
-      m_Hash: 211664612
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: -2058342604, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2058342604, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
-    - m_Name: 02_GiantSandworm_Abyss_35
-      m_Hash: 999984754
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: 1094195729, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1094195729, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}

@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_WastelandThief_Normal_6
-      m_Hash: 450594665
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: 2060500088, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2060500088, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_7
-      m_Hash: 769439743
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: 2094264322, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2094264322, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_8
-      m_Hash: 1029941870
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: -1999361747, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1999361747, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_9
-      m_Hash: 174365432
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: 1299393629, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1299393629, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_10
-      m_Hash: 254692253
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: 1688237992, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1688237992, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_11
-      m_Hash: 942242571
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: -1715743261, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1715743261, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_WastelandThief_Normal_12
-      m_Hash: 555756209
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: 959126950, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 959126950, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_13
-      m_Hash: 371661351
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: -532286828, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -532286828, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_14
-      m_Hash: 138645380
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: 1330946405, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1330946405, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_15
-      m_Hash: 1061469970
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: -1911224556, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1911224556, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_16
-      m_Hash: 642641576
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: -962629855, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -962629855, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_17
-      m_Hash: 290119230
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: 1520918778, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1520918778, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_WastelandThief_Normal_24
-      m_Hash: 594467911
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: 1247645752, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1247645752, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_25
-      m_Hash: 342486225
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: -604812068, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -604812068, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_26
-      m_Hash: 224443755
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: 1366526736, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1366526736, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_27
-      m_Hash: 979865085
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: -34852999, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -34852999, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_28
-      m_Hash: 718835820
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: -677228653, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -677228653, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
-    - m_Name: 01_WastelandThief_Normal_29
-      m_Hash: 501195002
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: -1758936120, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1758936120, guid: b698aeb488949d74e921d11d18cf45e8, type: 3}

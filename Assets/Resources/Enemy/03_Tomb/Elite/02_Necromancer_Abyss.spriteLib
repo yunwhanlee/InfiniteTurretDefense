@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 02_Necromancer_Abyss-sheet_0
-      m_Hash: 988664216
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: 4243573062273499643, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 4243573062273499643, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_1
-      m_Hash: 233496846
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: 7632609853488523121, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 7632609853488523121, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_2
-      m_Hash: 350466228
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: -4057149539066874018, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -4057149539066874018, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_3
-      m_Hash: 602177570
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: -375097383366449993, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -375097383366449993, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_4
-      m_Hash: 1031804289
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: -1228291723737099640, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1228291723737099640, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_5
-      m_Hash: 176629015
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: 4000176369120734471, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 4000176369120734471, guid: a53d743c11efd384484354c48a8b4931, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 02_Necromancer_Abyss-sheet_6
-      m_Hash: 328103085
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: -8475271507722453668, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -8475271507722453668, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_7
-      m_Hash: 612975675
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: -6948559369567093376, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -6948559369567093376, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_8
-      m_Hash: 875977130
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: -5470189693413478733, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -5470189693413478733, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_9
-      m_Hash: 53569852
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: -9072104527722234984, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -9072104527722234984, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_10
-      m_Hash: 334371015
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: -3411753722893944872, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -3411753722893944872, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_11
-      m_Hash: 619259985
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: -544941818665127856, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -544941818665127856, guid: a53d743c11efd384484354c48a8b4931, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 02_Necromancer_Abyss-sheet_12
-      m_Hash: 1038121451
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: 4429703713924077900, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 4429703713924077900, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_13
-      m_Hash: 182929789
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: 8726821329863424783, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 8726821329863424783, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_14
-      m_Hash: 344186078
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: -1976518268578007714, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1976518268578007714, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_15
-      m_Hash: 595913800
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: 7192501326770535987, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 7192501326770535987, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_16
-      m_Hash: 982367730
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: -5311115347983935700, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -5311115347983935700, guid: a53d743c11efd384484354c48a8b4931, type: 3}
-    - m_Name: 02_Necromancer_Abyss-sheet_17
-      m_Hash: 227183972
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: 2583579425243188121, guid: a53d743c11efd384484354c48a8b4931, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2583579425243188121, guid: a53d743c11efd384484354c48a8b4931, type: 3}

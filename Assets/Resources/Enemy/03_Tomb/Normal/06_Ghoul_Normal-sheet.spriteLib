@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 06_Ghoul_Normal-sheet_0
-      m_Hash: 409813179
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: 1231156459231266548, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1231156459231266548, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_1
-      m_Hash: 795504685
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: -4956795845083109590, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -4956795845083109590, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_2
-      m_Hash: 912466327
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: 4689805529719046980, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 4689805529719046980, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_3
-      m_Hash: 23335169
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: -7423213714496512635, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -7423213714496512635, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_4
-      m_Hash: 520127650
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: 2141920572851935496, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2141920572851935496, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_5
-      m_Hash: 671593524
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: -6100066853326714270, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -6100066853326714270, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 06_Ghoul_Normal-sheet_6
-      m_Hash: 823059854
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: -3102753402319969065, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -3102753402319969065, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_7
-      m_Hash: 101307672
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: 5541267767393846838, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 5541267767393846838, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_8
-      m_Hash: 381077641
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: -1147373967278932137, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1147373967278932137, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_9
-      m_Hash: 565311519
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: 8587035028819833607, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 8587035028819833607, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_10
-      m_Hash: 837544228
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: 7377418251470531881, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 7377418251470531881, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_11
-      m_Hash: 116185522
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: 1686272334775780962, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1686272334775780962, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 06_Ghoul_Normal-sheet_12
-      m_Hash: 535136264
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: 1953101490890759456, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1953101490890759456, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_13
-      m_Hash: 685947038
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: -2847154646039306380, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2847154646039306380, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_14
-      m_Hash: 914763069
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: -5238244160197154208, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -5238244160197154208, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_15
-      m_Hash: 25238955
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: -4401591979190109308, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -4401591979190109308, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_16
-      m_Hash: 411585553
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: 6367768445185094169, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 6367768445185094169, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
-    - m_Name: 06_Ghoul_Normal-sheet_17
-      m_Hash: 797932679
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: -8925346172635033578, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -8925346172635033578, guid: 1e5b1b02a5bdfdd459dd879eefbcdc69, type: 3}

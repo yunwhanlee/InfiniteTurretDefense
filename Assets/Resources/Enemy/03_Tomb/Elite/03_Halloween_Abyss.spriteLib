@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 03_Halloween_Abyss_0
-      m_Hash: 474756119
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: 1544081391, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1544081391, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_1
-      m_Hash: 726336641
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: 810699283, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 810699283, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_2
-      m_Hash: 843207995
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: 1578644174, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1578644174, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_3
-      m_Hash: 88434093
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: -1123230600, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1123230600, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_4
-      m_Hash: 455208974
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: -501963819, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -501963819, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_5
-      m_Hash: 740737176
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: -1586593587, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1586593587, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 03_Halloween_Abyss_6
-      m_Hash: 892309794
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: -2132759750, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2132759750, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_7
-      m_Hash: 36217268
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: 589772732, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 589772732, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_8
-      m_Hash: 311933989
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: 1725267530, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1725267530, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_9
-      m_Hash: 630230195
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: -393287935, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -393287935, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_10
-      m_Hash: 781133715
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: -626340879, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -626340879, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_11
-      m_Hash: 428349189
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: -704351938, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -704351938, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 03_Halloween_Abyss_12
-      m_Hash: 8472255
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: -1370577070, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1370577070, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_13
-      m_Hash: 931558953
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: 1780483427, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1780483427, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_14
-      m_Hash: 702735242
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: -1061094631, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1061094631, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_15
-      m_Hash: 518378268
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: 1490963192, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1490963192, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_16
-      m_Hash: 132940454
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: 654885408, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 654885408, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
-    - m_Name: 03_Halloween_Abyss_17
-      m_Hash: 820752944
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: 1158717218, guid: 99181fee3a2e16341b979e092a21d127, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1158717218, guid: 99181fee3a2e16341b979e092a21d127, type: 3}

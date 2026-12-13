@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 04_SandOgre_Abyss_0
-      m_Hash: 1012781455
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: -1293748010, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1293748010, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_1
-      m_Hash: 190505241
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: 1905399091, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1905399091, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_2
-      m_Hash: 307474595
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: 1112830447, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1112830447, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_3
-      m_Hash: 626294837
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: -1957345938, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1957345938, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_4
-      m_Hash: 993006998
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: 33309415, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 33309415, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_5
-      m_Hash: 204940544
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: -87231135, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -87231135, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 04_SandOgre_Abyss_6
-      m_Hash: 356414650
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: 392474439, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 392474439, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_7
-      m_Hash: 574178348
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: 851582015, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 851582015, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_8
-      m_Hash: 847665597
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: 1966763401, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1966763401, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_9
-      m_Hash: 92367147
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: 521495472, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 521495472, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_10
-      m_Hash: 276507904
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: -1799904102, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1799904102, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_11
-      m_Hash: 662445462
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: -1991214288, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1991214288, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 04_SandOgre_Abyss_12
-      m_Hash: 1047874604
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: 2014857913, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 2014857913, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_13
-      m_Hash: 158497978
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: 219352431, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 219352431, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_14
-      m_Hash: 387377433
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: 334688627, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 334688627, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_15
-      m_Hash: 538040719
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: 149880425, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 149880425, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_16
-      m_Hash: 957909045
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: 1921410553, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1921410553, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
-    - m_Name: 04_SandOgre_Abyss_17
-      m_Hash: 236959907
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: 1042010416, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1042010416, guid: a9f3ffe3101602549af76f3df75e4396, type: 3}

@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_Werewolf_Abyss_0
-      m_Hash: 1060618601
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: -325883535, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -325883535, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_1
-      m_Hash: 137425407
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: -663197564, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -663197564, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_2
-      m_Hash: 288989253
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: -1617248705, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1617248705, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_3
-      m_Hash: 641634515
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: -2014931560, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2014931560, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_4
-      m_Hash: 945423728
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: 608452518, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 608452518, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_5
-      m_Hash: 257766886
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: 1947440742, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1947440742, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_Werewolf_Abyss_6
-      m_Hash: 374629468
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: 285291267, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 285291267, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_7
-      m_Hash: 559109322
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: -849775024, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -849775024, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_8
-      m_Hash: 837568859
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: 480721602, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 480721602, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_9
-      m_Hash: 116095437
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: -1850562291, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1850562291, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_10
-      m_Hash: 428933213
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: -2000775955, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2000775955, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_11
-      m_Hash: 781594827
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: -259943220, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -259943220, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
@@ -89,33 +89,33 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_Werewolf_Abyss_12
-      m_Hash: 933192049
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: 1036321506, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1036321506, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_13
-      m_Hash: 9982439
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: -723578651, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -723578651, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_14
-      m_Hash: 519881796
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: 140874224, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 140874224, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_15
-      m_Hash: 704378066
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: 1834536370, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1834536370, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_16
-      m_Hash: 821208424
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: 64507098, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 64507098, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
-    - m_Name: 01_Werewolf_Abyss_17
-      m_Hash: 133535230
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: -2004529692, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -2004529692, guid: 7c380fef04b4f7945b73460716c3e2c0, type: 3}
