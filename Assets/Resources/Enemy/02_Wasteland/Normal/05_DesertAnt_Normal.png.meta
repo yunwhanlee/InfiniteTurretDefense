@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: c252c6cab5368d244a6393956deef8b0
+guid: 3fdd11ea242a34948acbc8e79a42df4c
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2881250237382244233
-    second: 05_DesertAnt_Normal_0
+      213: -4875934378483389156
+    second: 05_DesertAnt_Normal-sheet_0
+  - first:
+      213: 5489459088875090638
+    second: 05_DesertAnt_Normal-sheet_1
+  - first:
+      213: 2688779452811563801
+    second: 05_DesertAnt_Normal-sheet_2
+  - first:
+      213: -8475611790894584933
+    second: 05_DesertAnt_Normal-sheet_3
+  - first:
+      213: 3981536814562432818
+    second: 05_DesertAnt_Normal-sheet_4
+  - first:
+      213: 2535837881555709357
+    second: 05_DesertAnt_Normal-sheet_5
+  - first:
+      213: 5755269705916406451
+    second: 05_DesertAnt_Normal-sheet_6
+  - first:
+      213: -6288974170397542606
+    second: 05_DesertAnt_Normal-sheet_7
+  - first:
+      213: 3176995528212781387
+    second: 05_DesertAnt_Normal-sheet_8
+  - first:
+      213: -3561098061168260993
+    second: 05_DesertAnt_Normal-sheet_9
+  - first:
+      213: -8534748323528385140
+    second: 05_DesertAnt_Normal-sheet_10
+  - first:
+      213: -3967286271325457825
+    second: 05_DesertAnt_Normal-sheet_11
+  - first:
+      213: 4424913195628175671
+    second: 05_DesertAnt_Normal-sheet_12
+  - first:
+      213: 4317365159844860985
+    second: 05_DesertAnt_Normal-sheet_13
+  - first:
+      213: 1788677247732489563
+    second: 05_DesertAnt_Normal-sheet_14
+  - first:
+      213: -454280407419204341
+    second: 05_DesertAnt_Normal-sheet_15
+  - first:
+      213: 112148266094487254
+    second: 05_DesertAnt_Normal-sheet_16
+  - first:
+      213: -7899006468738454754
+    second: 05_DesertAnt_Normal-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 24
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +126,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -116,20 +167,394 @@ TextureImporter:
       name: 05_DesertAnt_Normal_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 0
-        width: 20
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 77842d3bc2eb308d0800000000000000
-      internalID: -2881250237382244233
+      spriteID: 2493e3635dff0bc4a84ee6819f0c8bc7
+      internalID: 1057673932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c40879cb787ea0c40bd299dc7b7446a5
+      internalID: -989665580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62d93276cde52443a5f260bc97da422
+      internalID: 2099879553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89fcbafe819c81a41a06a0ade8f80f97
+      internalID: 1376891011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9001c9341d20a694d90e94dddbf173ae
+      internalID: -462992248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18bcccd3485ca064bba804c533259ff7
+      internalID: 1324642629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8e4f96a54de02a4aaae4aacb9c1f580
+      internalID: -870296602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b90429cb90fa1419f9a1a28bad81e6
+      internalID: -1238371515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ded407ec7cbfc4d91bae02ddeda6a1
+      internalID: -455163636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5df805adcfe9dfd4f99fbc6cb23a7ca1
+      internalID: 310337269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94eb07d6ce4f99a4cb7a384933ca42db
+      internalID: -669244330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff0ce2e0cb6f5442a9ddcac54690faf
+      internalID: -893857460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84741a10d91839f43834742fc718c24e
+      internalID: 1794592630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6311c6e13250c204187d9ad8ee8b1017
+      internalID: 1097625462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fdf5066e4b03be4ebad01bee55ad023
+      internalID: 436921709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 199add8f46b8aab4da28819010dc4c35
+      internalID: -1867091799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c0bb0b861b6a504380794818be6c4ae
+      internalID: 783111239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3d251c931190fb4c913b597757945ce
+      internalID: -1341326306
       vertices: []
       indices: 
       edges: []
@@ -138,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9e33d52201132d640bcd45291bba7754
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      05_DesertAnt_Normal_0: -2881250237382244233
+      05_DesertAnt_Normal_0: 1057673932
+      05_DesertAnt_Normal_1: -989665580
+      05_DesertAnt_Normal_10: -669244330
+      05_DesertAnt_Normal_11: -893857460
+      05_DesertAnt_Normal_12: 1794592630
+      05_DesertAnt_Normal_13: 1097625462
+      05_DesertAnt_Normal_14: 436921709
+      05_DesertAnt_Normal_15: -1867091799
+      05_DesertAnt_Normal_16: 783111239
+      05_DesertAnt_Normal_17: -1341326306
+      05_DesertAnt_Normal_2: 2099879553
+      05_DesertAnt_Normal_3: 1376891011
+      05_DesertAnt_Normal_4: -462992248
+      05_DesertAnt_Normal_5: 1324642629
+      05_DesertAnt_Normal_6: -870296602
+      05_DesertAnt_Normal_7: -1238371515
+      05_DesertAnt_Normal_8: -455163636
+      05_DesertAnt_Normal_9: 310337269
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

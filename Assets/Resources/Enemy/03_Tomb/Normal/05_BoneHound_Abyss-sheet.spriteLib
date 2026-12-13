@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 05_BoneHound_Abyss-sheet_0
+      m_Hash: 445758883
+      m_Sprite: {fileID: 2637509904290259772, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2637509904290259772, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_1
+      m_Hash: 764841269
+      m_Sprite: {fileID: -3423932268434007729, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3423932268434007729, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_2
+      m_Hash: 882891919
+      m_Sprite: {fileID: 6673825781290110642, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6673825781290110642, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_3
+      m_Hash: 60353561
+      m_Sprite: {fileID: 5133990986337035687, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5133990986337035687, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_4
+      m_Hash: 503085498
+      m_Sprite: {fileID: 6701931689335016487, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6701931689335016487, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_5
+      m_Hash: 721111340
+      m_Sprite: {fileID: 8723010911587454305, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 8723010911587454305, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 05_BoneHound_Abyss-sheet_6
+      m_Hash: 871504022
+      m_Sprite: {fileID: -7979571793925545543, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7979571793925545543, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_7
+      m_Hash: 83175424
+      m_Sprite: {fileID: -4372780030607606537, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4372780030607606537, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_8
+      m_Hash: 340407697
+      m_Sprite: {fileID: -292024616964697815, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -292024616964697815, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_9
+      m_Hash: 592250119
+      m_Sprite: {fileID: -7810242572999402535, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7810242572999402535, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_10
+      m_Hash: 579177871
+      m_Sprite: {fileID: -6621773521985340229, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6621773521985340229, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_11
+      m_Hash: 360889625
+      m_Sprite: {fileID: -2478212421446039056, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2478212421446039056, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 05_BoneHound_Abyss-sheet_12
+      m_Hash: 210496675
+      m_Sprite: {fileID: 7116825373474299011, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7116825373474299011, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_13
+      m_Hash: 999087157
+      m_Sprite: {fileID: 7705971466193888349, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7705971466193888349, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_14
+      m_Hash: 635980182
+      m_Sprite: {fileID: 374376591610483650, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 374376591610483650, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_15
+      m_Hash: 317683968
+      m_Sprite: {fileID: -3756525373182077059, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3756525373182077059, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_16
+      m_Hash: 199633082
+      m_Sprite: {fileID: -6037753555641389362, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6037753555641389362, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    - m_Name: 05_BoneHound_Abyss-sheet_17
+      m_Hash: 1021384748
+      m_Sprite: {fileID: -4355404962110160958, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4355404962110160958, guid: 2f78e2cd9056eba40a0c8049e95b1854, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328129383485180
+  m_Version: 1

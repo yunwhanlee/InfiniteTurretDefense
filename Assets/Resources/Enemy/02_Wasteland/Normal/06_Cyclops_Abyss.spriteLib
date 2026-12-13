@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 06_Cyclops_Abyss_6
+      m_Hash: 859763947
+      m_Sprite: {fileID: -694501497, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -694501497, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_7
+      m_Hash: 70894717
+      m_Sprite: {fileID: 2137135714, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2137135714, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_8
+      m_Hash: 344381932
+      m_Sprite: {fileID: 1914033918, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1914033918, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_9
+      m_Hash: 595716474
+      m_Sprite: {fileID: -990805744, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -990805744, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_10
+      m_Hash: 208751842
+      m_Sprite: {fileID: -1663650964, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1663650964, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_11
+      m_Hash: 997620852
+      m_Sprite: {fileID: -686172504, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -686172504, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 06_Cyclops_Abyss_12
+      m_Hash: 578760142
+      m_Sprite: {fileID: 1332547158, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1332547158, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_13
+      m_Hash: 360193368
+      m_Sprite: {fileID: 793217351, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 793217351, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_14
+      m_Hash: 186419451
+      m_Sprite: {fileID: -1013031305, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1013031305, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_15
+      m_Hash: 1008449645
+      m_Sprite: {fileID: -1410995177, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1410995177, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_16
+      m_Hash: 621996503
+      m_Sprite: {fileID: 26486720, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 26486720, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_17
+      m_Hash: 303421761
+      m_Sprite: {fileID: 1392336462, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1392336462, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 06_Cyclops_Abyss_24
+      m_Hash: 540138296
+      m_Sprite: {fileID: 463260245, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 463260245, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_25
+      m_Hash: 389475246
+      m_Sprite: {fileID: -1113510965, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1113510965, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_26
+      m_Hash: 239057428
+      m_Sprite: {fileID: 1320695438, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1320695438, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_27
+      m_Hash: 960006786
+      m_Sprite: {fileID: -1558833915, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1558833915, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_28
+      m_Hash: 696751891
+      m_Sprite: {fileID: 865674334, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 865674334, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    - m_Name: 06_Cyclops_Abyss_29
+      m_Hash: 511747973
+      m_Sprite: {fileID: 206740411, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 206740411, guid: 52c3a0e65af6dd542866c9377cf11f9c, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328020323239993
+  m_Version: 1

@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Minotaur_Abyss_6
+      m_Hash: 721784949
+      m_Sprite: {fileID: 1363674932, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1363674932, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_7
+      m_Hash: 469934307
+      m_Sprite: {fileID: 598028942, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 598028942, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_8
+      m_Hash: 213761394
+      m_Sprite: {fileID: -2114605045, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2114605045, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_9
+      m_Hash: 1002081764
+      m_Sprite: {fileID: 2019099321, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2019099321, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_10
+      m_Hash: 455002565
+      m_Sprite: {fileID: 38205876, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 38205876, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_11
+      m_Hash: 739899731
+      m_Sprite: {fileID: -2115983004, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2115983004, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Minotaur_Abyss_18
+      m_Hash: 365249015
+      m_Sprite: {fileID: 1065440627, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1065440627, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_19
+      m_Hash: 583168353
+      m_Sprite: {fileID: -1774284733, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1774284733, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_20
+      m_Hash: 808688134
+      m_Sprite: {fileID: 1782807647, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1782807647, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_21
+      m_Hash: 120892048
+      m_Sprite: {fileID: -1483857699, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1483857699, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_22
+      m_Hash: 507378474
+      m_Sprite: {fileID: -28157205, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -28157205, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_23
+      m_Hash: 691719100
+      m_Sprite: {fileID: 396259072, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 396259072, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Minotaur_Abyss_30
+      m_Hash: 690531143
+      m_Sprite: {fileID: 290298958, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 290298958, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_31
+      m_Hash: 506436561
+      m_Sprite: {fileID: -527281563, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -527281563, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_32
+      m_Hash: 119982699
+      m_Sprite: {fileID: 1272541670, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1272541670, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_33
+      m_Hash: 807533309
+      m_Sprite: {fileID: 296741197, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 296741197, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_34
+      m_Hash: 776302430
+      m_Sprite: {fileID: -1422822352, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1422822352, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    - m_Name: Minotaur_Abyss_35
+      m_Hash: 423780296
+      m_Sprite: {fileID: 1501989954, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1501989954, guid: 36a0b72c10aab414299cc8ed590d7247, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328033626589966
+  m_Version: 1

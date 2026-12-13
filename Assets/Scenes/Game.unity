@@ -12001,23 +12001,18 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 02a6275111596468b90df78ad4bf17af, type: 3}
   - {fileID: 21300000, guid: 1487422ab1397459191ac9e7a44fe14f, type: 3}
   stage1_MonsterSprLibAstArr:
-  - {fileID: 7108339969198208228, guid: 5abfb59553c90a4439731c86a29f573b, type: 3}
-  - {fileID: 7108339969198208228, guid: 12a8005fca625ae4dbe39a9c0808f384, type: 3}
   - {fileID: 7108339969198208228, guid: 33d34531351da624da51abd897a8c865, type: 3}
-  - {fileID: 7108339969198208228, guid: d7c52f3ea7022034c806c4e9279d3857, type: 3}
   - {fileID: 7108339969198208228, guid: 7457a0a29403bab4c8abe0fdfe8c5e6d, type: 3}
-  - {fileID: 7108339969198208228, guid: 54770e4ed0270814ca2b18f2e69208a4, type: 3}
+  - {fileID: 7108339969198208228, guid: daf16207928b26740b2f2d149e65267e, type: 3}
+  - {fileID: 7108339969198208228, guid: 497fd591ea6268645acdff2ce8e7462d, type: 3}
+  - {fileID: 7108339969198208228, guid: fd260ea879061754b93210fc0be79bc9, type: 3}
   - {fileID: 7108339969198208228, guid: 32f715bdf44010c438aeb161e6534d7c, type: 3}
-  - {fileID: 7108339969198208228, guid: e7a32d21c333e4a46a56696c8c426d83, type: 3}
-  - {fileID: 7108339969198208228, guid: 3c54d9c1ae704f9448ef5e1e062f579a, type: 3}
-  - {fileID: 7108339969198208228, guid: a6600dfbb3316104485fa42f6d0bc2ae, type: 3}
-  stage1_EliteSprLibAstArr: []
-  stage1_BossSprLibAstArr:
-  - {fileID: 7108339969198208228, guid: 04c776d43eb80b046876c41b87c6f284, type: 3}
-  - {fileID: 7108339969198208228, guid: 2251985e06419fd4f817eda3a700b859, type: 3}
-  - {fileID: 7108339969198208228, guid: 8570bf1b6a8aab444aaeff8046f1b9a8, type: 3}
-  - {fileID: 7108339969198208228, guid: 22ce563487f191143ac1533cc55952a9, type: 3}
+  stage1_EliteSprLibAstArr:
   - {fileID: 7108339969198208228, guid: c2c54c5f1d2fe464a92982b0ece09420, type: 3}
+  - {fileID: 7108339969198208228, guid: e37f3786004d31a4ab1efc68e944b600, type: 3}
+  - {fileID: 7108339969198208228, guid: 8cd5ac589369354499e1e1f6fd870c38, type: 3}
+  stage1_BossSprLibAstArr:
+  - {fileID: 7108339969198208228, guid: 681fb83a0fbea9e4a9f1bec7aa5cc4ea, type: 3}
   mapType: 0
   stage: 0
   wave: 1

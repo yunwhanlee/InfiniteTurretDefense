@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Minotaur_Normal_6
+      m_Hash: 417219656
+      m_Sprite: {fileID: 58234656, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 58234656, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_7
+      m_Hash: 802780382
+      m_Sprite: {fileID: 1367659060, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1367659060, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_8
+      m_Hash: 1063676239
+      m_Sprite: {fileID: 815055394, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 815055394, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_9
+      m_Hash: 140597721
+      m_Sprite: {fileID: -205711848, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -205711848, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_10
+      m_Hash: 63266304
+      m_Sprite: {fileID: -1131234281, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1131234281, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_11
+      m_Hash: 885157526
+      m_Sprite: {fileID: -1931516941, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1931516941, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Minotaur_Normal_18
+      m_Hash: 220124722
+      m_Sprite: {fileID: -1773564364, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1773564364, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_19
+      m_Hash: 974775972
+      m_Sprite: {fileID: -2072660598, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2072660598, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_20
+      m_Hash: 686296515
+      m_Sprite: {fileID: 362492594, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 362492594, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_21
+      m_Hash: 535772501
+      m_Sprite: {fileID: 56076264, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 56076264, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_22
+      m_Hash: 115764463
+      m_Sprite: {fileID: -1822241534, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1822241534, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_23
+      m_Hash: 836852857
+      m_Sprite: {fileID: -684518582, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -684518582, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Minotaur_Normal_30
+      m_Hash: 838024322
+      m_Sprite: {fileID: 1368238315, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1368238315, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_31
+      m_Hash: 116657172
+      m_Sprite: {fileID: -427679205, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -427679205, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_32
+      m_Hash: 536698286
+      m_Sprite: {fileID: 2094381155, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2094381155, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_33
+      m_Hash: 687500600
+      m_Sprite: {fileID: 263220074, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 263220074, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_34
+      m_Hash: 916387995
+      m_Sprite: {fileID: 1202872258, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1202872258, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    - m_Name: Minotaur_Normal_35
+      m_Hash: 26855437
+      m_Sprite: {fileID: -1110789342, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1110789342, guid: dbb15bc0467264d42b2d34f05c2e92ca, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328033881603176
+  m_Version: 1

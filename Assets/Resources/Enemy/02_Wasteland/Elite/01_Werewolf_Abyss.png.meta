@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: d2c61463bb6c4f848bcf63976e37c042
+guid: 7c380fef04b4f7945b73460716c3e2c0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6054060144384854411
-    second: 01_Werewolf_Abyss_0
+      213: 4937727081145062086
+    second: 01_Werewolf_Abyss-sheet_0
+  - first:
+      213: -6119955957519813851
+    second: 01_Werewolf_Abyss-sheet_1
+  - first:
+      213: 8401676970211647372
+    second: 01_Werewolf_Abyss-sheet_2
+  - first:
+      213: -7926934946541940648
+    second: 01_Werewolf_Abyss-sheet_3
+  - first:
+      213: 6342385090884007120
+    second: 01_Werewolf_Abyss-sheet_4
+  - first:
+      213: 5711085095942198448
+    second: 01_Werewolf_Abyss-sheet_5
+  - first:
+      213: 790458266045801285
+    second: 01_Werewolf_Abyss-sheet_6
+  - first:
+      213: 5440741024492045375
+    second: 01_Werewolf_Abyss-sheet_7
+  - first:
+      213: 7872635349110851222
+    second: 01_Werewolf_Abyss-sheet_8
+  - first:
+      213: 3047451057700993003
+    second: 01_Werewolf_Abyss-sheet_9
+  - first:
+      213: 1107389662030737293
+    second: 01_Werewolf_Abyss-sheet_10
+  - first:
+      213: 3139785759824230985
+    second: 01_Werewolf_Abyss-sheet_11
+  - first:
+      213: 3047481582394932520
+    second: 01_Werewolf_Abyss-sheet_12
+  - first:
+      213: -8993679041873733527
+    second: 01_Werewolf_Abyss-sheet_13
+  - first:
+      213: -5713012074392695214
+    second: 01_Werewolf_Abyss-sheet_14
+  - first:
+      213: 5554140642790724634
+    second: 01_Werewolf_Abyss-sheet_15
+  - first:
+      213: 1659965763266090491
+    second: 01_Werewolf_Abyss-sheet_16
+  - first:
+      213: -3570066708639177233
+    second: 01_Werewolf_Abyss-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +126,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -116,20 +167,394 @@ TextureImporter:
       name: 01_Werewolf_Abyss_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 0
-        width: 22
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 576371ddf58abfba0800000000000000
-      internalID: -6054060144384854411
+      spriteID: f55ce7c2f2754994a8e0a569f712e543
+      internalID: -325883535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f343cd9c91004f40b06f986816b514b
+      internalID: -663197564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95a1d83c6abb14f4db635bc8d04735fa
+      internalID: -1617248705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8c25a9c07ac0c444bb8875f3060fee1
+      internalID: -2014931560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c22b7225ebb1f438b8da3674aa383e
+      internalID: 608452518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39291251b2df4eb4b928cc73da024bb9
+      internalID: 1947440742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08356c8f69fc1e4449cb71db10518fd4
+      internalID: 285291267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e423b0e34301074784537283c33f692
+      internalID: -849775024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bdb35cad706dea46be46b099a8ef967
+      internalID: 480721602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0972c01cbbc658c43acc3f311534d189
+      internalID: -1850562291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f215b002350cb743848630d8afc1d3d
+      internalID: -2000775955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dbf7b7827d6e134788b88000d23646a
+      internalID: -259943220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96b1d0097af0910488d05ac68b7de263
+      internalID: 1036321506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 835cfeab87f5c1c48add19fed0b7e1c2
+      internalID: -723578651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 503cab82a7dd22b4ea76d764d61c621d
+      internalID: 140874224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f7fd85330e317d4d93114767b99cdd5
+      internalID: 1834536370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a73f0576c0d41584991ca9219e0ba3c2
+      internalID: 64507098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Werewolf_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ab85701fe7e754ea10b01abc8378da
+      internalID: -2004529692
       vertices: []
       indices: 
       edges: []
@@ -138,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fcb353d7d78e4be4c9875236dc568e99
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_Werewolf_Abyss_0: -6054060144384854411
+      01_Werewolf_Abyss_0: -325883535
+      01_Werewolf_Abyss_1: -663197564
+      01_Werewolf_Abyss_10: -2000775955
+      01_Werewolf_Abyss_11: -259943220
+      01_Werewolf_Abyss_12: 1036321506
+      01_Werewolf_Abyss_13: -723578651
+      01_Werewolf_Abyss_14: 140874224
+      01_Werewolf_Abyss_15: 1834536370
+      01_Werewolf_Abyss_16: 64507098
+      01_Werewolf_Abyss_17: -2004529692
+      01_Werewolf_Abyss_2: -1617248705
+      01_Werewolf_Abyss_3: -2014931560
+      01_Werewolf_Abyss_4: 608452518
+      01_Werewolf_Abyss_5: 1947440742
+      01_Werewolf_Abyss_6: 285291267
+      01_Werewolf_Abyss_7: -849775024
+      01_Werewolf_Abyss_8: 480721602
+      01_Werewolf_Abyss_9: -1850562291
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

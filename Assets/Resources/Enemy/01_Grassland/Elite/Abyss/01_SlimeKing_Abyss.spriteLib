@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Boss08_E_6
+      m_Hash: 130932076
+      m_Sprite: {fileID: 730888849, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 730888849, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_7
+      m_Hash: 818605562
+      m_Sprite: {fileID: -1296364991, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1296364991, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_8
+      m_Hash: 544600171
+      m_Sprite: {fileID: 677704828, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 677704828, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_9
+      m_Hash: 393396477
+      m_Sprite: {fileID: 1174076381, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1174076381, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_10
+      m_Hash: 1058646344
+      m_Sprite: {fileID: 2015128506, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2015128506, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_11
+      m_Hash: 136223198
+      m_Sprite: {fileID: -1038205593, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1038205593, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Boss08_E_18
+      m_Hash: 834806138
+      m_Sprite: {fileID: -1860472, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1860472, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_19
+      m_Hash: 113578476
+      m_Sprite: {fileID: -1895832606, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1895832606, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_20
+      m_Hash: 339016331
+      m_Sprite: {fileID: 496359010, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 496359010, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_21
+      m_Hash: 590596637
+      m_Sprite: {fileID: 1090087456, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1090087456, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_22
+      m_Hash: 976919463
+      m_Sprite: {fileID: -342722327, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -342722327, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_23
+      m_Hash: 222145329
+      m_Sprite: {fileID: 1559726313, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1559726313, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Boss08_E_42
+      m_Hash: 744504353
+      m_Sprite: {fileID: -1881141053, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1881141053, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_43
+      m_Hash: 459738295
+      m_Sprite: {fileID: 144821409, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 144821409, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_44
+      m_Hash: 84121876
+      m_Sprite: {fileID: -1807918765, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1807918765, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_45
+      m_Hash: 839166338
+      m_Sprite: {fileID: 213475351, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 213475351, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_46
+      m_Hash: 722335800
+      m_Sprite: {fileID: -105239636, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -105239636, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    - m_Name: Boss08_E_47
+      m_Hash: 470468782
+      m_Sprite: {fileID: -1023442015, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1023442015, guid: 436a17a9fc5cfce4cbabdf41a122ec03, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328007571065735
+  m_Version: 1

@@ -90,7 +90,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 744465622, guid: f31dcce30889fc64c99864fb656e2713, type: 3}
+  m_Sprite: {fileID: 3143818552598010458, guid: a02b81b09effbf54889c85911472b7c3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -117,8 +117,7 @@ MonoBehaviour:
   moveSpeed: 1
   ExtraDmg: 0
   dmg: 1
-  targetSpotTf: {fileID: 5824243940381422805}
-  detectRadius: 3
+  coin: 0
   type: 0
   state: 0
   time: 0
@@ -129,6 +128,7 @@ MonoBehaviour:
   slowTime: 0
   dotTime: 0
   dotDamage: 0
+  targetSpotTf: {fileID: 5824243940381422805}
   hpSlider: {fileID: 7256901569083789837}
   rigid: {fileID: 0}
 --- !u!61 &8124658118983439031
@@ -239,7 +239,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrary
   m_Library: []
-  m_SpriteLibraryAsset: {fileID: 7108339969198208228, guid: 33d34531351da624da51abd897a8c865, type: 3}
+  m_SpriteLibraryAsset: {fileID: 7108339969198208228, guid: daf16207928b26740b2f2d149e65267e, type: 3}
 --- !u!114 &6186891354218718788
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -255,7 +255,7 @@ MonoBehaviour:
   m_CategoryHash: 6.93186e-30
   m_labelHash: 1.2079726e-29
   m_SpriteKey: 0
-  m_SpriteHash: 99362693
+  m_SpriteHash: 527637491
 --- !u!1 &2617995332487527524
 GameObject:
   m_ObjectHideFlags: 0

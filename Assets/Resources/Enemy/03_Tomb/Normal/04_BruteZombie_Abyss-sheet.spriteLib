@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 04_BruteZombie_Abyss-sheet_0
+      m_Hash: 443327859
+      m_Sprite: {fileID: 2867156202145087117, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2867156202145087117, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_1
+      m_Hash: 762025445
+      m_Sprite: {fileID: 6995858719856144214, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6995858719856144214, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_2
+      m_Hash: 878888031
+      m_Sprite: {fileID: -6462580868534774321, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6462580868534774321, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_3
+      m_Hash: 57013449
+      m_Sprite: {fileID: -3524073896170646739, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3524073896170646739, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_4
+      m_Hash: 486629738
+      m_Sprite: {fileID: 7269993882724510779, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7269993882724510779, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_5
+      m_Hash: 705057276
+      m_Sprite: {fileID: -3889344774016255206, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3889344774016255206, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 04_BruteZombie_Abyss-sheet_6
+      m_Hash: 856621126
+      m_Sprite: {fileID: -844005354611272681, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -844005354611272681, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_7
+      m_Hash: 67645648
+      m_Sprite: {fileID: -2099659016313348792, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2099659016313348792, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_8
+      m_Hash: 347548993
+      m_Sprite: {fileID: -6507361013464309864, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6507361013464309864, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_9
+      m_Hash: 598744535
+      m_Sprite: {fileID: -554143660427036443, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -554143660427036443, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_10
+      m_Hash: 618046019
+      m_Sprite: {fileID: 1148469216649500652, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1148469216649500652, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_11
+      m_Hash: 332501717
+      m_Sprite: {fileID: -5776655913778695952, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5776655913778695952, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 04_BruteZombie_Abyss-sheet_12
+      m_Hash: 181977967
+      m_Sprite: {fileID: -7665959401458072104, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7665959401458072104, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_13
+      m_Hash: 1038087161
+      m_Sprite: {fileID: 6874619612061183800, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6874619612061183800, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_14
+      m_Hash: 599483994
+      m_Sprite: {fileID: -6858203267946027835, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6858203267946027835, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_15
+      m_Hash: 347887308
+      m_Sprite: {fileID: -8492319408670566094, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8492319408670566094, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_16
+      m_Hash: 229967734
+      m_Sprite: {fileID: -4806142674036386355, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4806142674036386355, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    - m_Name: 04_BruteZombie_Abyss-sheet_17
+      m_Hash: 984758240
+      m_Sprite: {fileID: -1282516213868558535, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1282516213868558535, guid: 1ec284568932004428a0fb665511d63b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328129524606433
+  m_Version: 1

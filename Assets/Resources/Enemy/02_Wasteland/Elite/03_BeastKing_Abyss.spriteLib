@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_BeastKing_Abyss_6
+      m_Hash: 61752829
+      m_Sprite: {fileID: -969711600, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -969711600, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_7
+      m_Hash: 883520875
+      m_Sprite: {fileID: -1677197493, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1677197493, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_8
+      m_Hash: 605448442
+      m_Sprite: {fileID: 437007606, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 437007606, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_9
+      m_Hash: 319903852
+      m_Sprite: {fileID: -255922418, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -255922418, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_10
+      m_Hash: 953510146
+      m_Sprite: {fileID: -794722944, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -794722944, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_11
+      m_Hash: 265443732
+      m_Sprite: {fileID: -1890039773, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1890039773, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_BeastKing_Abyss_18
+      m_Hash: 906944816
+      m_Sprite: {fileID: 1269710665, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1269710665, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_19
+      m_Hash: 17420710
+      m_Sprite: {fileID: -1998551097, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1998551097, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_20
+      m_Hash: 335035073
+      m_Sprite: {fileID: -1635086729, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1635086729, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_21
+      m_Hash: 620694103
+      m_Sprite: {fileID: 1795928064, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1795928064, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_22
+      m_Hash: 1039555565
+      m_Sprite: {fileID: -1799377411, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1799377411, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_23
+      m_Hash: 183593851
+      m_Sprite: {fileID: 1781962280, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1781962280, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_BeastKing_Abyss_48
+      m_Hash: 192484725
+      m_Sprite: {fileID: -24957066, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -24957066, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_49
+      m_Hash: 1014900195
+      m_Sprite: {fileID: 598420436, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 598420436, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_50
+      m_Hash: 481930246
+      m_Sprite: {fileID: 1847144974, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1847144974, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_51
+      m_Hash: 733912208
+      m_Sprite: {fileID: -880042118, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -880042118, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_52
+      m_Hash: 850906410
+      m_Sprite: {fileID: -630310299, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -630310299, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    - m_Name: 03_BeastKing_Abyss_53
+      m_Hash: 95485372
+      m_Sprite: {fileID: 490834789, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 490834789, guid: 5814d61e7a727ef4fb818179d1d77086, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328031843151433
+  m_Version: 1

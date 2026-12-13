@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_Zombie_Normal-sheet_0
+      m_Hash: 184113502
+      m_Sprite: {fileID: -2637085863123780801, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2637085863123780801, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_1
+      m_Hash: 1040083400
+      m_Sprite: {fileID: -6790049072190724164, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6790049072190724164, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_2
+      m_Hash: 620181618
+      m_Sprite: {fileID: -8182831653396420133, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8182831653396420133, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_3
+      m_Hash: 334498020
+      m_Sprite: {fileID: -3936592222493705476, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3936592222493705476, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_4
+      m_Hash: 227843399
+      m_Sprite: {fileID: 1628157146697720439, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1628157146697720439, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_5
+      m_Hash: 982756817
+      m_Sprite: {fileID: 6844462022939712037, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6844462022939712037, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_Zombie_Normal-sheet_6
+      m_Hash: 597359723
+      m_Sprite: {fileID: 2789798902507294929, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2789798902507294929, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_7
+      m_Hash: 345885949
+      m_Sprite: {fileID: -363512730071034704, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -363512730071034704, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_8
+      m_Hash: 69390700
+      m_Sprite: {fileID: 5472130144568593981, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5472130144568593981, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_9
+      m_Hash: 858120698
+      m_Sprite: {fileID: 1651425662333707984, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1651425662333707984, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_10
+      m_Hash: 567897034
+      m_Sprite: {fileID: -7566752034986504417, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7566752034986504417, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_11
+      m_Hash: 383671132
+      m_Sprite: {fileID: -8876432109413180206, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8876432109413180206, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_Zombie_Normal-sheet_12
+      m_Hash: 265751270
+      m_Sprite: {fileID: -9048107537199570595, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -9048107537199570595, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_13
+      m_Hash: 953170544
+      m_Sprite: {fileID: -335407814202012451, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -335407814202012451, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_14
+      m_Hash: 649375699
+      m_Sprite: {fileID: 8247871374657880410, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 8247871374657880410, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_15
+      m_Hash: 296984389
+      m_Sprite: {fileID: -1786978977600060152, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1786978977600060152, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_16
+      m_Hash: 146460415
+      m_Sprite: {fileID: -4062187874140054708, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4062187874140054708, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    - m_Name: 03_Zombie_Normal-sheet_17
+      m_Hash: 1069416041
+      m_Sprite: {fileID: -3023234378068580783, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3023234378068580783, guid: 6abfa8a18039eeb448577fb4388d22e7, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328129594763967
+  m_Version: 1

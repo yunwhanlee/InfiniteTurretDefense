@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: c57dbd7772cbe964b80da772373fdb03
+guid: 0a574538577946a4497081ece7ef1a72
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1619592648758600685
-    second: 05_DesertAnt_Abyss_0
+      213: -6481053549972015026
+    second: 05_DesertAnt_Abyss-sheet_0
+  - first:
+      213: -1132054173448098052
+    second: 05_DesertAnt_Abyss-sheet_1
+  - first:
+      213: -3671631196419278346
+    second: 05_DesertAnt_Abyss-sheet_2
+  - first:
+      213: -6066999818435811553
+    second: 05_DesertAnt_Abyss-sheet_3
+  - first:
+      213: 5778865817823322224
+    second: 05_DesertAnt_Abyss-sheet_4
+  - first:
+      213: -4276642927272392440
+    second: 05_DesertAnt_Abyss-sheet_5
+  - first:
+      213: 561984940341719741
+    second: 05_DesertAnt_Abyss-sheet_6
+  - first:
+      213: -6999843990653639609
+    second: 05_DesertAnt_Abyss-sheet_7
+  - first:
+      213: 4362419093441065408
+    second: 05_DesertAnt_Abyss-sheet_8
+  - first:
+      213: -1868708615070147732
+    second: 05_DesertAnt_Abyss-sheet_9
+  - first:
+      213: -4650516548662831981
+    second: 05_DesertAnt_Abyss-sheet_10
+  - first:
+      213: -2822431267058294591
+    second: 05_DesertAnt_Abyss-sheet_11
+  - first:
+      213: -7989624530580423514
+    second: 05_DesertAnt_Abyss-sheet_12
+  - first:
+      213: -3183645071196029213
+    second: 05_DesertAnt_Abyss-sheet_13
+  - first:
+      213: 6447474853643495930
+    second: 05_DesertAnt_Abyss-sheet_14
+  - first:
+      213: -3837646024442642445
+    second: 05_DesertAnt_Abyss-sheet_15
+  - first:
+      213: 2022482301554263452
+    second: 05_DesertAnt_Abyss-sheet_16
+  - first:
+      213: -2533403136470802789
+    second: 05_DesertAnt_Abyss-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 24
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +126,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -116,20 +167,394 @@ TextureImporter:
       name: 05_DesertAnt_Abyss_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 0
-        width: 21
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 31cd8e1211d0689e0800000000000000
-      internalID: -1619592648758600685
+      spriteID: 9441f07c4bc5dae438f23fd7e32acb88
+      internalID: 1226638344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aa7b3670ad00344aa67c770b4038cd7
+      internalID: -840017386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb1c738f2a0e69245a5c143b0b24fd07
+      internalID: -202638739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1c22dfa82eefe24fa9d7ff64983bc15
+      internalID: -895104207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a1ca67304f07b4479c83c1e6f4a1e83
+      internalID: -1090500677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67a61f383cc41747ae8cae7295b60f4
+      internalID: 501670606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18eea753f5eadf8418442233ab011ff7
+      internalID: 1408624789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00b8eded75c774e4187e0b61b42799a2
+      internalID: -2051447767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f700d3251fb195b4da340595d985c4b0
+      internalID: 1246852182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937f4d62d6e0a034f971d520ab747eaf
+      internalID: -1345528143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50eb9d389dcf88d4699533a307bcff20
+      internalID: -1174165594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db0d81677a92de43af2a98331f094af
+      internalID: 1975799824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f94f1ced9fdac40be925cdb3bcfc20
+      internalID: 1245589894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 373fc653b3fac8a4cbad3a04b87599d9
+      internalID: 805043019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feebbdb29aa2eb14c882ba7c1fd89766
+      internalID: 1399725895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60ba91c045ab61f46a3dc5d376d859c2
+      internalID: 2097240579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4be6130df82cf429deb6c10d1b5138
+      internalID: 237792424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_DesertAnt_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85bdcf97c01d25146845df346eb9c87d
+      internalID: -171793636
       vertices: []
       indices: 
       edges: []
@@ -138,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: dd388d25907a6f64fa9f3c1c46e05545
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      05_DesertAnt_Abyss_0: -1619592648758600685
+      05_DesertAnt_Abyss_0: 1226638344
+      05_DesertAnt_Abyss_1: -840017386
+      05_DesertAnt_Abyss_10: -1174165594
+      05_DesertAnt_Abyss_11: 1975799824
+      05_DesertAnt_Abyss_12: 1245589894
+      05_DesertAnt_Abyss_13: 805043019
+      05_DesertAnt_Abyss_14: 1399725895
+      05_DesertAnt_Abyss_15: 2097240579
+      05_DesertAnt_Abyss_16: 237792424
+      05_DesertAnt_Abyss_17: -171793636
+      05_DesertAnt_Abyss_2: -202638739
+      05_DesertAnt_Abyss_3: -895104207
+      05_DesertAnt_Abyss_4: -1090500677
+      05_DesertAnt_Abyss_5: 501670606
+      05_DesertAnt_Abyss_6: 1408624789
+      05_DesertAnt_Abyss_7: -2051447767
+      05_DesertAnt_Abyss_8: 1246852182
+      05_DesertAnt_Abyss_9: -1345528143
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

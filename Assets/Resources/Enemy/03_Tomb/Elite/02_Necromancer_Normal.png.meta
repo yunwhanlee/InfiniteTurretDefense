@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: 19e881005f730b34699297ca9d82ab3f
+guid: 94585192ba8dc6f41ae536272400a433
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8008087985024004011
-    second: 02_Necromancer_Normal_0
+      213: -9214222454350795552
+    second: 02_Necromancer_Normal-sheet_0
+  - first:
+      213: -6837390475880040933
+    second: 02_Necromancer_Normal-sheet_1
+  - first:
+      213: -7771618980350527211
+    second: 02_Necromancer_Normal-sheet_2
+  - first:
+      213: 9125510610611813365
+    second: 02_Necromancer_Normal-sheet_3
+  - first:
+      213: -6290748256153447402
+    second: 02_Necromancer_Normal-sheet_4
+  - first:
+      213: -4439571383638972223
+    second: 02_Necromancer_Normal-sheet_5
+  - first:
+      213: 3740879498222861734
+    second: 02_Necromancer_Normal-sheet_6
+  - first:
+      213: 530338495975438504
+    second: 02_Necromancer_Normal-sheet_7
+  - first:
+      213: 2603883286720418194
+    second: 02_Necromancer_Normal-sheet_8
+  - first:
+      213: -550545526477557874
+    second: 02_Necromancer_Normal-sheet_9
+  - first:
+      213: -7321973791142784434
+    second: 02_Necromancer_Normal-sheet_10
+  - first:
+      213: 1027605842230624275
+    second: 02_Necromancer_Normal-sheet_11
+  - first:
+      213: 2197202934742058889
+    second: 02_Necromancer_Normal-sheet_12
+  - first:
+      213: 102031255347255276
+    second: 02_Necromancer_Normal-sheet_13
+  - first:
+      213: 7771271350788310047
+    second: 02_Necromancer_Normal-sheet_14
+  - first:
+      213: -2468116977569296498
+    second: 02_Necromancer_Normal-sheet_15
+  - first:
+      213: 1661796465849692820
+    second: 02_Necromancer_Normal-sheet_16
+  - first:
+      213: 8526216264357195928
+    second: 02_Necromancer_Normal-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +126,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -113,23 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_Necromancer_Normal_0
+      name: 02_Necromancer_Normal-sheet_0
       rect:
         serializedVersion: 2
-        x: 2
-        y: 0
-        width: 28
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bafed6df791722f60800000000000000
-      internalID: 8008087985024004011
+      spriteID: 0ec2efe2f71802080800000000000000
+      internalID: -9214222454350795552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16f7869695bc11a0800000000000000
+      internalID: -6837390475880040933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519f58296b9a52490800000000000000
+      internalID: -7771618980350527211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb33932d8354ae70800000000000000
+      internalID: 9125510610611813365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614d0947ac5c2b8a0800000000000000
+      internalID: -6290748256153447402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8a53339597362c0800000000000000
+      internalID: -4439571383638972223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad7d1765164ae330800000000000000
+      internalID: 3740879498222861734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8b45f5d042c5700800000000000000
+      internalID: 530338495975438504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2911c85ad0ad22420800000000000000
+      internalID: 2603883286720418194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8fef95b2c11c58f0800000000000000
+      internalID: -550545526477557874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42d63461af136a90800000000000000
+      internalID: -7321973791142784434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310c54ba11ac24e00800000000000000
+      internalID: 1027605842230624275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9870fb88d680e7e10800000000000000
+      internalID: 2197202934742058889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7d5fad2ec7a6100800000000000000
+      internalID: 102031255347255276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1448ec9e1a19db60800000000000000
+      internalID: 7771271350788310047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f0fdf7fac7fbdd0800000000000000
+      internalID: -2468116977569296498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49278f3c413ef0710800000000000000
+      internalID: 1661796465849692820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Necromancer_Normal-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8903b23c484335670800000000000000
+      internalID: 8526216264357195928
       vertices: []
       indices: 
       edges: []
@@ -138,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: cc17878a44b72b6448f71d1d090a4622
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      02_Necromancer_Normal_0: 8008087985024004011
+      02_Necromancer_Normal-sheet_0: -9214222454350795552
+      02_Necromancer_Normal-sheet_1: -6837390475880040933
+      02_Necromancer_Normal-sheet_10: -7321973791142784434
+      02_Necromancer_Normal-sheet_11: 1027605842230624275
+      02_Necromancer_Normal-sheet_12: 2197202934742058889
+      02_Necromancer_Normal-sheet_13: 102031255347255276
+      02_Necromancer_Normal-sheet_14: 7771271350788310047
+      02_Necromancer_Normal-sheet_15: -2468116977569296498
+      02_Necromancer_Normal-sheet_16: 1661796465849692820
+      02_Necromancer_Normal-sheet_17: 8526216264357195928
+      02_Necromancer_Normal-sheet_2: -7771618980350527211
+      02_Necromancer_Normal-sheet_3: 9125510610611813365
+      02_Necromancer_Normal-sheet_4: -6290748256153447402
+      02_Necromancer_Normal-sheet_5: -4439571383638972223
+      02_Necromancer_Normal-sheet_6: 3740879498222861734
+      02_Necromancer_Normal-sheet_7: 530338495975438504
+      02_Necromancer_Normal-sheet_8: 2603883286720418194
+      02_Necromancer_Normal-sheet_9: -550545526477557874
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

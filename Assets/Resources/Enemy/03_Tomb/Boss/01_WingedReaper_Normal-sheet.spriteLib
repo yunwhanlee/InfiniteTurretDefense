@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 01_WingedReaper_Normal-sheet_0
+      m_Hash: 945434866
+      m_Sprite: {fileID: 8659045612552181101, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 8659045612552181101, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_1
+      m_Hash: 257753188
+      m_Sprite: {fileID: 5766031613192843309, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5766031613192843309, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_2
+      m_Hash: 374624734
+      m_Sprite: {fileID: -6112156400470561378, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6112156400470561378, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_3
+      m_Hash: 559112520
+      m_Sprite: {fileID: -1532428943816150572, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1532428943816150572, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_4
+      m_Hash: 1060631787
+      m_Sprite: {fileID: -1665806691935187455, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1665806691935187455, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_5
+      m_Hash: 137413757
+      m_Sprite: {fileID: 5840640127530717041, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5840640127530717041, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 01_WingedReaper_Normal-sheet_6
+      m_Hash: 288986567
+      m_Sprite: {fileID: -123195180383258315, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -123195180383258315, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_7
+      m_Hash: 641639761
+      m_Sprite: {fileID: 1509808808589352482, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1509808808589352482, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_8
+      m_Hash: 914471104
+      m_Sprite: {fileID: -8683773857614219870, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8683773857614219870, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_9
+      m_Hash: 25593942
+      m_Sprite: {fileID: 1551176524431106221, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1551176524431106221, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_10
+      m_Hash: 1045112672
+      m_Sprite: {fileID: 5916220804223925856, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5916220804223925856, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_11
+      m_Hash: 155981814
+      m_Sprite: {fileID: -7206229580100304409, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7206229580100304409, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 01_WingedReaper_Normal-sheet_12
+      m_Hash: 272975436
+      m_Sprite: {fileID: -8181456400866475423, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8181456400866475423, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_13
+      m_Hash: 658667226
+      m_Sprite: {fileID: 5744097215651596799, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5744097215651596799, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_14
+      m_Hash: 958849913
+      m_Sprite: {fileID: -6430442398452026108, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6430442398452026108, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_15
+      m_Hash: 237097967
+      m_Sprite: {fileID: 7176633477281431212, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7176633477281431212, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_16
+      m_Hash: 388530773
+      m_Sprite: {fileID: 6913653751660880452, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6913653751660880452, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    - m_Name: 01_WingedReaper_Normal-sheet_17
+      m_Hash: 539996867
+      m_Sprite: {fileID: -2771218677199988873, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2771218677199988873, guid: 8df9b84a4d765e6449b72cda356b8a00, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328133284046822
+  m_Version: 1

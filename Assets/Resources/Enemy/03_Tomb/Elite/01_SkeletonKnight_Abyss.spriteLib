@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_0
+      m_Hash: 543190601
+      m_Sprite: {fileID: 3006741991107602577, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3006741991107602577, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_1
+      m_Hash: 392650463
+      m_Sprite: {fileID: 3842289796042811735, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3842289796042811735, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_2
+      m_Hash: 242093925
+      m_Sprite: {fileID: 7553319226838184771, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7553319226838184771, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_3
+      m_Hash: 963198963
+      m_Sprite: {fileID: -8634703996914743235, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8634703996914743235, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_4
+      m_Hash: 655206992
+      m_Sprite: {fileID: -8574638193242592679, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8574638193242592679, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_5
+      m_Hash: 269130438
+      m_Sprite: {fileID: 1077545627456360698, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1077545627456360698, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_6
+      m_Hash: 151243644
+      m_Sprite: {fileID: 1508260960811010889, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1508260960811010889, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_7
+      m_Hash: 1040514026
+      m_Sprite: {fileID: -7562483121321680772, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7562483121321680772, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_8
+      m_Hash: 784066171
+      m_Sprite: {fileID: -5149190941682417410, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5149190941682417410, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_9
+      m_Hash: 431806189
+      m_Sprite: {fileID: -4127122841497758972, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4127122841497758972, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_10
+      m_Hash: 580941626
+      m_Sprite: {fileID: -2763847858234504644, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2763847858234504644, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_11
+      m_Hash: 363284396
+      m_Sprite: {fileID: -6697495206746157974, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6697495206746157974, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_12
+      m_Hash: 212735510
+      m_Sprite: {fileID: 4780291825475703941, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4780291825475703941, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_13
+      m_Hash: 1000941184
+      m_Sprite: {fileID: 7675090292848952718, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7675090292848952718, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_14
+      m_Hash: 634237731
+      m_Sprite: {fileID: 5052046508311340590, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5052046508311340590, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_15
+      m_Hash: 315261877
+      m_Sprite: {fileID: 1352683144632090738, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1352683144632090738, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_16
+      m_Hash: 197382671
+      m_Sprite: {fileID: 7487366252607575883, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7487366252607575883, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    - m_Name: 01_SkeletonKnight_Abyss-sheet_17
+      m_Hash: 1019536025
+      m_Sprite: {fileID: 9109231494516456684, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 9109231494516456684, guid: 8fb905555cdaf03479ab8a04564ef902, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328131578207764
+  m_Version: 1

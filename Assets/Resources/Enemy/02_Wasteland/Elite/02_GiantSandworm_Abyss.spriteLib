@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_GiantSandworm_Abyss_6
+      m_Hash: 834835395
+      m_Sprite: {fileID: 2031777142, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2031777142, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_7
+      m_Hash: 113615701
+      m_Sprite: {fileID: -762316643, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -762316643, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_8
+      m_Hash: 377142980
+      m_Sprite: {fileID: -963921000, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -963921000, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_9
+      m_Hash: 561876562
+      m_Sprite: {fileID: 652272594, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 652272594, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_10
+      m_Hash: 969283711
+      m_Sprite: {fileID: -1939363501, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1939363501, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_11
+      m_Hash: 247539945
+      m_Sprite: {fileID: -1975754425, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1975754425, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_GiantSandworm_Abyss_18
+      m_Hash: 924684365
+      m_Sprite: {fileID: -823601004, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -823601004, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_19
+      m_Hash: 1745115
+      m_Sprite: {fileID: -549481217, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -549481217, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_20
+      m_Hash: 317410236
+      m_Sprite: {fileID: 602072531, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 602072531, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_21
+      m_Hash: 636255018
+      m_Sprite: {fileID: 1815055222, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1815055222, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_22
+      m_Hash: 1021651600
+      m_Sprite: {fileID: 670000062, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 670000062, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_23
+      m_Hash: 199367174
+      m_Sprite: {fileID: -1246440601, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1246440601, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_GiantSandworm_Abyss_30
+      m_Hash: 200309501
+      m_Sprite: {fileID: 540130432, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 540130432, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_31
+      m_Hash: 1022839403
+      m_Sprite: {fileID: -605582216, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -605582216, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_32
+      m_Hash: 637410257
+      m_Sprite: {fileID: -245699766, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -245699766, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_33
+      m_Hash: 318319431
+      m_Sprite: {fileID: 1809739765, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1809739765, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_34
+      m_Hash: 211664612
+      m_Sprite: {fileID: -2058342604, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2058342604, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    - m_Name: 02_GiantSandworm_Abyss_35
+      m_Hash: 999984754
+      m_Sprite: {fileID: 1094195729, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1094195729, guid: 018fe553aacb6d9468bac81eae85491d, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328031455406439
+  m_Version: 1

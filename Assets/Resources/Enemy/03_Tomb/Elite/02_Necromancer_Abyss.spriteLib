@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_Necromancer_Abyss-sheet_0
+      m_Hash: 988664216
+      m_Sprite: {fileID: 4243573062273499643, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4243573062273499643, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_1
+      m_Hash: 233496846
+      m_Sprite: {fileID: 7632609853488523121, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7632609853488523121, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_2
+      m_Hash: 350466228
+      m_Sprite: {fileID: -4057149539066874018, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4057149539066874018, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_3
+      m_Hash: 602177570
+      m_Sprite: {fileID: -375097383366449993, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -375097383366449993, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_4
+      m_Hash: 1031804289
+      m_Sprite: {fileID: -1228291723737099640, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1228291723737099640, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_5
+      m_Hash: 176629015
+      m_Sprite: {fileID: 4000176369120734471, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4000176369120734471, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_Necromancer_Abyss-sheet_6
+      m_Hash: 328103085
+      m_Sprite: {fileID: -8475271507722453668, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8475271507722453668, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_7
+      m_Hash: 612975675
+      m_Sprite: {fileID: -6948559369567093376, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6948559369567093376, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_8
+      m_Hash: 875977130
+      m_Sprite: {fileID: -5470189693413478733, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5470189693413478733, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_9
+      m_Hash: 53569852
+      m_Sprite: {fileID: -9072104527722234984, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -9072104527722234984, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_10
+      m_Hash: 334371015
+      m_Sprite: {fileID: -3411753722893944872, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3411753722893944872, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_11
+      m_Hash: 619259985
+      m_Sprite: {fileID: -544941818665127856, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -544941818665127856, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_Necromancer_Abyss-sheet_12
+      m_Hash: 1038121451
+      m_Sprite: {fileID: 4429703713924077900, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4429703713924077900, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_13
+      m_Hash: 182929789
+      m_Sprite: {fileID: 8726821329863424783, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 8726821329863424783, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_14
+      m_Hash: 344186078
+      m_Sprite: {fileID: -1976518268578007714, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1976518268578007714, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_15
+      m_Hash: 595913800
+      m_Sprite: {fileID: 7192501326770535987, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7192501326770535987, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_16
+      m_Hash: 982367730
+      m_Sprite: {fileID: -5311115347983935700, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5311115347983935700, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    - m_Name: 02_Necromancer_Abyss-sheet_17
+      m_Hash: 227183972
+      m_Sprite: {fileID: 2583579425243188121, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2583579425243188121, guid: a53d743c11efd384484354c48a8b4931, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328131893241239
+  m_Version: 1

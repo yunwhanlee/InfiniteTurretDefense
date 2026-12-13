@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: e76cd6a7d5bab7a47abd98652f8a5bd8
+guid: 8fb905555cdaf03479ab8a04564ef902
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7252230285874756076
-    second: 01_SkeletonKnight_Abyss_0
+      213: 3006741991107602577
+    second: 01_SkeletonKnight_Abyss-sheet_0
+  - first:
+      213: 3842289796042811735
+    second: 01_SkeletonKnight_Abyss-sheet_1
+  - first:
+      213: 7553319226838184771
+    second: 01_SkeletonKnight_Abyss-sheet_2
+  - first:
+      213: -8634703996914743235
+    second: 01_SkeletonKnight_Abyss-sheet_3
+  - first:
+      213: -8574638193242592679
+    second: 01_SkeletonKnight_Abyss-sheet_4
+  - first:
+      213: 1077545627456360698
+    second: 01_SkeletonKnight_Abyss-sheet_5
+  - first:
+      213: 1508260960811010889
+    second: 01_SkeletonKnight_Abyss-sheet_6
+  - first:
+      213: -7562483121321680772
+    second: 01_SkeletonKnight_Abyss-sheet_7
+  - first:
+      213: -5149190941682417410
+    second: 01_SkeletonKnight_Abyss-sheet_8
+  - first:
+      213: -4127122841497758972
+    second: 01_SkeletonKnight_Abyss-sheet_9
+  - first:
+      213: -2763847858234504644
+    second: 01_SkeletonKnight_Abyss-sheet_10
+  - first:
+      213: -6697495206746157974
+    second: 01_SkeletonKnight_Abyss-sheet_11
+  - first:
+      213: 4780291825475703941
+    second: 01_SkeletonKnight_Abyss-sheet_12
+  - first:
+      213: 7675090292848952718
+    second: 01_SkeletonKnight_Abyss-sheet_13
+  - first:
+      213: 5052046508311340590
+    second: 01_SkeletonKnight_Abyss-sheet_14
+  - first:
+      213: 1352683144632090738
+    second: 01_SkeletonKnight_Abyss-sheet_15
+  - first:
+      213: 7487366252607575883
+    second: 01_SkeletonKnight_Abyss-sheet_16
+  - first:
+      213: 9109231494516456684
+    second: 01_SkeletonKnight_Abyss-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +126,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -113,23 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_SkeletonKnight_Abyss_0
+      name: 01_SkeletonKnight_Abyss-sheet_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 0
-        width: 23
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ce9f4e2650915a460800000000000000
-      internalID: 7252230285874756076
+      spriteID: 198283719e71ab920800000000000000
+      internalID: 3006741991107602577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7596d31563e825530800000000000000
+      internalID: 3842289796042811735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34371de41d7c2d860800000000000000
+      internalID: 7553319226838184771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d384043a67e5b2880800000000000000
+      internalID: -8634703996914743235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a274e5ef3c00980800000000000000
+      internalID: -8574638193242592679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0dfc10a0634fe00800000000000000
+      internalID: 1077545627456360698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bcabd4a5b6ee410800000000000000
+      internalID: 1508260960811010889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70ebbd3ba9ac0790800000000000000
+      internalID: -7562483121321680772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef04c50ce166a88b0800000000000000
+      internalID: -5149190941682417410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403102064a389b6c0800000000000000
+      internalID: -4127122841497758972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a45b43407d4a9d0800000000000000
+      internalID: -2763847858234504644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c83052897bd03a0800000000000000
+      internalID: -6697495206746157974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584de249612075240800000000000000
+      internalID: 4780291825475703941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e858f4cf4f5638a60800000000000000
+      internalID: 7675090292848952718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2666ac48897c1640800000000000000
+      internalID: 5052046508311340590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27044793722b5c210800000000000000
+      internalID: 1352683144632090738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b471ceddfe778e760800000000000000
+      internalID: 7487366252607575883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_SkeletonKnight_Abyss-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec347f08cd7a6e70800000000000000
+      internalID: 9109231494516456684
       vertices: []
       indices: 
       edges: []
@@ -138,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2b418d4b94339614fa3c69bddf03c21b
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_SkeletonKnight_Abyss_0: 7252230285874756076
+      01_SkeletonKnight_Abyss-sheet_0: 3006741991107602577
+      01_SkeletonKnight_Abyss-sheet_1: 3842289796042811735
+      01_SkeletonKnight_Abyss-sheet_10: -2763847858234504644
+      01_SkeletonKnight_Abyss-sheet_11: -6697495206746157974
+      01_SkeletonKnight_Abyss-sheet_12: 4780291825475703941
+      01_SkeletonKnight_Abyss-sheet_13: 7675090292848952718
+      01_SkeletonKnight_Abyss-sheet_14: 5052046508311340590
+      01_SkeletonKnight_Abyss-sheet_15: 1352683144632090738
+      01_SkeletonKnight_Abyss-sheet_16: 7487366252607575883
+      01_SkeletonKnight_Abyss-sheet_17: 9109231494516456684
+      01_SkeletonKnight_Abyss-sheet_2: 7553319226838184771
+      01_SkeletonKnight_Abyss-sheet_3: -8634703996914743235
+      01_SkeletonKnight_Abyss-sheet_4: -8574638193242592679
+      01_SkeletonKnight_Abyss-sheet_5: 1077545627456360698
+      01_SkeletonKnight_Abyss-sheet_6: 1508260960811010889
+      01_SkeletonKnight_Abyss-sheet_7: -7562483121321680772
+      01_SkeletonKnight_Abyss-sheet_8: -5149190941682417410
+      01_SkeletonKnight_Abyss-sheet_9: -4127122841497758972
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

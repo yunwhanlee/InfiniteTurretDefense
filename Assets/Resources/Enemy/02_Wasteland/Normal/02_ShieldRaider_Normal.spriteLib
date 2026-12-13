@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_ShieldRaider_Normal_6
+      m_Hash: 95227972
+      m_Sprite: {fileID: 1739957506, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1739957506, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_7
+      m_Hash: 850010322
+      m_Sprite: {fileID: -2144424947, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2144424947, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_8
+      m_Hash: 571817283
+      m_Sprite: {fileID: -2126639629, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2126639629, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_9
+      m_Hash: 353504725
+      m_Sprite: {fileID: 1389179484, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1389179484, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_10
+      m_Hash: 170811775
+      m_Sprite: {fileID: 1376851432, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1376851432, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_11
+      m_Hash: 1026118121
+      m_Sprite: {fileID: -1294970798, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1294970798, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_ShieldRaider_Normal_12
+      m_Hash: 606077011
+      m_Sprite: {fileID: -73396811, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -73396811, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_13
+      m_Hash: 321335493
+      m_Sprite: {fileID: 1715934761, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1715934761, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_14
+      m_Hash: 222537062
+      m_Sprite: {fileID: -2103180846, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2103180846, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_15
+      m_Hash: 977573360
+      m_Sprite: {fileID: -41738545, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -41738545, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_16
+      m_Hash: 592299082
+      m_Sprite: {fileID: -183696707, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -183696707, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_17
+      m_Hash: 340456668
+      m_Sprite: {fileID: 1948129509, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1948129509, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_ShieldRaider_Normal_24
+      m_Hash: 644806309
+      m_Sprite: {fileID: 508176414, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 508176414, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_25
+      m_Hash: 292144691
+      m_Sprite: {fileID: 924260029, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 924260029, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_26
+      m_Hash: 140547977
+      m_Sprite: {fileID: 1671868306, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1671868306, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_27
+      m_Hash: 1063757599
+      m_Sprite: {fileID: 1117310432, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1117310432, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_28
+      m_Hash: 802732686
+      m_Sprite: {fileID: -1564972182, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1564972182, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    - m_Name: 02_ShieldRaider_Normal_29
+      m_Hash: 417303064
+      m_Sprite: {fileID: -992422617, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -992422617, guid: 78584dccd6a1cef4e9af4e5ae3b05bf5, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639328017721230834
+  m_Version: 1
