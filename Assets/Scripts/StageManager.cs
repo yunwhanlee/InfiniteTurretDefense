@@ -54,6 +54,9 @@ public class StageManager : MonoBehaviour
     [Header("스테이지1. 몬스터 스프라이트 에셋")]
     public SpriteLibraryAsset[] stage1_MonsterSprLibAstArr;
 
+    [Header("스테이지1. 엘리트몬스터 스프라이트 에셋")]
+    public SpriteLibraryAsset[] stage1_EliteSprLibAstArr;
+
     [Header("스테이지1. 보스 스프라이트 에셋")]
     public SpriteLibraryAsset[] stage1_BossSprLibAstArr;
 

@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: b2a749a3b68b6d449b52bd6470dc9bed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -922017594181321536
+    second: 06_ArcaneCultist_Abyss-sheet_0
+  - first:
+      213: -7282195111046252242
+    second: 06_ArcaneCultist_Abyss-sheet_1
+  - first:
+      213: -7424670008042107419
+    second: 06_ArcaneCultist_Abyss-sheet_2
+  - first:
+      213: -52199418777164474
+    second: 06_ArcaneCultist_Abyss-sheet_3
+  - first:
+      213: -6420089042541755498
+    second: 06_ArcaneCultist_Abyss-sheet_4
+  - first:
+      213: 9055310474046125128
+    second: 06_ArcaneCultist_Abyss-sheet_5
+  - first:
+      213: 2894642928123088213
+    second: 06_ArcaneCultist_Abyss-sheet_6
+  - first:
+      213: 5424674055998153708
+    second: 06_ArcaneCultist_Abyss-sheet_7
+  - first:
+      213: -6973487461306613767
+    second: 06_ArcaneCultist_Abyss-sheet_8
+  - first:
+      213: 327634601021546169
+    second: 06_ArcaneCultist_Abyss-sheet_9
+  - first:
+      213: 5904244110109904763
+    second: 06_ArcaneCultist_Abyss-sheet_10
+  - first:
+      213: -5815075675286722567
+    second: 06_ArcaneCultist_Abyss-sheet_11
+  - first:
+      213: -632873545363803853
+    second: 06_ArcaneCultist_Abyss-sheet_12
+  - first:
+      213: -1974357957559605759
+    second: 06_ArcaneCultist_Abyss-sheet_13
+  - first:
+      213: -5885756396405982064
+    second: 06_ArcaneCultist_Abyss-sheet_14
+  - first:
+      213: 3470058712600031584
+    second: 06_ArcaneCultist_Abyss-sheet_15
+  - first:
+      213: 3695781131819488573
+    second: 06_ArcaneCultist_Abyss-sheet_16
+  - first:
+      213: -7059478143489614861
+    second: 06_ArcaneCultist_Abyss-sheet_17
+  - first:
+      213: 7271583792348219010
+    second: 06_ArcaneCultist_Abyss-sheet_18
+  - first:
+      213: 8687341436070552779
+    second: 06_ArcaneCultist_Abyss-sheet_19
+  - first:
+      213: 8774456055449630712
+    second: 06_ArcaneCultist_Abyss-sheet_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 65
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc792612e55433f0800000000000000
+      internalID: -922017594181321536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 65
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e297005112270fa90800000000000000
+      internalID: -7282195111046252242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 65
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed472c17f546f890800000000000000
+      internalID: -7424670008042107419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 64
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6452e4ab7ec864ff0800000000000000
+      internalID: -52199418777164474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 64
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693cbe8e70347e6a0800000000000000
+      internalID: -6420089042541755498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 65
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844b46826eceaad70800000000000000
+      internalID: 9055310474046125128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 33
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d8f5a1866db2820800000000000000
+      internalID: 2894642928123088213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 33
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce32c021050584b40800000000000000
+      internalID: 5424674055998153708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 51
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffbd2fd912393f90800000000000000
+      internalID: -6973487461306613767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 55
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be140a0fedfb8400800000000000000
+      internalID: 327634601021546169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 44
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f0b427cb610f150800000000000000
+      internalID: 5904244110109904763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 33
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f72580ab73bc4fa0800000000000000
+      internalID: -5815075675286722567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 33
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33139d41dd49737f0800000000000000
+      internalID: -632873545363803853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 33
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106a130f5eba994e0800000000000000
+      internalID: -1974357957559605759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 33
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cfcb5ddb7915ea0800000000000000
+      internalID: -5885756396405982064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06136429300282030800000000000000
+      internalID: 3470058712600031584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3511b9bb5d0a4330800000000000000
+      internalID: 3695781131819488573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 0
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbdaadf702b70e90800000000000000
+      internalID: -7059478143489614861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 0
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2864761ceead9e460800000000000000
+      internalID: 7271583792348219010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc464833203af8870800000000000000
+      internalID: 8687341436070552779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Abyss-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7b95a1b4125c970800000000000000
+      internalID: 8774456055449630712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      06_ArcaneCultist_Abyss-sheet_0: -922017594181321536
+      06_ArcaneCultist_Abyss-sheet_1: -7282195111046252242
+      06_ArcaneCultist_Abyss-sheet_10: 5904244110109904763
+      06_ArcaneCultist_Abyss-sheet_11: -5815075675286722567
+      06_ArcaneCultist_Abyss-sheet_12: -632873545363803853
+      06_ArcaneCultist_Abyss-sheet_13: -1974357957559605759
+      06_ArcaneCultist_Abyss-sheet_14: -5885756396405982064
+      06_ArcaneCultist_Abyss-sheet_15: 3470058712600031584
+      06_ArcaneCultist_Abyss-sheet_16: 3695781131819488573
+      06_ArcaneCultist_Abyss-sheet_17: -7059478143489614861
+      06_ArcaneCultist_Abyss-sheet_18: 7271583792348219010
+      06_ArcaneCultist_Abyss-sheet_19: 8687341436070552779
+      06_ArcaneCultist_Abyss-sheet_2: -7424670008042107419
+      06_ArcaneCultist_Abyss-sheet_20: 8774456055449630712
+      06_ArcaneCultist_Abyss-sheet_3: -52199418777164474
+      06_ArcaneCultist_Abyss-sheet_4: -6420089042541755498
+      06_ArcaneCultist_Abyss-sheet_5: 9055310474046125128
+      06_ArcaneCultist_Abyss-sheet_6: 2894642928123088213
+      06_ArcaneCultist_Abyss-sheet_7: 5424674055998153708
+      06_ArcaneCultist_Abyss-sheet_8: -6973487461306613767
+      06_ArcaneCultist_Abyss-sheet_9: 327634601021546169
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

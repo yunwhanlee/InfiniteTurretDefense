@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 6d6120604f9913542ab9776af146e88c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2344632921153932260
+    second: 01_WingedReaper_Abyss-sheet_0
+  - first:
+      213: -6278793270357167647
+    second: 01_WingedReaper_Abyss-sheet_1
+  - first:
+      213: -301149145610265187
+    second: 01_WingedReaper_Abyss-sheet_2
+  - first:
+      213: 401901236783051024
+    second: 01_WingedReaper_Abyss-sheet_3
+  - first:
+      213: -8382292531278040915
+    second: 01_WingedReaper_Abyss-sheet_4
+  - first:
+      213: -1954297521045300317
+    second: 01_WingedReaper_Abyss-sheet_5
+  - first:
+      213: -3994067421390445269
+    second: 01_WingedReaper_Abyss-sheet_6
+  - first:
+      213: -1312353714314882769
+    second: 01_WingedReaper_Abyss-sheet_7
+  - first:
+      213: -8731221041421085968
+    second: 01_WingedReaper_Abyss-sheet_8
+  - first:
+      213: -3090001806279528105
+    second: 01_WingedReaper_Abyss-sheet_9
+  - first:
+      213: -2351548718792796354
+    second: 01_WingedReaper_Abyss-sheet_10
+  - first:
+      213: -6700761358733009079
+    second: 01_WingedReaper_Abyss-sheet_11
+  - first:
+      213: -6372566590317957869
+    second: 01_WingedReaper_Abyss-sheet_12
+  - first:
+      213: 8872915589631917142
+    second: 01_WingedReaper_Abyss-sheet_13
+  - first:
+      213: -918877215773519697
+    second: 01_WingedReaper_Abyss-sheet_14
+  - first:
+      213: -6724118220296594322
+    second: 01_WingedReaper_Abyss-sheet_15
+  - first:
+      213: 1057078572301547305
+    second: 01_WingedReaper_Abyss-sheet_16
+  - first:
+      213: 5291367572906747243
+    second: 01_WingedReaper_Abyss-sheet_17
+  - first:
+      213: -529896513895249996
+    second: 01_WingedReaper_Abyss-sheet_18
+  - first:
+      213: -5730930715864003823
+    second: 01_WingedReaper_Abyss-sheet_19
+  - first:
+      213: -4408507677226777553
+    second: 01_WingedReaper_Abyss-sheet_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 63
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14fee5d7c0367fd0800000000000000
+      internalID: -2344632921153932260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 63
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e17f3e79ce3dd8a0800000000000000
+      internalID: -6278793270357167647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 63
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ddc77927a12dbf0800000000000000
+      internalID: -301149145610265187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 63
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0117e35ab07d39500800000000000000
+      internalID: 401901236783051024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 63
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da033c5aa5d1cab80800000000000000
+      internalID: -8382292531278040915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 47
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab1ba842c0f0e4e0800000000000000
+      internalID: -1954297521045300317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 63
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25ef0b77d83298c0800000000000000
+      internalID: -3994067421390445269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 31
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21d89eff3599cde0800000000000000
+      internalID: -1312353714314882769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 31
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f21eaa09b874d680800000000000000
+      internalID: -8731221041421085968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 31
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751b46d8abb1e15d0800000000000000
+      internalID: -3090001806279528105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 31
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37945836ee9d5fd0800000000000000
+      internalID: -2351548718792796354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 42
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f1e00eb0d1203a0800000000000000
+      internalID: -6700761358733009079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 31
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d639c03781097a0800000000000000
+      internalID: -6372566590317957869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 31
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c3902d7bde22b70800000000000000
+      internalID: 8872915589631917142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa09e996a0e7f33f0800000000000000
+      internalID: -918877215773519697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 0
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c5d73ca122fa2a0800000000000000
+      internalID: -6724118220296594322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927f5b16c5f7bae00800000000000000
+      internalID: 1057078572301547305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 13
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65a02fc5c6be6940800000000000000
+      internalID: 5291367572906747243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b74e899ded65a8f0800000000000000
+      internalID: -529896513895249996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 0
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b0d80b0e4a770b0800000000000000
+      internalID: -5730930715864003823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_WingedReaper_Abyss-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24c055ff95d1d2c0800000000000000
+      internalID: -4408507677226777553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_WingedReaper_Abyss-sheet_0: -2344632921153932260
+      01_WingedReaper_Abyss-sheet_1: -6278793270357167647
+      01_WingedReaper_Abyss-sheet_10: -2351548718792796354
+      01_WingedReaper_Abyss-sheet_11: -6700761358733009079
+      01_WingedReaper_Abyss-sheet_12: -6372566590317957869
+      01_WingedReaper_Abyss-sheet_13: 8872915589631917142
+      01_WingedReaper_Abyss-sheet_14: -918877215773519697
+      01_WingedReaper_Abyss-sheet_15: -6724118220296594322
+      01_WingedReaper_Abyss-sheet_16: 1057078572301547305
+      01_WingedReaper_Abyss-sheet_17: 5291367572906747243
+      01_WingedReaper_Abyss-sheet_18: -529896513895249996
+      01_WingedReaper_Abyss-sheet_19: -5730930715864003823
+      01_WingedReaper_Abyss-sheet_2: -301149145610265187
+      01_WingedReaper_Abyss-sheet_20: -4408507677226777553
+      01_WingedReaper_Abyss-sheet_3: 401901236783051024
+      01_WingedReaper_Abyss-sheet_4: -8382292531278040915
+      01_WingedReaper_Abyss-sheet_5: -1954297521045300317
+      01_WingedReaper_Abyss-sheet_6: -3994067421390445269
+      01_WingedReaper_Abyss-sheet_7: -1312353714314882769
+      01_WingedReaper_Abyss-sheet_8: -8731221041421085968
+      01_WingedReaper_Abyss-sheet_9: -3090001806279528105
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

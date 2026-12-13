@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 60ba7554cf45e5c4eb767aacab3976f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4351732359576701473
+    second: 06_ArcaneCultist_Normal-sheet_0
+  - first:
+      213: -1781505324218909773
+    second: 06_ArcaneCultist_Normal-sheet_1
+  - first:
+      213: 8315769363948699954
+    second: 06_ArcaneCultist_Normal-sheet_2
+  - first:
+      213: -476253769232751186
+    second: 06_ArcaneCultist_Normal-sheet_3
+  - first:
+      213: -8626599772560159836
+    second: 06_ArcaneCultist_Normal-sheet_4
+  - first:
+      213: 4180977099853818623
+    second: 06_ArcaneCultist_Normal-sheet_5
+  - first:
+      213: 1105600182373049626
+    second: 06_ArcaneCultist_Normal-sheet_6
+  - first:
+      213: -626026324981231
+    second: 06_ArcaneCultist_Normal-sheet_7
+  - first:
+      213: 143661463563465193
+    second: 06_ArcaneCultist_Normal-sheet_8
+  - first:
+      213: 9135595905886749527
+    second: 06_ArcaneCultist_Normal-sheet_9
+  - first:
+      213: 3098448441990366333
+    second: 06_ArcaneCultist_Normal-sheet_10
+  - first:
+      213: -2916178767503904035
+    second: 06_ArcaneCultist_Normal-sheet_11
+  - first:
+      213: 6398577179221593158
+    second: 06_ArcaneCultist_Normal-sheet_12
+  - first:
+      213: -6403038948561596339
+    second: 06_ArcaneCultist_Normal-sheet_13
+  - first:
+      213: 2646555625475329295
+    second: 06_ArcaneCultist_Normal-sheet_14
+  - first:
+      213: 6930683130001445882
+    second: 06_ArcaneCultist_Normal-sheet_15
+  - first:
+      213: 7337519428412392238
+    second: 06_ArcaneCultist_Normal-sheet_16
+  - first:
+      213: -2802513299454198243
+    second: 06_ArcaneCultist_Normal-sheet_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 65
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a442a4685746c30800000000000000
+      internalID: 4351732359576701473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 33
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbf670b852d647e0800000000000000
+      internalID: -1781505324218909773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 65
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2310d3c7d2c876370800000000000000
+      internalID: 8315769363948699954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 33
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5e0fd58b10469f0800000000000000
+      internalID: -476253769232751186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 65
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab06196639284880800000000000000
+      internalID: -8626599772560159836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 33
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa64d24580d50a30800000000000000
+      internalID: 4180977099853818623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 33
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15e3f51281e75f00800000000000000
+      internalID: 1105600182373049626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 54
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a8743e1a6cdfff0800000000000000
+      internalID: -626026324981231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 33
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e1fc9707536ef100800000000000000
+      internalID: 143661463563465193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 59
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75384ede21828ce70800000000000000
+      internalID: 9135595905886749527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 53
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74c2b31176effa20800000000000000
+      internalID: 3098448441990366333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 33
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2b46d8cd6a787d0800000000000000
+      internalID: -2916178767503904035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c8c6b1b005cc850800000000000000
+      internalID: 6398577179221593158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40def34006d327a0800000000000000
+      internalID: -6403038948561596339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 0
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0dc4ceb1547ab420800000000000000
+      internalID: 2646555625475329295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3578e169bbe2060800000000000000
+      internalID: 6930683130001445882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 0
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e234c075b0b14d560800000000000000
+      internalID: 7337519428412392238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_ArcaneCultist_Normal-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e79b3a0097b19d0800000000000000
+      internalID: -2802513299454198243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      06_ArcaneCultist_Normal-sheet_0: 4351732359576701473
+      06_ArcaneCultist_Normal-sheet_1: -1781505324218909773
+      06_ArcaneCultist_Normal-sheet_10: 3098448441990366333
+      06_ArcaneCultist_Normal-sheet_11: -2916178767503904035
+      06_ArcaneCultist_Normal-sheet_12: 6398577179221593158
+      06_ArcaneCultist_Normal-sheet_13: -6403038948561596339
+      06_ArcaneCultist_Normal-sheet_14: 2646555625475329295
+      06_ArcaneCultist_Normal-sheet_15: 6930683130001445882
+      06_ArcaneCultist_Normal-sheet_16: 7337519428412392238
+      06_ArcaneCultist_Normal-sheet_17: -2802513299454198243
+      06_ArcaneCultist_Normal-sheet_2: 8315769363948699954
+      06_ArcaneCultist_Normal-sheet_3: -476253769232751186
+      06_ArcaneCultist_Normal-sheet_4: -8626599772560159836
+      06_ArcaneCultist_Normal-sheet_5: 4180977099853818623
+      06_ArcaneCultist_Normal-sheet_6: 1105600182373049626
+      06_ArcaneCultist_Normal-sheet_7: -626026324981231
+      06_ArcaneCultist_Normal-sheet_8: 143661463563465193
+      06_ArcaneCultist_Normal-sheet_9: 9135595905886749527
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

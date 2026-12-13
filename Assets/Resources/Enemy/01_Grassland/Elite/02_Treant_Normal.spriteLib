@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_Treant_Normal-sheet_0
+      m_Hash: 522715409
+      m_Sprite: {fileID: -3606903666191285591, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3606903666191285591, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_1
+      m_Hash: 674181511
+      m_Sprite: {fileID: -5796721759334818619, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5796721759334818619, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_2
+      m_Hash: 824598589
+      m_Sprite: {fileID: 2958816966098395044, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2958816966098395044, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_3
+      m_Hash: 102846635
+      m_Sprite: {fileID: -508909067705720098, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -508909067705720098, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_4
+      m_Hash: 407225608
+      m_Sprite: {fileID: -6351087848628598918, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6351087848628598918, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_5
+      m_Hash: 792917406
+      m_Sprite: {fileID: -8293780957875667901, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8293780957875667901, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_Treant_Normal-sheet_6
+      m_Hash: 910926884
+      m_Sprite: {fileID: 6355338825169691599, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6355338825169691599, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_7
+      m_Hash: 21796018
+      m_Sprite: {fileID: 4013676289843011848, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4013676289843011848, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_8
+      m_Hash: 301173027
+      m_Sprite: {fileID: -6493837752420412037, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6493837752420412037, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_9
+      m_Hash: 653572533
+      m_Sprite: {fileID: 1827795487231086202, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1827795487231086202, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_10
+      m_Hash: 120579731
+      m_Sprite: {fileID: 7206016526740998251, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 7206016526740998251, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_11
+      m_Hash: 807982597
+      m_Sprite: {fileID: -2097497930278459136, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2097497930278459136, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 02_Treant_Normal-sheet_12
+      m_Hash: 690063295
+      m_Sprite: {fileID: 3811861317707223612, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3811861317707223612, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_13
+      m_Hash: 505853737
+      m_Sprite: {fileID: -1708325633997597778, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1708325633997597778, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_14
+      m_Hash: 4334218
+      m_Sprite: {fileID: 4370330354351307478, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4370330354351307478, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_15
+      m_Hash: 927273500
+      m_Sprite: {fileID: -4485467096718076632, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4485467096718076632, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_16
+      m_Hash: 776749990
+      m_Sprite: {fileID: 3103538434484957561, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3103538434484957561, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    - m_Name: 02_Treant_Normal-sheet_17
+      m_Hash: 424375088
+      m_Sprite: {fileID: 5945551639956481026, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5945551639956481026, guid: f7238cf2cb558d646b40c92747d6d7cd, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639327975720502135
+  m_Version: 1

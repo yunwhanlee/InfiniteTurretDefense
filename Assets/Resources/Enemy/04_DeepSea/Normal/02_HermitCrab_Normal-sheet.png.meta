@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: a550e8e22181ab8449ab28dd24814691
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7318063669698848652
+    second: 02_HermitCrab_Normal-sheet_0
+  - first:
+      213: 7027165186284302298
+    second: 02_HermitCrab_Normal-sheet_1
+  - first:
+      213: 2075118121407607430
+    second: 02_HermitCrab_Normal-sheet_2
+  - first:
+      213: 8240422681779884551
+    second: 02_HermitCrab_Normal-sheet_3
+  - first:
+      213: -1962861935851136799
+    second: 02_HermitCrab_Normal-sheet_4
+  - first:
+      213: -3097130250509576390
+    second: 02_HermitCrab_Normal-sheet_5
+  - first:
+      213: 4317746756962436756
+    second: 02_HermitCrab_Normal-sheet_6
+  - first:
+      213: -2423143046696083359
+    second: 02_HermitCrab_Normal-sheet_7
+  - first:
+      213: -4894519672900081656
+    second: 02_HermitCrab_Normal-sheet_8
+  - first:
+      213: 7783218415985953154
+    second: 02_HermitCrab_Normal-sheet_9
+  - first:
+      213: -375446381723018740
+    second: 02_HermitCrab_Normal-sheet_10
+  - first:
+      213: -1158390573295542828
+    second: 02_HermitCrab_Normal-sheet_11
+  - first:
+      213: 713827725533404519
+    second: 02_HermitCrab_Normal-sheet_12
+  - first:
+      213: -7278152276143967683
+    second: 02_HermitCrab_Normal-sheet_13
+  - first:
+      213: -1832603551623056559
+    second: 02_HermitCrab_Normal-sheet_14
+  - first:
+      213: -1014572754117985765
+    second: 02_HermitCrab_Normal-sheet_15
+  - first:
+      213: 5480589028690766178
+    second: 02_HermitCrab_Normal-sheet_16
+  - first:
+      213: -2682537866634953039
+    second: 02_HermitCrab_Normal-sheet_17
+  - first:
+      213: -924418877352601529
+    second: 02_HermitCrab_Normal-sheet_18
+  - first:
+      213: -1265904940799841744
+    second: 02_HermitCrab_Normal-sheet_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 63
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47898eb7dd3017a90800000000000000
+      internalID: -7318063669698848652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 64
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfa7726181858160800000000000000
+      internalID: 7027165186284302298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 64
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682f97ddfec4ccc10800000000000000
+      internalID: 2075118121407607430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 64
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702df8af4ccdb5270800000000000000
+      internalID: 8240422681779884551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 64
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e81572187382c4e0800000000000000
+      internalID: -1962861935851136799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 64
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37924b4278c405d0800000000000000
+      internalID: -3097130250509576390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 31
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49647de8cc7bbeb30800000000000000
+      internalID: 4317746756962436756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 32
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160e8b5cc344f5ed0800000000000000
+      internalID: -2423143046696083359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 32
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80821ae2a4c231cb0800000000000000
+      internalID: -4894519672900081656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 41
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2890f1e79eb830c60800000000000000
+      internalID: 7783218415985953154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 40
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a913941852acaf0800000000000000
+      internalID: -375446381723018740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 32
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddde8739e19cefe0800000000000000
+      internalID: -1158390573295542828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 32
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d5e3bc88608e900800000000000000
+      internalID: 713827725533404519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 32
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32fc3fe01fcefa90800000000000000
+      internalID: -7278152276143967683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153736387c84196e0800000000000000
+      internalID: -1832603551623056559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1af100a4738be1f0800000000000000
+      internalID: -1014572754117985765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 0
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26924072fa6fe0c40800000000000000
+      internalID: 5480589028690766178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be70b2e506b5cad0800000000000000
+      internalID: -2682537866634953039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 0
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7489bb7cdedcb23f0800000000000000
+      internalID: -924418877352601529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_HermitCrab_Normal-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03aa634d92a9e6ee0800000000000000
+      internalID: -1265904940799841744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      02_HermitCrab_Normal-sheet_0: -7318063669698848652
+      02_HermitCrab_Normal-sheet_1: 7027165186284302298
+      02_HermitCrab_Normal-sheet_10: -375446381723018740
+      02_HermitCrab_Normal-sheet_11: -1158390573295542828
+      02_HermitCrab_Normal-sheet_12: 713827725533404519
+      02_HermitCrab_Normal-sheet_13: -7278152276143967683
+      02_HermitCrab_Normal-sheet_14: -1832603551623056559
+      02_HermitCrab_Normal-sheet_15: -1014572754117985765
+      02_HermitCrab_Normal-sheet_16: 5480589028690766178
+      02_HermitCrab_Normal-sheet_17: -2682537866634953039
+      02_HermitCrab_Normal-sheet_18: -924418877352601529
+      02_HermitCrab_Normal-sheet_19: -1265904940799841744
+      02_HermitCrab_Normal-sheet_2: 2075118121407607430
+      02_HermitCrab_Normal-sheet_3: 8240422681779884551
+      02_HermitCrab_Normal-sheet_4: -1962861935851136799
+      02_HermitCrab_Normal-sheet_5: -3097130250509576390
+      02_HermitCrab_Normal-sheet_6: 4317746756962436756
+      02_HermitCrab_Normal-sheet_7: -2423143046696083359
+      02_HermitCrab_Normal-sheet_8: -4894519672900081656
+      02_HermitCrab_Normal-sheet_9: 7783218415985953154
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

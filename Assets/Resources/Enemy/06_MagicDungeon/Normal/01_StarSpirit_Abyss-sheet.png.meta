@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: 6ffbfd56bd7c0884baf1a7dddd6e143d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7050613168914486964
+    second: 01_StarSpirit_Abyss-sheet_0
+  - first:
+      213: -3175749600039535133
+    second: 01_StarSpirit_Abyss-sheet_1
+  - first:
+      213: -3275552928253783266
+    second: 01_StarSpirit_Abyss-sheet_2
+  - first:
+      213: 3708681092116725739
+    second: 01_StarSpirit_Abyss-sheet_3
+  - first:
+      213: 2512440605130068554
+    second: 01_StarSpirit_Abyss-sheet_4
+  - first:
+      213: -6964359142167855695
+    second: 01_StarSpirit_Abyss-sheet_5
+  - first:
+      213: -1106593617556977557
+    second: 01_StarSpirit_Abyss-sheet_6
+  - first:
+      213: 3802822847315281
+    second: 01_StarSpirit_Abyss-sheet_7
+  - first:
+      213: 947989290965437117
+    second: 01_StarSpirit_Abyss-sheet_8
+  - first:
+      213: 3245337973251077920
+    second: 01_StarSpirit_Abyss-sheet_9
+  - first:
+      213: 680162600122905988
+    second: 01_StarSpirit_Abyss-sheet_10
+  - first:
+      213: 880497620108930252
+    second: 01_StarSpirit_Abyss-sheet_11
+  - first:
+      213: 7849414395227147218
+    second: 01_StarSpirit_Abyss-sheet_12
+  - first:
+      213: 7787932301679263784
+    second: 01_StarSpirit_Abyss-sheet_13
+  - first:
+      213: 4144163429605861048
+    second: 01_StarSpirit_Abyss-sheet_14
+  - first:
+      213: 4501614763966271561
+    second: 01_StarSpirit_Abyss-sheet_15
+  - first:
+      213: 221244267212051353
+    second: 01_StarSpirit_Abyss-sheet_16
+  - first:
+      213: 693486985245913876
+    second: 01_StarSpirit_Abyss-sheet_17
+  - first:
+      213: -2002834215384535307
+    second: 01_StarSpirit_Abyss-sheet_18
+  - first:
+      213: -5092191935131757550
+    second: 01_StarSpirit_Abyss-sheet_19
+  - first:
+      213: 8631378788028418839
+    second: 01_StarSpirit_Abyss-sheet_20
+  - first:
+      213: -7534394269456801086
+    second: 01_StarSpirit_Abyss-sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 69
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49292abda0372e90800000000000000
+      internalID: -7050613168914486964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 63
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edfd0a80987de3d0800000000000000
+      internalID: -3175749600039535133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 63
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13517467f5ea82d0800000000000000
+      internalID: -3275552928253783266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 63
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef33d8cdc1e77330800000000000000
+      internalID: 3708681092116725739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 63
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a429b0c3b6bfdd220800000000000000
+      internalID: 2512440605130068554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 63
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd37da4240a95f90800000000000000
+      internalID: -6964359142167855695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 73
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b684dc2c7f694a0f0800000000000000
+      internalID: -1106593617556977557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 37
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d35f0b5a28d0000800000000000000
+      internalID: 3802822847315281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 36
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba8edacc3fe72d00800000000000000
+      internalID: 947989290965437117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 19
+        width: 16
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02777bf21b1c90d20800000000000000
+      internalID: 3245337973251077920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 41
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485f4d9f74c607900800000000000000
+      internalID: 680162600122905988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 31
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc6b20abe7283c00800000000000000
+      internalID: 880497620108930252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 31
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db0a52fdc8beec60800000000000000
+      internalID: 7849414395227147218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 31
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82002688a2b441c60800000000000000
+      internalID: 7787932301679263784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 31
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b662d8bea6038930800000000000000
+      internalID: 4144163429605861048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 5
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9401dd9f6c2f87e30800000000000000
+      internalID: 4501614763966271561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 0
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99314c32d74021300800000000000000
+      internalID: 221244267212051353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41370f32db2cf9900800000000000000
+      internalID: 693486985245913876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 0
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fea10084e08434e0800000000000000
+      internalID: -2002834215384535307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214dc522a66e459b0800000000000000
+      internalID: -5092191935131757550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b8646d641d8c770800000000000000
+      internalID: 8631378788028418839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Abyss-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2e943b454707790800000000000000
+      internalID: -7534394269456801086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_StarSpirit_Abyss-sheet_0: -7050613168914486964
+      01_StarSpirit_Abyss-sheet_1: -3175749600039535133
+      01_StarSpirit_Abyss-sheet_10: 680162600122905988
+      01_StarSpirit_Abyss-sheet_11: 880497620108930252
+      01_StarSpirit_Abyss-sheet_12: 7849414395227147218
+      01_StarSpirit_Abyss-sheet_13: 7787932301679263784
+      01_StarSpirit_Abyss-sheet_14: 4144163429605861048
+      01_StarSpirit_Abyss-sheet_15: 4501614763966271561
+      01_StarSpirit_Abyss-sheet_16: 221244267212051353
+      01_StarSpirit_Abyss-sheet_17: 693486985245913876
+      01_StarSpirit_Abyss-sheet_18: -2002834215384535307
+      01_StarSpirit_Abyss-sheet_19: -5092191935131757550
+      01_StarSpirit_Abyss-sheet_2: -3275552928253783266
+      01_StarSpirit_Abyss-sheet_20: 8631378788028418839
+      01_StarSpirit_Abyss-sheet_21: -7534394269456801086
+      01_StarSpirit_Abyss-sheet_3: 3708681092116725739
+      01_StarSpirit_Abyss-sheet_4: 2512440605130068554
+      01_StarSpirit_Abyss-sheet_5: -6964359142167855695
+      01_StarSpirit_Abyss-sheet_6: -1106593617556977557
+      01_StarSpirit_Abyss-sheet_7: 3802822847315281
+      01_StarSpirit_Abyss-sheet_8: 947989290965437117
+      01_StarSpirit_Abyss-sheet_9: 3245337973251077920
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

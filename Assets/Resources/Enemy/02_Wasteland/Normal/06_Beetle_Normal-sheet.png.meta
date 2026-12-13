@@ -1,0 +1,832 @@
+fileFormatVersion: 2
+guid: 08d110772adcd554a8a332d7b4e3860c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2798220651305041689
+    second: 06_Beetle_Normal-sheet_0
+  - first:
+      213: -413909719680874629
+    second: 06_Beetle_Normal-sheet_1
+  - first:
+      213: -1728541852880817046
+    second: 06_Beetle_Normal-sheet_2
+  - first:
+      213: -3355737996202618305
+    second: 06_Beetle_Normal-sheet_3
+  - first:
+      213: 468873708879983545
+    second: 06_Beetle_Normal-sheet_4
+  - first:
+      213: -3769251668091525102
+    second: 06_Beetle_Normal-sheet_5
+  - first:
+      213: -12383032137988763
+    second: 06_Beetle_Normal-sheet_6
+  - first:
+      213: -3090663213672364885
+    second: 06_Beetle_Normal-sheet_7
+  - first:
+      213: 6364420653922923239
+    second: 06_Beetle_Normal-sheet_8
+  - first:
+      213: -9214954572297032760
+    second: 06_Beetle_Normal-sheet_9
+  - first:
+      213: 6941846834620458957
+    second: 06_Beetle_Normal-sheet_10
+  - first:
+      213: -654710977919263021
+    second: 06_Beetle_Normal-sheet_11
+  - first:
+      213: -7897167379350410114
+    second: 06_Beetle_Normal-sheet_12
+  - first:
+      213: -438005725108877573
+    second: 06_Beetle_Normal-sheet_13
+  - first:
+      213: 6385059545501882419
+    second: 06_Beetle_Normal-sheet_14
+  - first:
+      213: 1476106651867616150
+    second: 06_Beetle_Normal-sheet_15
+  - first:
+      213: -5564138901599479316
+    second: 06_Beetle_Normal-sheet_16
+  - first:
+      213: -2756250317775868834
+    second: 06_Beetle_Normal-sheet_17
+  - first:
+      213: 809804578924107700
+    second: 06_Beetle_Normal-sheet_18
+  - first:
+      213: -6514212492577916391
+    second: 06_Beetle_Normal-sheet_19
+  - first:
+      213: 1003096401554204794
+    second: 06_Beetle_Normal-sheet_20
+  - first:
+      213: 52154614383417407
+    second: 06_Beetle_Normal-sheet_21
+  - first:
+      213: 1060060348546311582
+    second: 06_Beetle_Normal-sheet_22
+  - first:
+      213: -957787403350584014
+    second: 06_Beetle_Normal-sheet_23
+  - first:
+      213: 998941474886358368
+    second: 06_Beetle_Normal-sheet_24
+  - first:
+      213: 8544751553257642554
+    second: 06_Beetle_Normal-sheet_25
+  - first:
+      213: 217082518794697042
+    second: 06_Beetle_Normal-sheet_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 88
+        width: 43
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e00dcba429ba29d0800000000000000
+      internalID: -2798220651305041689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 85
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77075d8d4f714af0800000000000000
+      internalID: -413909719680874629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 84
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64b4afc75cf208e0800000000000000
+      internalID: -1728541852880817046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 85
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32df0962160e61d0800000000000000
+      internalID: -3355737996202618305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 63
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3bf4e6726c18600800000000000000
+      internalID: 468873708879983545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 64
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2182b56049de0bbc0800000000000000
+      internalID: -3769251668091525102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 64
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5654c28a2b104dff0800000000000000
+      internalID: -12383032137988763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 64
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba401b4ae22cb15d0800000000000000
+      internalID: -3090663213672364885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 64
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e23c365dd6f25850800000000000000
+      internalID: 6364420653922923239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 64
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbafd0b3a7ed1080800000000000000
+      internalID: -9214954572297032760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 31
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7e8b6aae4665060800000000000000
+      internalID: 6941846834620458957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 32
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ded29a95dff9e6f0800000000000000
+      internalID: -654710977919263021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 26
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c24060c10a76290800000000000000
+      internalID: -7897167379350410114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 32
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf64c491d14ebe9f0800000000000000
+      internalID: -438005725108877573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 24
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3385b5fb3d94c9850800000000000000
+      internalID: 6385059545501882419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 32
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693192bdd2f2c7410800000000000000
+      internalID: 1476106651867616150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 31
+        width: 21
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce91b39262538c2b0800000000000000
+      internalID: -5564138901599479316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 32
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c69e070f4dfb9d0800000000000000
+      internalID: -2756250317775868834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 24
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7914859f00d3b00800000000000000
+      internalID: 809804578924107700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 22
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a3b74704ed895a0800000000000000
+      internalID: -6514212492577916391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 21
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a786c12dcd6bbed00800000000000000
+      internalID: 1003096401554204794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3898bf685a49b000800000000000000
+      internalID: 52154614383417407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e956493454716be00800000000000000
+      internalID: 1060060348546311582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235d1f46e6145b2f0800000000000000
+      internalID: -957787403350584014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06591029af3fcdd00800000000000000
+      internalID: 998941474886358368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a93e1044e059670800000000000000
+      internalID: 8544751553257642554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_Beetle_Normal-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25974b3966b330300800000000000000
+      internalID: 217082518794697042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      06_Beetle_Normal-sheet_0: -2798220651305041689
+      06_Beetle_Normal-sheet_1: -413909719680874629
+      06_Beetle_Normal-sheet_10: 6941846834620458957
+      06_Beetle_Normal-sheet_11: -654710977919263021
+      06_Beetle_Normal-sheet_12: -7897167379350410114
+      06_Beetle_Normal-sheet_13: -438005725108877573
+      06_Beetle_Normal-sheet_14: 6385059545501882419
+      06_Beetle_Normal-sheet_15: 1476106651867616150
+      06_Beetle_Normal-sheet_16: -5564138901599479316
+      06_Beetle_Normal-sheet_17: -2756250317775868834
+      06_Beetle_Normal-sheet_18: 809804578924107700
+      06_Beetle_Normal-sheet_19: -6514212492577916391
+      06_Beetle_Normal-sheet_2: -1728541852880817046
+      06_Beetle_Normal-sheet_20: 1003096401554204794
+      06_Beetle_Normal-sheet_21: 52154614383417407
+      06_Beetle_Normal-sheet_22: 1060060348546311582
+      06_Beetle_Normal-sheet_23: -957787403350584014
+      06_Beetle_Normal-sheet_24: 998941474886358368
+      06_Beetle_Normal-sheet_25: 8544751553257642554
+      06_Beetle_Normal-sheet_26: 217082518794697042
+      06_Beetle_Normal-sheet_3: -3355737996202618305
+      06_Beetle_Normal-sheet_4: 468873708879983545
+      06_Beetle_Normal-sheet_5: -3769251668091525102
+      06_Beetle_Normal-sheet_6: -12383032137988763
+      06_Beetle_Normal-sheet_7: -3090663213672364885
+      06_Beetle_Normal-sheet_8: 6364420653922923239
+      06_Beetle_Normal-sheet_9: -9214954572297032760
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

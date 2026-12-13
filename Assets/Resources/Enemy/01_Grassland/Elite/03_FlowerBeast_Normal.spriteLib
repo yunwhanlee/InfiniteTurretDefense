@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Move
+    m_Hash: 252483654
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_FlowerBeast_Normal-sheet_0
+      m_Hash: 260490962
+      m_Sprite: {fileID: 2594951751691265704, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2594951751691265704, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_1
+      m_Hash: 948041284
+      m_Sprite: {fileID: 4440228605914658697, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4440228605914658697, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_2
+      m_Hash: 562604030
+      m_Sprite: {fileID: -2018730074185189707, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2018730074185189707, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_3
+      m_Hash: 378509160
+      m_Sprite: {fileID: 2121035028923624693, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2121035028923624693, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_4
+      m_Hash: 149619403
+      m_Sprite: {fileID: -765588290449879480, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -765588290449879480, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_5
+      m_Hash: 1072443997
+      m_Sprite: {fileID: -905445503535471833, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -905445503535471833, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Attack
+    m_Hash: 7088141
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_FlowerBeast_Normal-sheet_6
+      m_Hash: 652567527
+      m_Sprite: {fileID: 6575229723266756797, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 6575229723266756797, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_7
+      m_Hash: 300045169
+      m_Sprite: {fileID: 4245283702329029659, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 4245283702329029659, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_8
+      m_Hash: 22892256
+      m_Sprite: {fileID: -4771686060199687591, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4771686060199687591, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_9
+      m_Hash: 911900278
+      m_Sprite: {fileID: 2954729454912720737, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2954729454912720737, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_10
+      m_Hash: 89316190
+      m_Sprite: {fileID: -2712539825989519685, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2712539825989519685, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_11
+      m_Hash: 844491720
+      m_Sprite: {fileID: 3745749260164154779, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 3745749260164154779, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  - m_Name: Dead
+    m_Hash: 219670042
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: 03_FlowerBeast_Normal-sheet_12
+      m_Hash: 727497330
+      m_Sprite: {fileID: -5224761799557527411, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5224761799557527411, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_13
+      m_Hash: 475761380
+      m_Sprite: {fileID: -2183096144365936394, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2183096144365936394, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_14
+      m_Hash: 37691207
+      m_Sprite: {fileID: 200077584379164252, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 200077584379164252, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_15
+      m_Hash: 892874705
+      m_Sprite: {fileID: -4594163794103149371, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4594163794103149371, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_16
+      m_Hash: 741441131
+      m_Sprite: {fileID: -2516534808300354330, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2516534808300354330, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    - m_Name: 03_FlowerBeast_Normal-sheet_17
+      m_Hash: 456543997
+      m_Sprite: {fileID: -5639544482177912095, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -5639544482177912095, guid: 9d1f94cbe0d991842ab9c3831c30f5dc, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639327976329782167
+  m_Version: 1

@@ -12011,6 +12011,7 @@ MonoBehaviour:
   - {fileID: 7108339969198208228, guid: e7a32d21c333e4a46a56696c8c426d83, type: 3}
   - {fileID: 7108339969198208228, guid: 3c54d9c1ae704f9448ef5e1e062f579a, type: 3}
   - {fileID: 7108339969198208228, guid: a6600dfbb3316104485fa42f6d0bc2ae, type: 3}
+  stage1_EliteSprLibAstArr: []
   stage1_BossSprLibAstArr:
   - {fileID: 7108339969198208228, guid: 04c776d43eb80b046876c41b87c6f284, type: 3}
   - {fileID: 7108339969198208228, guid: 2251985e06419fd4f817eda3a700b859, type: 3}

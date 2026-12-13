@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: b4d87e7d709021b438ff35910f5e5deb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 368826331670448762
+    second: 01_GoldenDragon_Abyss-sheet_0
+  - first:
+      213: -2097115873649093123
+    second: 01_GoldenDragon_Abyss-sheet_1
+  - first:
+      213: 596748928335066093
+    second: 01_GoldenDragon_Abyss-sheet_2
+  - first:
+      213: 2181810475463784828
+    second: 01_GoldenDragon_Abyss-sheet_3
+  - first:
+      213: -2802937720233101358
+    second: 01_GoldenDragon_Abyss-sheet_4
+  - first:
+      213: 994578916117900855
+    second: 01_GoldenDragon_Abyss-sheet_5
+  - first:
+      213: -3114842222154177876
+    second: 01_GoldenDragon_Abyss-sheet_6
+  - first:
+      213: -2693094506209867426
+    second: 01_GoldenDragon_Abyss-sheet_7
+  - first:
+      213: -5220997643055333885
+    second: 01_GoldenDragon_Abyss-sheet_8
+  - first:
+      213: -2479386655432882757
+    second: 01_GoldenDragon_Abyss-sheet_9
+  - first:
+      213: 4045991669725396865
+    second: 01_GoldenDragon_Abyss-sheet_10
+  - first:
+      213: 2708940078360753925
+    second: 01_GoldenDragon_Abyss-sheet_11
+  - first:
+      213: 4795007373674492060
+    second: 01_GoldenDragon_Abyss-sheet_12
+  - first:
+      213: -1860227329976234433
+    second: 01_GoldenDragon_Abyss-sheet_13
+  - first:
+      213: 5556712594323920198
+    second: 01_GoldenDragon_Abyss-sheet_14
+  - first:
+      213: 1880282961407769021
+    second: 01_GoldenDragon_Abyss-sheet_15
+  - first:
+      213: -3595739834573202758
+    second: 01_GoldenDragon_Abyss-sheet_16
+  - first:
+      213: -8492053227881284509
+    second: 01_GoldenDragon_Abyss-sheet_17
+  - first:
+      213: 7538009008224298537
+    second: 01_GoldenDragon_Abyss-sheet_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 64
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a070338955e1500800000000000000
+      internalID: 368826331670448762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 65
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df51052593c85e2e0800000000000000
+      internalID: -2097115873649093123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 65
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3b1851df3184800800000000000000
+      internalID: 596748928335066093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 64
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79be355119574e10800000000000000
+      internalID: 2181810475463784828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 57
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d776f97ef6f919d0800000000000000
+      internalID: -2802937720233101358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 64
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73eec4431447dcd00800000000000000
+      internalID: 994578916117900855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 33
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2ac19808bd5c4d0800000000000000
+      internalID: -3114842222154177876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 33
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e590ec2b0d430aad0800000000000000
+      internalID: -2693094506209867426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 32
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ef8804e4a4b87b0800000000000000
+      internalID: -5220997643055333885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 32
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5441629f2779dd0800000000000000
+      internalID: -2479386655432882757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 56
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ffb2eacff362830800000000000000
+      internalID: 4045991669725396865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 32
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507f28016a6189520800000000000000
+      internalID: 2708940078360753925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 32
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c903f332dc94b8240800000000000000
+      internalID: 4795007373674492060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 0
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e0b4b69152f26e0800000000000000
+      internalID: -1860227329976234433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 0
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645dd9fe9a86d1d40800000000000000
+      internalID: 5556712594323920198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 0
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9fde7246b181a10800000000000000
+      internalID: 1880282961407769021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 0
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abada87ebad591ec0800000000000000
+      internalID: -3595739834573202758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c3d62059a262a80800000000000000
+      internalID: -8492053227881284509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenDragon_Abyss-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92667e041436c9860800000000000000
+      internalID: 7538009008224298537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_GoldenDragon_Abyss-sheet_0: 368826331670448762
+      01_GoldenDragon_Abyss-sheet_1: -2097115873649093123
+      01_GoldenDragon_Abyss-sheet_10: 4045991669725396865
+      01_GoldenDragon_Abyss-sheet_11: 2708940078360753925
+      01_GoldenDragon_Abyss-sheet_12: 4795007373674492060
+      01_GoldenDragon_Abyss-sheet_13: -1860227329976234433
+      01_GoldenDragon_Abyss-sheet_14: 5556712594323920198
+      01_GoldenDragon_Abyss-sheet_15: 1880282961407769021
+      01_GoldenDragon_Abyss-sheet_16: -3595739834573202758
+      01_GoldenDragon_Abyss-sheet_17: -8492053227881284509
+      01_GoldenDragon_Abyss-sheet_18: 7538009008224298537
+      01_GoldenDragon_Abyss-sheet_2: 596748928335066093
+      01_GoldenDragon_Abyss-sheet_3: 2181810475463784828
+      01_GoldenDragon_Abyss-sheet_4: -2802937720233101358
+      01_GoldenDragon_Abyss-sheet_5: 994578916117900855
+      01_GoldenDragon_Abyss-sheet_6: -3114842222154177876
+      01_GoldenDragon_Abyss-sheet_7: -2693094506209867426
+      01_GoldenDragon_Abyss-sheet_8: -5220997643055333885
+      01_GoldenDragon_Abyss-sheet_9: -2479386655432882757
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
