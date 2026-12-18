@@ -5,6 +5,57 @@ TextureImporter:
   - first:
       213: -8369909256633422329
     second: 05_MagmaBug_Abyss_0
+  - first:
+      213: 6279465476955439481
+    second: 05_MagmaBug_Abyss_1
+  - first:
+      213: -1609905371960910718
+    second: 05_MagmaBug_Abyss_2
+  - first:
+      213: 2576054138482523003
+    second: 05_MagmaBug_Abyss_3
+  - first:
+      213: -4877499017508637035
+    second: 05_MagmaBug_Abyss_4
+  - first:
+      213: -6514021378530339260
+    second: 05_MagmaBug_Abyss_5
+  - first:
+      213: 280578796371805699
+    second: 05_MagmaBug_Abyss_6
+  - first:
+      213: 7430694468765424378
+    second: 05_MagmaBug_Abyss_7
+  - first:
+      213: 7740448593632038739
+    second: 05_MagmaBug_Abyss_8
+  - first:
+      213: -6796857226649422097
+    second: 05_MagmaBug_Abyss_9
+  - first:
+      213: 7515054784209263109
+    second: 05_MagmaBug_Abyss_10
+  - first:
+      213: -698747452175925864
+    second: 05_MagmaBug_Abyss_11
+  - first:
+      213: -5632406477358677597
+    second: 05_MagmaBug_Abyss_12
+  - first:
+      213: -5099419330948577519
+    second: 05_MagmaBug_Abyss_13
+  - first:
+      213: -8225327459452239486
+    second: 05_MagmaBug_Abyss_14
+  - first:
+      213: -8373958602861264815
+    second: 05_MagmaBug_Abyss_15
+  - first:
+      213: -6207412006010454570
+    second: 05_MagmaBug_Abyss_16
+  - first:
+      213: -9082878600685310756
+    second: 05_MagmaBug_Abyss_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +147,275 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
       name: 05_MagmaBug_Abyss_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 63
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e6c1470eb18db80800000000000000
+      internalID: -8369909256633422329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 64
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971024dc494252750800000000000000
+      internalID: 6279465476955439481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 65
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cd646089778a9e0800000000000000
+      internalID: -1609905371960910718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 64
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bfc66279bffb320800000000000000
+      internalID: 2576054138482523003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 64
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596b4155c74af4cb0800000000000000
+      internalID: -4877499017508637035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 53
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4461669a11c8995a0800000000000000
+      internalID: -6514021378530339260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 31
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3068f31cde0d4e300800000000000000
+      internalID: 280578796371805699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 32
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa1935ff312f1760800000000000000
+      internalID: 7430694468765424378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 33
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f0c993cf89b6b60800000000000000
+      internalID: 7740448593632038739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 34
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6b3881d56bca1a0800000000000000
+      internalID: -6796857226649422097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 32
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a94608286da4860800000000000000
+      internalID: 7515054784209263109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 32
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d3855f4ec8d46f0800000000000000
+      internalID: -698747452175925864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_12
       rect:
         serializedVersion: 2
         x: 6
@@ -128,8 +430,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 70e6c1470eb18db80800000000000000
-      internalID: -8369909256633422329
+      spriteID: 3a14d6e862ca5d1b0800000000000000
+      internalID: -5632406477358677597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117cc0ae2293b39b0800000000000000
+      internalID: -5099419330948577519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281451a5144c9dd80800000000000000
+      internalID: -8225327459452239486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150c0a09409b9cb80800000000000000
+      internalID: -8373958602861264815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd70473ba7dad9a0800000000000000
+      internalID: -6207412006010454570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdca72c290223f180800000000000000
+      internalID: -9082878600685310756
       vertices: []
       indices: 
       edges: []
@@ -149,6 +561,23 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       05_MagmaBug_Abyss_0: -8369909256633422329
+      05_MagmaBug_Abyss_1: 6279465476955439481
+      05_MagmaBug_Abyss_10: 7515054784209263109
+      05_MagmaBug_Abyss_11: -698747452175925864
+      05_MagmaBug_Abyss_12: -5632406477358677597
+      05_MagmaBug_Abyss_13: -5099419330948577519
+      05_MagmaBug_Abyss_14: -8225327459452239486
+      05_MagmaBug_Abyss_15: -8373958602861264815
+      05_MagmaBug_Abyss_16: -6207412006010454570
+      05_MagmaBug_Abyss_17: -9082878600685310756
+      05_MagmaBug_Abyss_2: -1609905371960910718
+      05_MagmaBug_Abyss_3: 2576054138482523003
+      05_MagmaBug_Abyss_4: -4877499017508637035
+      05_MagmaBug_Abyss_5: -6514021378530339260
+      05_MagmaBug_Abyss_6: 280578796371805699
+      05_MagmaBug_Abyss_7: 7430694468765424378
+      05_MagmaBug_Abyss_8: 7740448593632038739
+      05_MagmaBug_Abyss_9: -6796857226649422097
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -5,6 +5,57 @@ TextureImporter:
   - first:
       213: -9121582944391406975
     second: 04_WingedImp_Abyss_0
+  - first:
+      213: -8230783032316732116
+    second: 04_WingedImp_Abyss_1
+  - first:
+      213: -6470897570689882956
+    second: 04_WingedImp_Abyss_2
+  - first:
+      213: -1912085019827492876
+    second: 04_WingedImp_Abyss_3
+  - first:
+      213: -6148311760500794629
+    second: 04_WingedImp_Abyss_4
+  - first:
+      213: -3888863865702617286
+    second: 04_WingedImp_Abyss_5
+  - first:
+      213: 2153865941641692252
+    second: 04_WingedImp_Abyss_6
+  - first:
+      213: 5631425031008714487
+    second: 04_WingedImp_Abyss_7
+  - first:
+      213: -3252875169244625440
+    second: 04_WingedImp_Abyss_8
+  - first:
+      213: 5686742711345830733
+    second: 04_WingedImp_Abyss_9
+  - first:
+      213: 7603220152596007438
+    second: 04_WingedImp_Abyss_10
+  - first:
+      213: 2099019943843355756
+    second: 04_WingedImp_Abyss_11
+  - first:
+      213: 1899611300673523760
+    second: 04_WingedImp_Abyss_12
+  - first:
+      213: -5927248694859785844
+    second: 04_WingedImp_Abyss_13
+  - first:
+      213: -6169924575068407340
+    second: 04_WingedImp_Abyss_14
+  - first:
+      213: 4418975819480243123
+    second: 04_WingedImp_Abyss_15
+  - first:
+      213: 5270248438194477222
+    second: 04_WingedImp_Abyss_16
+  - first:
+      213: 6413047795007769797
+    second: 04_WingedImp_Abyss_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +147,275 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
       name: 04_WingedImp_Abyss_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 63
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ad94ae3a0a96180800000000000000
+      internalID: -9121582944391406975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 63
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2dd27fc07266cd80800000000000000
+      internalID: -8230783032316732116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 67
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4671991f0c236a0800000000000000
+      internalID: -6470897570689882956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 71
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f726dc1ec8e675e0800000000000000
+      internalID: -1912085019827492876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 72
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa5efa670fccaaa0800000000000000
+      internalID: -6148311760500794629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 63
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f61f01beaf70ac0800000000000000
+      internalID: -3888863865702617286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 31
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c548d5989a114ed10800000000000000
+      internalID: 2153865941641692252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 31
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe7488aa37d62e40800000000000000
+      internalID: 5631425031008714487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 31
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e54c7e94477bd2d0800000000000000
+      internalID: -3252875169244625440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 42
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b5fc6cd5e5bee40800000000000000
+      internalID: 5686742711345830733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 38
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a8398f170148960800000000000000
+      internalID: 7603220152596007438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 31
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c5e319487312d10800000000000000
+      internalID: 2099019943843355756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_12
       rect:
         serializedVersion: 2
         x: 9
@@ -128,8 +430,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 18ad94ae3a0a96180800000000000000
-      internalID: -9121582944391406975
+      spriteID: 03096f3d966cc5a10800000000000000
+      internalID: 1899611300673523760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 0
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c891c7747be2ebda0800000000000000
+      internalID: -5927248694859785844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d93814e946006aa0800000000000000
+      internalID: -6169924575068407340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb1927581b535d30800000000000000
+      internalID: 4418975819480243123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 0
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a893a4180fa32940800000000000000
+      internalID: 5270248438194477222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc4a05edf8bff850800000000000000
+      internalID: 6413047795007769797
       vertices: []
       indices: 
       edges: []
@@ -149,6 +561,23 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       04_WingedImp_Abyss_0: -9121582944391406975
+      04_WingedImp_Abyss_1: -8230783032316732116
+      04_WingedImp_Abyss_10: 7603220152596007438
+      04_WingedImp_Abyss_11: 2099019943843355756
+      04_WingedImp_Abyss_12: 1899611300673523760
+      04_WingedImp_Abyss_13: -5927248694859785844
+      04_WingedImp_Abyss_14: -6169924575068407340
+      04_WingedImp_Abyss_15: 4418975819480243123
+      04_WingedImp_Abyss_16: 5270248438194477222
+      04_WingedImp_Abyss_17: 6413047795007769797
+      04_WingedImp_Abyss_2: -6470897570689882956
+      04_WingedImp_Abyss_3: -1912085019827492876
+      04_WingedImp_Abyss_4: -6148311760500794629
+      04_WingedImp_Abyss_5: -3888863865702617286
+      04_WingedImp_Abyss_6: 2153865941641692252
+      04_WingedImp_Abyss_7: 5631425031008714487
+      04_WingedImp_Abyss_8: -3252875169244625440
+      04_WingedImp_Abyss_9: 5686742711345830733
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

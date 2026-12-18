@@ -5,6 +5,57 @@ TextureImporter:
   - first:
       213: 1243929930499242897
     second: 06_DarkWraith_Normal_0
+  - first:
+      213: 2306917922138557113
+    second: 06_DarkWraith_Normal_1
+  - first:
+      213: 3016174930072079393
+    second: 06_DarkWraith_Normal_2
+  - first:
+      213: 7462119200492414115
+    second: 06_DarkWraith_Normal_3
+  - first:
+      213: -3720048840702659480
+    second: 06_DarkWraith_Normal_4
+  - first:
+      213: -6490509926584733552
+    second: 06_DarkWraith_Normal_5
+  - first:
+      213: -418023604860774250
+    second: 06_DarkWraith_Normal_6
+  - first:
+      213: 8538716694116413320
+    second: 06_DarkWraith_Normal_7
+  - first:
+      213: -631781554915541874
+    second: 06_DarkWraith_Normal_8
+  - first:
+      213: 1173536267087452306
+    second: 06_DarkWraith_Normal_9
+  - first:
+      213: 3166241380733888056
+    second: 06_DarkWraith_Normal_10
+  - first:
+      213: 6779582497258671988
+    second: 06_DarkWraith_Normal_11
+  - first:
+      213: 1799973220059241856
+    second: 06_DarkWraith_Normal_12
+  - first:
+      213: -3307651714910623901
+    second: 06_DarkWraith_Normal_13
+  - first:
+      213: -8415505176643134169
+    second: 06_DarkWraith_Normal_14
+  - first:
+      213: 1296931102467857505
+    second: 06_DarkWraith_Normal_15
+  - first:
+      213: -4469174646613903098
+    second: 06_DarkWraith_Normal_16
+  - first:
+      213: -3097436275910985413
+    second: 06_DarkWraith_Normal_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +147,275 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
       name: 06_DarkWraith_Normal_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 63
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b32e06ea3534110800000000000000
+      internalID: 1243929930499242897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 63
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba0d0ba0a1d30020800000000000000
+      internalID: 2306917922138557113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 63
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c82675e1b9bd920800000000000000
+      internalID: 3016174930072079393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 63
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4e8f870e5ce8760800000000000000
+      internalID: 7462119200492414115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 63
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86470def94bbf5cc0800000000000000
+      internalID: -3720048840702659480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 63
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09035c62c931de5a0800000000000000
+      internalID: -6490509926584733552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 31
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6989b840fb1e23af0800000000000000
+      internalID: -418023604860774250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 31
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fa18ed79d9f7670800000000000000
+      internalID: 8538716694116413320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_8
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 40
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8c7d9be5067b37f0800000000000000
+      internalID: -631781554915541874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_9
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 31
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29819ca640d394010800000000000000
+      internalID: 1173536267087452306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 31
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83629c3a2cfb0fb20800000000000000
+      internalID: 3166241380733888056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 31
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f0f8a8c5ae51e50800000000000000
+      internalID: 6779582497258671988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_12
       rect:
         serializedVersion: 2
         x: 5
@@ -128,8 +430,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 19b32e06ea3534110800000000000000
-      internalID: 1243929930499242897
+      spriteID: 08dd8d26b1acaf810800000000000000
+      internalID: 1799973220059241856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_13
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 0
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3676a0c3a4cd812d0800000000000000
+      internalID: -3307651714910623901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_14
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d99bc01ae163b80800000000000000
+      internalID: -8415505176643134169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_15
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 2
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c90cc57ff9ff110800000000000000
+      internalID: 1296931102467857505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609756d665d4af1c0800000000000000
+      internalID: -4469174646613903098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39bae33e12b305d0800000000000000
+      internalID: -3097436275910985413
       vertices: []
       indices: 
       edges: []
@@ -149,6 +561,23 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       06_DarkWraith_Normal_0: 1243929930499242897
+      06_DarkWraith_Normal_1: 2306917922138557113
+      06_DarkWraith_Normal_10: 3166241380733888056
+      06_DarkWraith_Normal_11: 6779582497258671988
+      06_DarkWraith_Normal_12: 1799973220059241856
+      06_DarkWraith_Normal_13: -3307651714910623901
+      06_DarkWraith_Normal_14: -8415505176643134169
+      06_DarkWraith_Normal_15: 1296931102467857505
+      06_DarkWraith_Normal_16: -4469174646613903098
+      06_DarkWraith_Normal_17: -3097436275910985413
+      06_DarkWraith_Normal_2: 3016174930072079393
+      06_DarkWraith_Normal_3: 7462119200492414115
+      06_DarkWraith_Normal_4: -3720048840702659480
+      06_DarkWraith_Normal_5: -6490509926584733552
+      06_DarkWraith_Normal_6: -418023604860774250
+      06_DarkWraith_Normal_7: 8538716694116413320
+      06_DarkWraith_Normal_8: -631781554915541874
+      06_DarkWraith_Normal_9: 1173536267087452306
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

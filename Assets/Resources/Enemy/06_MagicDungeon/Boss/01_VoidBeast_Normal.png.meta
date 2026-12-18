@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: 2e27c93e88833344ba52859d624c3cc8
+guid: 7d3692b8282c11348a6cc7b490b374cf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 220042862645390265
-    second: 01_VoidBeast_Normal_0
+      213: 6448904876389144148
+    second: 01_VoidBeast_Normal-sheet_0
+  - first:
+      213: 7611516089729913939
+    second: 01_VoidBeast_Normal-sheet_1
+  - first:
+      213: 5006747601222584763
+    second: 01_VoidBeast_Normal-sheet_2
+  - first:
+      213: -4428015723421572806
+    second: 01_VoidBeast_Normal-sheet_3
+  - first:
+      213: 1199586829125165096
+    second: 01_VoidBeast_Normal-sheet_4
+  - first:
+      213: 4929832053004187308
+    second: 01_VoidBeast_Normal-sheet_5
+  - first:
+      213: 978872222583848064
+    second: 01_VoidBeast_Normal-sheet_6
+  - first:
+      213: 7821687338152367943
+    second: 01_VoidBeast_Normal-sheet_7
+  - first:
+      213: 8083911874168748619
+    second: 01_VoidBeast_Normal-sheet_8
+  - first:
+      213: -5851037301277150273
+    second: 01_VoidBeast_Normal-sheet_9
+  - first:
+      213: -7466051921453409635
+    second: 01_VoidBeast_Normal-sheet_10
+  - first:
+      213: 7101453453476248788
+    second: 01_VoidBeast_Normal-sheet_11
+  - first:
+      213: -1522146369609290363
+    second: 01_VoidBeast_Normal-sheet_12
+  - first:
+      213: 2714049705879178304
+    second: 01_VoidBeast_Normal-sheet_13
+  - first:
+      213: -8608614827917026632
+    second: 01_VoidBeast_Normal-sheet_14
+  - first:
+      213: -7212701954796992320
+    second: 01_VoidBeast_Normal-sheet_15
+  - first:
+      213: -4173874870494939477
+    second: 01_VoidBeast_Normal-sheet_16
+  - first:
+      213: 6973641581137285175
+    second: 01_VoidBeast_Normal-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +164,293 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_VoidBeast_Normal_0
+      name: 01_VoidBeast_Normal-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 63
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456957b31dc1f7950800000000000000
+      internalID: 6448904876389144148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 64
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354958a5e8981a960800000000000000
+      internalID: 7611516089729913939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 65
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb949ea9a6a8b7540800000000000000
+      internalID: 5006747601222584763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 66
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31ec9109278c82c0800000000000000
+      internalID: -4428015723421572806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 65
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8202e3b8dd9c5a010800000000000000
+      internalID: 1199586829125165096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 64
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca636a102284a6440800000000000000
+      internalID: 4929832053004187308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 31
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c7b93a917a59d00800000000000000
+      internalID: 978872222583848064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 32
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7471eb661373c8c60800000000000000
+      internalID: 7821687338152367943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 32
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4af367e403df2070800000000000000
+      internalID: 8083911874168748619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 0
+        width: 26
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3b0d91390fccea0800000000000000
+      internalID: -5851037301277150273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 32
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a95239551436890800000000000000
+      internalID: -7466051921453409635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 32
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc3c637a4e6d8260800000000000000
+      internalID: 7101453453476248788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 32
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58da94701ff30eae0800000000000000
+      internalID: -1522146369609290363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_13
       rect:
         serializedVersion: 2
         x: 2
@@ -128,8 +465,96 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9bba65751dfbd0300800000000000000
-      internalID: 220042862645390265
+      spriteID: 04c8eade3dd3aa520800000000000000
+      internalID: 2714049705879178304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba58d5ac6e088880800000000000000
+      internalID: -8608614827917026632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 0
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c84f8169c557eb90800000000000000
+      internalID: -7212701954796992320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 0
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6383f5bea6316c0800000000000000
+      internalID: -4173874870494939477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Normal-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 0
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730d492f11a57c060800000000000000
+      internalID: 6973641581137285175
       vertices: []
       indices: 
       edges: []
@@ -148,7 +573,24 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      01_VoidBeast_Normal_0: 220042862645390265
+      01_VoidBeast_Normal-sheet_0: 6448904876389144148
+      01_VoidBeast_Normal-sheet_1: 7611516089729913939
+      01_VoidBeast_Normal-sheet_10: -7466051921453409635
+      01_VoidBeast_Normal-sheet_11: 7101453453476248788
+      01_VoidBeast_Normal-sheet_12: -1522146369609290363
+      01_VoidBeast_Normal-sheet_13: 2714049705879178304
+      01_VoidBeast_Normal-sheet_14: -8608614827917026632
+      01_VoidBeast_Normal-sheet_15: -7212701954796992320
+      01_VoidBeast_Normal-sheet_16: -4173874870494939477
+      01_VoidBeast_Normal-sheet_17: 6973641581137285175
+      01_VoidBeast_Normal-sheet_2: 5006747601222584763
+      01_VoidBeast_Normal-sheet_3: -4428015723421572806
+      01_VoidBeast_Normal-sheet_4: 1199586829125165096
+      01_VoidBeast_Normal-sheet_5: 4929832053004187308
+      01_VoidBeast_Normal-sheet_6: 978872222583848064
+      01_VoidBeast_Normal-sheet_7: 7821687338152367943
+      01_VoidBeast_Normal-sheet_8: 8083911874168748619
+      01_VoidBeast_Normal-sheet_9: -5851037301277150273
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -5,6 +5,63 @@ TextureImporter:
   - first:
       213: -2967200905398024058
     second: 01_Slime_Abyss_0
+  - first:
+      213: 174942841928037003
+    second: 01_Slime_Abyss_1
+  - first:
+      213: 7568821232135469354
+    second: 01_Slime_Abyss_2
+  - first:
+      213: 5623484576778083955
+    second: 01_Slime_Abyss_3
+  - first:
+      213: 1835351801747983856
+    second: 01_Slime_Abyss_4
+  - first:
+      213: 8453521632133928164
+    second: 01_Slime_Abyss_5
+  - first:
+      213: 1564210676755112829
+    second: 01_Slime_Abyss_6
+  - first:
+      213: 9071852320644714187
+    second: 01_Slime_Abyss_7
+  - first:
+      213: 3118297510875626586
+    second: 01_Slime_Abyss_8
+  - first:
+      213: -6961115620304715223
+    second: 01_Slime_Abyss_9
+  - first:
+      213: 7809567482432166216
+    second: 01_Slime_Abyss_10
+  - first:
+      213: -4405938974815980255
+    second: 01_Slime_Abyss_11
+  - first:
+      213: 6655089116133991910
+    second: 01_Slime_Abyss_12
+  - first:
+      213: -1709501495530236953
+    second: 01_Slime_Abyss_13
+  - first:
+      213: 4699747880430187024
+    second: 01_Slime_Abyss_14
+  - first:
+      213: 3531071155492545404
+    second: 01_Slime_Abyss_15
+  - first:
+      213: 8787759753950582376
+    second: 01_Slime_Abyss_16
+  - first:
+      213: 3813794610907191804
+    second: 01_Slime_Abyss_17
+  - first:
+      213: 3510717677111005446
+    second: 01_Slime_Abyss_18
+  - first:
+      213: 7762146956756989173
+    second: 01_Slime_Abyss_19
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +153,319 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
       name: 01_Slime_Abyss_0
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 70
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68888885f7262d6d0800000000000000
+      internalID: -2967200905398024058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 82
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b823e1d76958d6200800000000000000
+      internalID: 174942841928037003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_2
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 86
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a297edd2fcad90960800000000000000
+      internalID: 7568821232135469354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 63
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37edeb69d61aa0e40800000000000000
+      internalID: 5623484576778083955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 64
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdcf055dba787910800000000000000
+      internalID: 1835351801747983856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 67
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e45c60c221f05570800000000000000
+      internalID: 8453521632133928164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 69
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73acdda25135b510800000000000000
+      internalID: 1564210676755112829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 66
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcec4d2fe91b5ed70800000000000000
+      internalID: 9071852320644714187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 31
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cf9bf801b664b20800000000000000
+      internalID: 3118297510875626586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 32
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92280539936256f90800000000000000
+      internalID: -6961115620304715223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 32
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8499fc79f38216c60800000000000000
+      internalID: 7809567482432166216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 34
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1257b0898d5fad2c0800000000000000
+      internalID: -4405938974815980255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 33
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e52cbb7a40ab5c50800000000000000
+      internalID: 6655089116133991910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 32
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3dbe77271a648e0800000000000000
+      internalID: -1709501495530236953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_14
       rect:
         serializedVersion: 2
         x: 10
@@ -128,8 +480,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 68888885f7262d6d0800000000000000
-      internalID: -2967200905398024058
+      spriteID: 012bfe20ccbd83140800000000000000
+      internalID: 4699747880430187024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73e2cbe182e00130800000000000000
+      internalID: 3531071155492545404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866d2b9cfe464f970800000000000000
+      internalID: 8787759753950582376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf91c650ef15de430800000000000000
+      internalID: 3813794610907191804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_18
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601d2e2702398b030800000000000000
+      internalID: 3510717677111005446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_Slime_Abyss_19
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f431e3188fa8bb60800000000000000
+      internalID: 7762146956756989173
       vertices: []
       indices: 
       edges: []
@@ -149,6 +611,25 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       01_Slime_Abyss_0: -2967200905398024058
+      01_Slime_Abyss_1: 174942841928037003
+      01_Slime_Abyss_10: 7809567482432166216
+      01_Slime_Abyss_11: -4405938974815980255
+      01_Slime_Abyss_12: 6655089116133991910
+      01_Slime_Abyss_13: -1709501495530236953
+      01_Slime_Abyss_14: 4699747880430187024
+      01_Slime_Abyss_15: 3531071155492545404
+      01_Slime_Abyss_16: 8787759753950582376
+      01_Slime_Abyss_17: 3813794610907191804
+      01_Slime_Abyss_18: 3510717677111005446
+      01_Slime_Abyss_19: 7762146956756989173
+      01_Slime_Abyss_2: 7568821232135469354
+      01_Slime_Abyss_3: 5623484576778083955
+      01_Slime_Abyss_4: 1835351801747983856
+      01_Slime_Abyss_5: 8453521632133928164
+      01_Slime_Abyss_6: 1564210676755112829
+      01_Slime_Abyss_7: 9071852320644714187
+      01_Slime_Abyss_8: 3118297510875626586
+      01_Slime_Abyss_9: -6961115620304715223
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

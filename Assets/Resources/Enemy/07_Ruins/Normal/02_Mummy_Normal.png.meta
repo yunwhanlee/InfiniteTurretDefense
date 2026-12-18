@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: 329b90f4820fd7a40ac4d3988ff7eee0
+guid: 15b728e6426773b4b84b87211ac53258
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5890464526567495390
-    second: 02_Mummy_Normal_0
+      213: -3113836451702546092
+    second: 02_Mummy_Normal-sheet_0
+  - first:
+      213: -2332194250499325369
+    second: 02_Mummy_Normal-sheet_1
+  - first:
+      213: 7531076053563174415
+    second: 02_Mummy_Normal-sheet_2
+  - first:
+      213: -7657384336413744678
+    second: 02_Mummy_Normal-sheet_3
+  - first:
+      213: -88119425111957742
+    second: 02_Mummy_Normal-sheet_4
+  - first:
+      213: 5386222685448119795
+    second: 02_Mummy_Normal-sheet_5
+  - first:
+      213: -756418250435372031
+    second: 02_Mummy_Normal-sheet_6
+  - first:
+      213: -9209294401274222204
+    second: 02_Mummy_Normal-sheet_7
+  - first:
+      213: 4407549816179197888
+    second: 02_Mummy_Normal-sheet_8
+  - first:
+      213: -1825860241664530905
+    second: 02_Mummy_Normal-sheet_9
+  - first:
+      213: -1148163835505978302
+    second: 02_Mummy_Normal-sheet_10
+  - first:
+      213: 1506758727781399097
+    second: 02_Mummy_Normal-sheet_11
+  - first:
+      213: -5820756127328231390
+    second: 02_Mummy_Normal-sheet_12
+  - first:
+      213: -3240239213059024381
+    second: 02_Mummy_Normal-sheet_13
+  - first:
+      213: -314781546072216653
+    second: 02_Mummy_Normal-sheet_14
+  - first:
+      213: -1984406149361321037
+    second: 02_Mummy_Normal-sheet_15
+  - first:
+      213: -7578665726978442063
+    second: 02_Mummy_Normal-sheet_16
+  - first:
+      213: 9200288708033966635
+    second: 02_Mummy_Normal-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,11 +164,11 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_Mummy_Normal_0
+      name: 02_Mummy_Normal-sheet_0
       rect:
         serializedVersion: 2
         x: 10
-        y: 0
+        y: 64
         width: 12
         height: 18
       alignment: 0
@@ -128,8 +179,382 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ed6581427422fb150800000000000000
-      internalID: 5890464526567495390
+      spriteID: 4516b97be3e69c4d0800000000000000
+      internalID: -3113836451702546092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74287c78fa162afd0800000000000000
+      internalID: -2332194250499325369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e6515f4c1c38860800000000000000
+      internalID: 7531076053563174415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad12b6f34818bb590800000000000000
+      internalID: -7657384336413744678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fd36889dfe6cef0800000000000000
+      internalID: -88119425111957742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f52947bef4bfba40800000000000000
+      internalID: 5386222685448119795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 32
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c5d21eb99a085f0800000000000000
+      internalID: -756418250435372031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 32
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4896e04f883023080800000000000000
+      internalID: -9209294401274222204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 32
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c70333a433ca2d30800000000000000
+      internalID: 4407549816179197888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 32
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726a316b8cd39a6e0800000000000000
+      internalID: -1825860241664530905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 32
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24457b82317e010f0800000000000000
+      internalID: -1148163835505978302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 32
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a31ab641519e410800000000000000
+      internalID: 1506758727781399097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2202c625425883fa0800000000000000
+      internalID: -5820756127328231390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a535e6a9b5803d0800000000000000
+      internalID: -3240239213059024381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb64840adba1abf0800000000000000
+      internalID: -314781546072216653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbb739fe19f574e0800000000000000
+      internalID: -1984406149361321037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcb500ccab23d690800000000000000
+      internalID: -7578665726978442063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Normal-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22f661b5ddfdaf70800000000000000
+      internalID: 9200288708033966635
       vertices: []
       indices: 
       edges: []
@@ -148,7 +573,24 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      02_Mummy_Normal_0: 5890464526567495390
+      02_Mummy_Normal-sheet_0: -3113836451702546092
+      02_Mummy_Normal-sheet_1: -2332194250499325369
+      02_Mummy_Normal-sheet_10: -1148163835505978302
+      02_Mummy_Normal-sheet_11: 1506758727781399097
+      02_Mummy_Normal-sheet_12: -5820756127328231390
+      02_Mummy_Normal-sheet_13: -3240239213059024381
+      02_Mummy_Normal-sheet_14: -314781546072216653
+      02_Mummy_Normal-sheet_15: -1984406149361321037
+      02_Mummy_Normal-sheet_16: -7578665726978442063
+      02_Mummy_Normal-sheet_17: 9200288708033966635
+      02_Mummy_Normal-sheet_2: 7531076053563174415
+      02_Mummy_Normal-sheet_3: -7657384336413744678
+      02_Mummy_Normal-sheet_4: -88119425111957742
+      02_Mummy_Normal-sheet_5: 5386222685448119795
+      02_Mummy_Normal-sheet_6: -756418250435372031
+      02_Mummy_Normal-sheet_7: -9209294401274222204
+      02_Mummy_Normal-sheet_8: 4407549816179197888
+      02_Mummy_Normal-sheet_9: -1825860241664530905
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

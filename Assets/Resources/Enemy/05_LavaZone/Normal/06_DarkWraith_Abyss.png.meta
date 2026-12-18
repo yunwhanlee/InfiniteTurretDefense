@@ -5,6 +5,63 @@ TextureImporter:
   - first:
       213: -2992829448708281933
     second: 06_DarkWraith_Abyss_0
+  - first:
+      213: -647991290972500131
+    second: 06_DarkWraith_Abyss_1
+  - first:
+      213: 6628836431792069486
+    second: 06_DarkWraith_Abyss_2
+  - first:
+      213: -147807917605184211
+    second: 06_DarkWraith_Abyss_3
+  - first:
+      213: -7246377179964242876
+    second: 06_DarkWraith_Abyss_4
+  - first:
+      213: -7635848208002301202
+    second: 06_DarkWraith_Abyss_5
+  - first:
+      213: 5659147985619913307
+    second: 06_DarkWraith_Abyss_6
+  - first:
+      213: 2518385314117044352
+    second: 06_DarkWraith_Abyss_7
+  - first:
+      213: 33318649173240098
+    second: 06_DarkWraith_Abyss_8
+  - first:
+      213: -4306996839688230546
+    second: 06_DarkWraith_Abyss_9
+  - first:
+      213: 2387921047621795397
+    second: 06_DarkWraith_Abyss_10
+  - first:
+      213: -2602512845907325283
+    second: 06_DarkWraith_Abyss_11
+  - first:
+      213: -4990457909735828135
+    second: 06_DarkWraith_Abyss_12
+  - first:
+      213: 4612805242735883657
+    second: 06_DarkWraith_Abyss_13
+  - first:
+      213: 1916768294326042285
+    second: 06_DarkWraith_Abyss_14
+  - first:
+      213: 7213597811343212330
+    second: 06_DarkWraith_Abyss_15
+  - first:
+      213: -6732840307661809388
+    second: 06_DarkWraith_Abyss_16
+  - first:
+      213: 6830133669590051441
+    second: 06_DarkWraith_Abyss_17
+  - first:
+      213: -3919979716155490405
+    second: 06_DarkWraith_Abyss_18
+  - first:
+      213: -6351375202437353328
+    second: 06_DarkWraith_Abyss_19
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +153,275 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
       name: 06_DarkWraith_Abyss_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 63
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b92a6c19755776d0800000000000000
+      internalID: -2992829448708281933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 63
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f8904aa5fd107f0800000000000000
+      internalID: -647991290972500131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 63
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b52271d9b5efb50800000000000000
+      internalID: 6628836431792069486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 72
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d17286b71e2fdf0800000000000000
+      internalID: -147807917605184211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 63
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4440cb70952bf6b90800000000000000
+      internalID: -7246377179964242876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 63
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee24833e284080690800000000000000
+      internalID: -7635848208002301202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 31
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a0e360c15598e40800000000000000
+      internalID: 5659147985619913307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 31
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088c187a91a13f220800000000000000
+      internalID: 2518385314117044352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 31
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229ed58822f567000800000000000000
+      internalID: 33318649173240098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 41
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6927a991397a34c0800000000000000
+      internalID: -4306996839688230546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 39
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54efc238a89932120800000000000000
+      internalID: 2387921047621795397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 24
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e8d48fa5402ebd0800000000000000
+      internalID: -2602512845907325283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_12
       rect:
         serializedVersion: 2
         x: 5
@@ -128,8 +436,162 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3b92a6c19755776d0800000000000000
-      internalID: -2992829448708281933
+      spriteID: 95558afb8f45ebab0800000000000000
+      internalID: -4990457909735828135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985f457bde9f30040800000000000000
+      internalID: 4612805242735883657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daef804bb9ab99a10800000000000000
+      internalID: 1916768294326042285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 20
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fb5a97df8db1460800000000000000
+      internalID: 7213597811343212330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 22
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419d26c89652092a0800000000000000
+      internalID: -6732840307661809388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17aa958826289ce50800000000000000
+      internalID: 6830133669590051441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_18
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fb0d3973f6999c0800000000000000
+      internalID: -3919979716155490405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_DarkWraith_Abyss_19
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0903f7787e16bd7a0800000000000000
+      internalID: -6351375202437353328
       vertices: []
       indices: 
       edges: []
@@ -149,6 +611,25 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       06_DarkWraith_Abyss_0: -2992829448708281933
+      06_DarkWraith_Abyss_1: -647991290972500131
+      06_DarkWraith_Abyss_10: 2387921047621795397
+      06_DarkWraith_Abyss_11: -2602512845907325283
+      06_DarkWraith_Abyss_12: -4990457909735828135
+      06_DarkWraith_Abyss_13: 4612805242735883657
+      06_DarkWraith_Abyss_14: 1916768294326042285
+      06_DarkWraith_Abyss_15: 7213597811343212330
+      06_DarkWraith_Abyss_16: -6732840307661809388
+      06_DarkWraith_Abyss_17: 6830133669590051441
+      06_DarkWraith_Abyss_18: -3919979716155490405
+      06_DarkWraith_Abyss_19: -6351375202437353328
+      06_DarkWraith_Abyss_2: 6628836431792069486
+      06_DarkWraith_Abyss_3: -147807917605184211
+      06_DarkWraith_Abyss_4: -7246377179964242876
+      06_DarkWraith_Abyss_5: -7635848208002301202
+      06_DarkWraith_Abyss_6: 5659147985619913307
+      06_DarkWraith_Abyss_7: 2518385314117044352
+      06_DarkWraith_Abyss_8: 33318649173240098
+      06_DarkWraith_Abyss_9: -4306996839688230546
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

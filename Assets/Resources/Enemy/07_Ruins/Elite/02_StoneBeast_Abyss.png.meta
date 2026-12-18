@@ -1,10 +1,67 @@
 fileFormatVersion: 2
-guid: 7df3181d45c43624bab0c14f100d94c8
+guid: db59088ee3e447748a210ff9840edc8d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1391168461082555191
-    second: 02_StoneBeast_Abyss_0
+      213: 3690927568969982358
+    second: 02_StoneBeast_Abyss-sheet_0
+  - first:
+      213: -2807904127375285515
+    second: 02_StoneBeast_Abyss-sheet_1
+  - first:
+      213: -3173086305380570234
+    second: 02_StoneBeast_Abyss-sheet_2
+  - first:
+      213: 938970974896265551
+    second: 02_StoneBeast_Abyss-sheet_3
+  - first:
+      213: -3426027483379670903
+    second: 02_StoneBeast_Abyss-sheet_4
+  - first:
+      213: -3104848204870849270
+    second: 02_StoneBeast_Abyss-sheet_5
+  - first:
+      213: 1971148020489761640
+    second: 02_StoneBeast_Abyss-sheet_6
+  - first:
+      213: 5787162312364969242
+    second: 02_StoneBeast_Abyss-sheet_7
+  - first:
+      213: 6006656562584477263
+    second: 02_StoneBeast_Abyss-sheet_8
+  - first:
+      213: -7590209706256264083
+    second: 02_StoneBeast_Abyss-sheet_9
+  - first:
+      213: -7533165680246914856
+    second: 02_StoneBeast_Abyss-sheet_10
+  - first:
+      213: 5747217941672011730
+    second: 02_StoneBeast_Abyss-sheet_11
+  - first:
+      213: -7011133120879315198
+    second: 02_StoneBeast_Abyss-sheet_12
+  - first:
+      213: -5217461701767854525
+    second: 02_StoneBeast_Abyss-sheet_13
+  - first:
+      213: 6809581162197614446
+    second: 02_StoneBeast_Abyss-sheet_14
+  - first:
+      213: -7845323052443988936
+    second: 02_StoneBeast_Abyss-sheet_15
+  - first:
+      213: 8504721896847900353
+    second: 02_StoneBeast_Abyss-sheet_16
+  - first:
+      213: 470757160415957480
+    second: 02_StoneBeast_Abyss-sheet_17
+  - first:
+      213: -2994347547098415435
+    second: 02_StoneBeast_Abyss-sheet_18
+  - first:
+      213: 8694907494429732166
+    second: 02_StoneBeast_Abyss-sheet_19
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,11 +170,11 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_StoneBeast_Abyss_0
+      name: 02_StoneBeast_Abyss-sheet_0
       rect:
         serializedVersion: 2
         x: 3
-        y: 0
+        y: 64
         width: 25
         height: 19
       alignment: 0
@@ -128,8 +185,426 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7337d89385c6e4310800000000000000
-      internalID: 1391168461082555191
+      spriteID: 691e620911fc83330800000000000000
+      internalID: 3690927568969982358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 64
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f26174b2125809d0800000000000000
+      internalID: -2807904127375285515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 64
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b622621dee6f3d0800000000000000
+      internalID: -3173086305380570234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 64
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4918157025e70d00800000000000000
+      internalID: 938970974896265551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 64
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980ed6ed72e4470d0800000000000000
+      internalID: -3426027483379670903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 64
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0de923020d59e4d0800000000000000
+      internalID: -3104848204870849270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 32
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863b1095eacea5b10800000000000000
+      internalID: 1971148020489761640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 32
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dca0e1671205050800000000000000
+      internalID: 5787162312364969242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 32
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4edd9ca15eeb5350800000000000000
+      internalID: 6006656562584477263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 32
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d649fdf9c782aa690800000000000000
+      internalID: -7590209706256264083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 32
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d008bae9b1d47790800000000000000
+      internalID: -7533165680246914856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 46
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7ac14944832cf40800000000000000
+      internalID: 5747217941672011730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 43
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2073309b29373be90800000000000000
+      internalID: -7011133120879315198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 32
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3460cecb93ad797b0800000000000000
+      internalID: -5217461701767854525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ffaf10dfd708e50800000000000000
+      internalID: 6809581162197614446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 0
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c84e60040df1390800000000000000
+      internalID: -7845323052443988936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cefa175187d60670800000000000000
+      internalID: 8504721896847900353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 0
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1901aa427788600800000000000000
+      internalID: 470757160415957480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 0
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bef22945c0f176d0800000000000000
+      internalID: -2994347547098415435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_StoneBeast_Abyss-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 0
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64dad507c448aa870800000000000000
+      internalID: 8694907494429732166
       vertices: []
       indices: 
       edges: []
@@ -148,7 +623,26 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      02_StoneBeast_Abyss_0: 1391168461082555191
+      02_StoneBeast_Abyss-sheet_0: 3690927568969982358
+      02_StoneBeast_Abyss-sheet_1: -2807904127375285515
+      02_StoneBeast_Abyss-sheet_10: -7533165680246914856
+      02_StoneBeast_Abyss-sheet_11: 5747217941672011730
+      02_StoneBeast_Abyss-sheet_12: -7011133120879315198
+      02_StoneBeast_Abyss-sheet_13: -5217461701767854525
+      02_StoneBeast_Abyss-sheet_14: 6809581162197614446
+      02_StoneBeast_Abyss-sheet_15: -7845323052443988936
+      02_StoneBeast_Abyss-sheet_16: 8504721896847900353
+      02_StoneBeast_Abyss-sheet_17: 470757160415957480
+      02_StoneBeast_Abyss-sheet_18: -2994347547098415435
+      02_StoneBeast_Abyss-sheet_19: 8694907494429732166
+      02_StoneBeast_Abyss-sheet_2: -3173086305380570234
+      02_StoneBeast_Abyss-sheet_3: 938970974896265551
+      02_StoneBeast_Abyss-sheet_4: -3426027483379670903
+      02_StoneBeast_Abyss-sheet_5: -3104848204870849270
+      02_StoneBeast_Abyss-sheet_6: 1971148020489761640
+      02_StoneBeast_Abyss-sheet_7: 5787162312364969242
+      02_StoneBeast_Abyss-sheet_8: 6006656562584477263
+      02_StoneBeast_Abyss-sheet_9: -7590209706256264083
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

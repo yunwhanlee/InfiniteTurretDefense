@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: 27ae53f9a3829ec429c7ec9696c3b58c
+guid: fbfa02a4c852e2741be5877aef235738
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2467826213445449668
-    second: 05_ClayGiant_Abyss_0
+      213: -7091182133587318474
+    second: 05_ClayGiant_Abyss-sheet_0
+  - first:
+      213: 5927553652173396424
+    second: 05_ClayGiant_Abyss-sheet_1
+  - first:
+      213: 2825670320736625892
+    second: 05_ClayGiant_Abyss-sheet_2
+  - first:
+      213: -3100107760496146223
+    second: 05_ClayGiant_Abyss-sheet_3
+  - first:
+      213: 2156129754204573006
+    second: 05_ClayGiant_Abyss-sheet_4
+  - first:
+      213: -1589382255805833412
+    second: 05_ClayGiant_Abyss-sheet_5
+  - first:
+      213: 8760855016021856793
+    second: 05_ClayGiant_Abyss-sheet_6
+  - first:
+      213: -4489820138508491292
+    second: 05_ClayGiant_Abyss-sheet_7
+  - first:
+      213: -2414043844262683187
+    second: 05_ClayGiant_Abyss-sheet_8
+  - first:
+      213: -4504795373506155183
+    second: 05_ClayGiant_Abyss-sheet_9
+  - first:
+      213: 4369669046994803490
+    second: 05_ClayGiant_Abyss-sheet_10
+  - first:
+      213: 1773202454308830658
+    second: 05_ClayGiant_Abyss-sheet_11
+  - first:
+      213: -3882844766568017703
+    second: 05_ClayGiant_Abyss-sheet_12
+  - first:
+      213: 4086118199736364008
+    second: 05_ClayGiant_Abyss-sheet_13
+  - first:
+      213: -5545658839272522662
+    second: 05_ClayGiant_Abyss-sheet_14
+  - first:
+      213: 2929063472260924699
+    second: 05_ClayGiant_Abyss-sheet_15
+  - first:
+      213: 5198905564070169036
+    second: 05_ClayGiant_Abyss-sheet_16
+  - first:
+      213: 4306323161451261281
+    second: 05_ClayGiant_Abyss-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,10 +164,274 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 05_ClayGiant_Abyss_0
+      name: 05_ClayGiant_Abyss-sheet_0
       rect:
         serializedVersion: 2
-        x: 7
+        x: 6
+        y: 64
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6396ee19b6f079d90800000000000000
+      internalID: -7091182133587318474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 34
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c95dd024a6e24250800000000000000
+      internalID: 5927553652173396424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 64
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4eed78f2cc63720800000000000000
+      internalID: 2825670320736625892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 64
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d8023aba643af4d0800000000000000
+      internalID: -3100107760496146223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 64
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d8309769c1ced10800000000000000
+      internalID: 2156129754204573006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 63
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f526e524161f9e0800000000000000
+      internalID: -1589382255805833412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 64
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9129ea6583fc49970800000000000000
+      internalID: 8760855016021856793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 34
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e56ec24f54f0b1c0800000000000000
+      internalID: -4489820138508491292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 34
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd118ee9e79f7ed0800000000000000
+      internalID: -2414043844262683187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 32
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15da758a970cb71c0800000000000000
+      internalID: -4504795373506155183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 32
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b1524c8de24ac30800000000000000
+      internalID: 4369669046994803490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 32
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdbde3cc3eab9810800000000000000
+      internalID: 1773202454308830658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 6
         y: 0
         width: 19
         height: 18
@@ -128,8 +443,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4c730d3bdda7f3220800000000000000
-      internalID: 2467826213445449668
+      spriteID: 9d09abac14d5d1ac0800000000000000
+      internalID: -3882844766568017703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb6b8d7adec4b830800000000000000
+      internalID: 4086118199736364008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cf7a7faacd903b0800000000000000
+      internalID: -5545658839272522662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b154fac85bf16a820800000000000000
+      internalID: 2929063472260924699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc94437c019362840800000000000000
+      internalID: 5198905564070169036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Abyss-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16de656791223cb30800000000000000
+      internalID: 4306323161451261281
       vertices: []
       indices: 
       edges: []
@@ -148,7 +573,24 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      05_ClayGiant_Abyss_0: 2467826213445449668
+      05_ClayGiant_Abyss-sheet_0: -7091182133587318474
+      05_ClayGiant_Abyss-sheet_1: 5927553652173396424
+      05_ClayGiant_Abyss-sheet_10: 4369669046994803490
+      05_ClayGiant_Abyss-sheet_11: 1773202454308830658
+      05_ClayGiant_Abyss-sheet_12: -3882844766568017703
+      05_ClayGiant_Abyss-sheet_13: 4086118199736364008
+      05_ClayGiant_Abyss-sheet_14: -5545658839272522662
+      05_ClayGiant_Abyss-sheet_15: 2929063472260924699
+      05_ClayGiant_Abyss-sheet_16: 5198905564070169036
+      05_ClayGiant_Abyss-sheet_17: 4306323161451261281
+      05_ClayGiant_Abyss-sheet_2: 2825670320736625892
+      05_ClayGiant_Abyss-sheet_3: -3100107760496146223
+      05_ClayGiant_Abyss-sheet_4: 2156129754204573006
+      05_ClayGiant_Abyss-sheet_5: -1589382255805833412
+      05_ClayGiant_Abyss-sheet_6: 8760855016021856793
+      05_ClayGiant_Abyss-sheet_7: -4489820138508491292
+      05_ClayGiant_Abyss-sheet_8: -2414043844262683187
+      05_ClayGiant_Abyss-sheet_9: -4504795373506155183
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

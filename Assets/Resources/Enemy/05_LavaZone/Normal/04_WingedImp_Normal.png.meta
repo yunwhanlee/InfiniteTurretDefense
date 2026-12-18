@@ -5,6 +5,57 @@ TextureImporter:
   - first:
       213: -8757755623092169560
     second: 04_WingedImp_Normal_0
+  - first:
+      213: 3103370418071116474
+    second: 04_WingedImp_Normal_1
+  - first:
+      213: -8999219761896352228
+    second: 04_WingedImp_Normal_2
+  - first:
+      213: 8762251560640081516
+    second: 04_WingedImp_Normal_3
+  - first:
+      213: -4030444078645943862
+    second: 04_WingedImp_Normal_4
+  - first:
+      213: 5573965926033076995
+    second: 04_WingedImp_Normal_5
+  - first:
+      213: 6177946828796526400
+    second: 04_WingedImp_Normal_6
+  - first:
+      213: -8280279286565873760
+    second: 04_WingedImp_Normal_7
+  - first:
+      213: -6163887983532286975
+    second: 04_WingedImp_Normal_8
+  - first:
+      213: -4715809700011168110
+    second: 04_WingedImp_Normal_9
+  - first:
+      213: 1574019755771171817
+    second: 04_WingedImp_Normal_10
+  - first:
+      213: -8483620625653138124
+    second: 04_WingedImp_Normal_11
+  - first:
+      213: -8997212991620739911
+    second: 04_WingedImp_Normal_12
+  - first:
+      213: 6902486772607164453
+    second: 04_WingedImp_Normal_13
+  - first:
+      213: -1345592610525520239
+    second: 04_WingedImp_Normal_14
+  - first:
+      213: -7992194046594998885
+    second: 04_WingedImp_Normal_15
+  - first:
+      213: 5732725751584604159
+    second: 04_WingedImp_Normal_16
+  - first:
+      213: -7969446099588149976
+    second: 04_WingedImp_Normal_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +147,275 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
       name: 04_WingedImp_Normal_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 63
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a459ef49a3367680800000000000000
+      internalID: -8757755623092169560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 64
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba959fe3f2611b20800000000000000
+      internalID: 3103370418071116474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 66
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c161e747e495c1380800000000000000
+      internalID: -8999219761896352228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 70
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e6098be55c99970800000000000000
+      internalID: 8762251560640081516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 74
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac16b35f67cf018c0800000000000000
+      internalID: -4030444078645943862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 72
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30335534a74ba5d40800000000000000
+      internalID: 5573965926033076995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 31
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ffaab98e97cb550800000000000000
+      internalID: 6177946828796526400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 34
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a757331cd9861d80800000000000000
+      internalID: -8280279286565873760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_8
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 42
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c52426988757aa0800000000000000
+      internalID: -6163887983532286975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_9
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 44
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e2e7230141e8eb0800000000000000
+      internalID: -4715809700011168110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 42
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3103cd0aa08d510800000000000000
+      internalID: 1574019755771171817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 39
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d74c63dff144a80800000000000000
+      internalID: -8483620625653138124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_12
       rect:
         serializedVersion: 2
         x: 9
@@ -128,8 +430,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8a459ef49a3367680800000000000000
-      internalID: -8757755623092169560
+      spriteID: 9bc8ae1147a732380800000000000000
+      internalID: -8997212991620739911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5202514162f8acf50800000000000000
+      internalID: 6902486772607164453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_14
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 0
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e5c3566ae735de0800000000000000
+      internalID: -1345592610525520239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_15
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 0
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d96bcebd5061190800000000000000
+      internalID: -7992194046594998885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff3fe1a2bbbe8f40800000000000000
+      internalID: 5732725751584604159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_WingedImp_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d0d611ff6d66190800000000000000
+      internalID: -7969446099588149976
       vertices: []
       indices: 
       edges: []
@@ -149,6 +561,23 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       04_WingedImp_Normal_0: -8757755623092169560
+      04_WingedImp_Normal_1: 3103370418071116474
+      04_WingedImp_Normal_10: 1574019755771171817
+      04_WingedImp_Normal_11: -8483620625653138124
+      04_WingedImp_Normal_12: -8997212991620739911
+      04_WingedImp_Normal_13: 6902486772607164453
+      04_WingedImp_Normal_14: -1345592610525520239
+      04_WingedImp_Normal_15: -7992194046594998885
+      04_WingedImp_Normal_16: 5732725751584604159
+      04_WingedImp_Normal_17: -7969446099588149976
+      04_WingedImp_Normal_2: -8999219761896352228
+      04_WingedImp_Normal_3: 8762251560640081516
+      04_WingedImp_Normal_4: -4030444078645943862
+      04_WingedImp_Normal_5: 5573965926033076995
+      04_WingedImp_Normal_6: 6177946828796526400
+      04_WingedImp_Normal_7: -8280279286565873760
+      04_WingedImp_Normal_8: -6163887983532286975
+      04_WingedImp_Normal_9: -4715809700011168110
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

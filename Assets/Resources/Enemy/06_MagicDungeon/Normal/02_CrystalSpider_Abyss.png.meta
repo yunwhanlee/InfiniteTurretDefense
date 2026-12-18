@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: be669c32ac9c6aa418fdbbae4e3dcd8f
+guid: e5a54c4d837e98345980c25489ae0b9f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4373005501743549595
-    second: 02_CrystalSpider_Abyss_0
+      213: 3080870412437135555
+    second: 02_CrystalSpider_Abyss-sheet_0
+  - first:
+      213: 864066496806165683
+    second: 02_CrystalSpider_Abyss-sheet_1
+  - first:
+      213: 2343104880598523319
+    second: 02_CrystalSpider_Abyss-sheet_2
+  - first:
+      213: -5140308103693893539
+    second: 02_CrystalSpider_Abyss-sheet_3
+  - first:
+      213: 3881945442076849215
+    second: 02_CrystalSpider_Abyss-sheet_4
+  - first:
+      213: 860012071948674402
+    second: 02_CrystalSpider_Abyss-sheet_5
+  - first:
+      213: -8679487866933673655
+    second: 02_CrystalSpider_Abyss-sheet_6
+  - first:
+      213: -5304915000250386488
+    second: 02_CrystalSpider_Abyss-sheet_7
+  - first:
+      213: 2922575167241830549
+    second: 02_CrystalSpider_Abyss-sheet_8
+  - first:
+      213: 4478570977624761909
+    second: 02_CrystalSpider_Abyss-sheet_9
+  - first:
+      213: -4051999395057268444
+    second: 02_CrystalSpider_Abyss-sheet_10
+  - first:
+      213: 5443420503177465395
+    second: 02_CrystalSpider_Abyss-sheet_11
+  - first:
+      213: -2767817420155449298
+    second: 02_CrystalSpider_Abyss-sheet_12
+  - first:
+      213: -6661433768665082687
+    second: 02_CrystalSpider_Abyss-sheet_13
+  - first:
+      213: 775668330318425039
+    second: 02_CrystalSpider_Abyss-sheet_14
+  - first:
+      213: 4983891813200955374
+    second: 02_CrystalSpider_Abyss-sheet_15
+  - first:
+      213: 4630989698289923492
+    second: 02_CrystalSpider_Abyss-sheet_16
+  - first:
+      213: -5692187010135204103
+    second: 02_CrystalSpider_Abyss-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +164,271 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_CrystalSpider_Abyss_0
+      name: 02_CrystalSpider_Abyss-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 63
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0a354215371ca20800000000000000
+      internalID: 3080870412437135555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 63
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc927c96e7cdfb00800000000000000
+      internalID: 864066496806165683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 63
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd1f8f7971648020800000000000000
+      internalID: 2343104880598523319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 63
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d508343a305f9a8b0800000000000000
+      internalID: -5140308103693893539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 63
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34ff68efc07fd530800000000000000
+      internalID: 3881945442076849215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 34
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2656c034c606feb00800000000000000
+      internalID: 860012071948674402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 63
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9410b1b55c34c8780800000000000000
+      internalID: -8679487866933673655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 31
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c73f66f9e72166b0800000000000000
+      internalID: -5304915000250386488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 31
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590c3d051a21f8820800000000000000
+      internalID: 2922575167241830549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 31
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536a2be5394172e30800000000000000
+      internalID: 4478570977624761909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 36
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4298383c40864c7c0800000000000000
+      internalID: -4051999395057268444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 31
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e88fe6b1aea8b40800000000000000
+      internalID: 5443420503177465395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_12
       rect:
         serializedVersion: 2
         x: 5
@@ -128,8 +443,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5633fb35aa6ff43c0800000000000000
-      internalID: -4373005501743549595
+      spriteID: e201f7c88bcb699d0800000000000000
+      internalID: -2767817420155449298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c41debf745dd83a0800000000000000
+      internalID: -6661433768665082687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 3
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb662c9c3ab3ca00800000000000000
+      internalID: 775668330318425039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee702d4c2375a2540800000000000000
+      internalID: 4983891813200955374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 0
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a570153894944040800000000000000
+      internalID: 4630989698289923492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Abyss-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe5cc1a21a4101b0800000000000000
+      internalID: -5692187010135204103
       vertices: []
       indices: 
       edges: []
@@ -148,7 +573,24 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      02_CrystalSpider_Abyss_0: -4373005501743549595
+      02_CrystalSpider_Abyss-sheet_0: 3080870412437135555
+      02_CrystalSpider_Abyss-sheet_1: 864066496806165683
+      02_CrystalSpider_Abyss-sheet_10: -4051999395057268444
+      02_CrystalSpider_Abyss-sheet_11: 5443420503177465395
+      02_CrystalSpider_Abyss-sheet_12: -2767817420155449298
+      02_CrystalSpider_Abyss-sheet_13: -6661433768665082687
+      02_CrystalSpider_Abyss-sheet_14: 775668330318425039
+      02_CrystalSpider_Abyss-sheet_15: 4983891813200955374
+      02_CrystalSpider_Abyss-sheet_16: 4630989698289923492
+      02_CrystalSpider_Abyss-sheet_17: -5692187010135204103
+      02_CrystalSpider_Abyss-sheet_2: 2343104880598523319
+      02_CrystalSpider_Abyss-sheet_3: -5140308103693893539
+      02_CrystalSpider_Abyss-sheet_4: 3881945442076849215
+      02_CrystalSpider_Abyss-sheet_5: 860012071948674402
+      02_CrystalSpider_Abyss-sheet_6: -8679487866933673655
+      02_CrystalSpider_Abyss-sheet_7: -5304915000250386488
+      02_CrystalSpider_Abyss-sheet_8: 2922575167241830549
+      02_CrystalSpider_Abyss-sheet_9: 4478570977624761909
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

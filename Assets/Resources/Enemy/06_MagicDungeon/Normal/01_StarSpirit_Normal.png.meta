@@ -1,13 +1,76 @@
 fileFormatVersion: 2
-guid: 86060be142586d04ea909bd860b6b833
+guid: 8d340ddf106641444aed61fd6e89fb64
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5398456063667935969
-    second: 01_StarSpirit_Normal_0
+      213: 6748736720529840690
+    second: 01_StarSpirit_Normal-sheet_0
   - first:
-      213: 4035626129393023447
-    second: 01_StarSpirit_Normal_1
+      213: -1057089458374161407
+    second: 01_StarSpirit_Normal-sheet_1
+  - first:
+      213: -689509151163479227
+    second: 01_StarSpirit_Normal-sheet_2
+  - first:
+      213: 5965520039473829988
+    second: 01_StarSpirit_Normal-sheet_3
+  - first:
+      213: 2397668877951094337
+    second: 01_StarSpirit_Normal-sheet_4
+  - first:
+      213: -3329240339562252623
+    second: 01_StarSpirit_Normal-sheet_5
+  - first:
+      213: 9024910437065886931
+    second: 01_StarSpirit_Normal-sheet_6
+  - first:
+      213: 8822442998369397100
+    second: 01_StarSpirit_Normal-sheet_7
+  - first:
+      213: 1610487666418924324
+    second: 01_StarSpirit_Normal-sheet_8
+  - first:
+      213: 3084094704292586092
+    second: 01_StarSpirit_Normal-sheet_9
+  - first:
+      213: -8860615425908770065
+    second: 01_StarSpirit_Normal-sheet_10
+  - first:
+      213: 5172534182423442953
+    second: 01_StarSpirit_Normal-sheet_11
+  - first:
+      213: 834464010945212880
+    second: 01_StarSpirit_Normal-sheet_12
+  - first:
+      213: 2746153742815652711
+    second: 01_StarSpirit_Normal-sheet_13
+  - first:
+      213: -1127150066134231242
+    second: 01_StarSpirit_Normal-sheet_14
+  - first:
+      213: -4949735135422263533
+    second: 01_StarSpirit_Normal-sheet_15
+  - first:
+      213: 2518054636651982279
+    second: 01_StarSpirit_Normal-sheet_16
+  - first:
+      213: 4486058363146029432
+    second: 01_StarSpirit_Normal-sheet_17
+  - first:
+      213: 1405568811147611020
+    second: 01_StarSpirit_Normal-sheet_18
+  - first:
+      213: -3006166308810357526
+    second: 01_StarSpirit_Normal-sheet_19
+  - first:
+      213: -86994642834399387
+    second: 01_StarSpirit_Normal-sheet_20
+  - first:
+      213: 8909543222614165776
+    second: 01_StarSpirit_Normal-sheet_21
+  - first:
+      213: -3226547762491431041
+    second: 01_StarSpirit_Normal-sheet_22
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -116,7 +179,359 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_StarSpirit_Normal_0
+      name: 01_StarSpirit_Normal-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 69
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ad0dd7a4458ad50800000000000000
+      internalID: 6748736720529840690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 63
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c4cc10db67451f0800000000000000
+      internalID: -1057089458374161407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 70
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b0587841f5e66f0800000000000000
+      internalID: -689509151163479227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 63
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468df458ed8c9c250800000000000000
+      internalID: 5965520039473829988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 69
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ec84f142b364120800000000000000
+      internalID: 2397668877951094337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 63
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6bd7cdc892cc1d0800000000000000
+      internalID: -3329240339562252623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 63
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc070bf93cee3d70800000000000000
+      internalID: 9024910437065886931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 70
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69a0f8e92d9f6a70800000000000000
+      internalID: 8822442998369397100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 70
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b3c08fff9995610800000000000000
+      internalID: 1610487666418924324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 37
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62e5071bc7ecca20800000000000000
+      internalID: 3084094704292586092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 31
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea7c573735c80580800000000000000
+      internalID: -8860615425908770065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 31
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9063ae30f6888c740800000000000000
+      internalID: 5172534182423442953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 40
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1bc36c89c949b00800000000000000
+      internalID: 834464010945212880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 40
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76be223874c4c1620800000000000000
+      internalID: 2746153742815652711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 49
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637d28b9cfe8b50f0800000000000000
+      internalID: -1127150066134231242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 31
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fc2e08e120f4bb0800000000000000
+      internalID: -4949735135422263533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_16
       rect:
         serializedVersion: 2
         x: 8
@@ -131,14 +546,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1ea1b7a003b2bea40800000000000000
-      internalID: 5398456063667935969
+      spriteID: 7cdaaaec95de1f220800000000000000
+      internalID: 2518054636651982279
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_StarSpirit_Normal_1
+      name: 01_StarSpirit_Normal-sheet_17
       rect:
         serializedVersion: 2
         x: 8
@@ -153,8 +568,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7d971c0459c610830800000000000000
-      internalID: 4035626129393023447
+      spriteID: 8794df8205ea14e30800000000000000
+      internalID: 4486058363146029432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 0
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b42dff265918310800000000000000
+      internalID: 1405568811147611020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae48c936ba3f746d0800000000000000
+      internalID: -3006166308810357526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f5e7055deeacef0800000000000000
+      internalID: -86994642834399387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01908ee2b5e05ab70800000000000000
+      internalID: 8909543222614165776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_StarSpirit_Normal-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77eddda7eff833d0800000000000000
+      internalID: -3226547762491431041
       vertices: []
       indices: 
       edges: []
@@ -173,8 +698,29 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      01_StarSpirit_Normal_0: 5398456063667935969
-      01_StarSpirit_Normal_1: 4035626129393023447
+      01_StarSpirit_Normal-sheet_0: 6748736720529840690
+      01_StarSpirit_Normal-sheet_1: -1057089458374161407
+      01_StarSpirit_Normal-sheet_10: -8860615425908770065
+      01_StarSpirit_Normal-sheet_11: 5172534182423442953
+      01_StarSpirit_Normal-sheet_12: 834464010945212880
+      01_StarSpirit_Normal-sheet_13: 2746153742815652711
+      01_StarSpirit_Normal-sheet_14: -1127150066134231242
+      01_StarSpirit_Normal-sheet_15: -4949735135422263533
+      01_StarSpirit_Normal-sheet_16: 2518054636651982279
+      01_StarSpirit_Normal-sheet_17: 4486058363146029432
+      01_StarSpirit_Normal-sheet_18: 1405568811147611020
+      01_StarSpirit_Normal-sheet_19: -3006166308810357526
+      01_StarSpirit_Normal-sheet_2: -689509151163479227
+      01_StarSpirit_Normal-sheet_20: -86994642834399387
+      01_StarSpirit_Normal-sheet_21: 8909543222614165776
+      01_StarSpirit_Normal-sheet_22: -3226547762491431041
+      01_StarSpirit_Normal-sheet_3: 5965520039473829988
+      01_StarSpirit_Normal-sheet_4: 2397668877951094337
+      01_StarSpirit_Normal-sheet_5: -3329240339562252623
+      01_StarSpirit_Normal-sheet_6: 9024910437065886931
+      01_StarSpirit_Normal-sheet_7: 8822442998369397100
+      01_StarSpirit_Normal-sheet_8: 1610487666418924324
+      01_StarSpirit_Normal-sheet_9: 3084094704292586092
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

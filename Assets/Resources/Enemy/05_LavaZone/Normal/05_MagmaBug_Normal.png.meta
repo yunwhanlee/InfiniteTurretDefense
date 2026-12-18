@@ -5,6 +5,63 @@ TextureImporter:
   - first:
       213: 4474292424799999752
     second: 05_MagmaBug_Normal_0
+  - first:
+      213: -6074311339626646561
+    second: 05_MagmaBug_Normal_1
+  - first:
+      213: -323033022377919423
+    second: 05_MagmaBug_Normal_2
+  - first:
+      213: 5829095966056375242
+    second: 05_MagmaBug_Normal_3
+  - first:
+      213: 1093680038132430996
+    second: 05_MagmaBug_Normal_4
+  - first:
+      213: -4845264203254586782
+    second: 05_MagmaBug_Normal_5
+  - first:
+      213: -6537811640146372180
+    second: 05_MagmaBug_Normal_6
+  - first:
+      213: -5668397692233075000
+    second: 05_MagmaBug_Normal_7
+  - first:
+      213: 5332517192675174445
+    second: 05_MagmaBug_Normal_8
+  - first:
+      213: -4373434761944633346
+    second: 05_MagmaBug_Normal_9
+  - first:
+      213: 3456256876661785879
+    second: 05_MagmaBug_Normal_10
+  - first:
+      213: 967019995732365636
+    second: 05_MagmaBug_Normal_11
+  - first:
+      213: -4432159263594288530
+    second: 05_MagmaBug_Normal_12
+  - first:
+      213: 3993102996237729694
+    second: 05_MagmaBug_Normal_13
+  - first:
+      213: 1535292258139042434
+    second: 05_MagmaBug_Normal_14
+  - first:
+      213: 3021169102921265458
+    second: 05_MagmaBug_Normal_15
+  - first:
+      213: 4287880777222191178
+    second: 05_MagmaBug_Normal_16
+  - first:
+      213: -2382515010793019975
+    second: 05_MagmaBug_Normal_17
+  - first:
+      213: -1710916354019573729
+    second: 05_MagmaBug_Normal_18
+  - first:
+      213: 6403590408723951352
+    second: 05_MagmaBug_Normal_19
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +153,319 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
       name: 05_MagmaBug_Normal_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 63
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807dc692141e71e30800000000000000
+      internalID: 4474292424799999752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 64
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd33d6a0506b3bba0800000000000000
+      internalID: -6074311339626646561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 64
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c717a7d2b548bf0800000000000000
+      internalID: -323033022377919423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 64
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3e372b5eb15e050800000000000000
+      internalID: 5829095966056375242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 65
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498b1da33388d2f00800000000000000
+      internalID: 1093680038132430996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_5
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 52
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2622812e0e922ccb0800000000000000
+      internalID: -4845264203254586782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 32
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca959acb3f60545a0800000000000000
+      internalID: -6537811640146372180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_7
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 33
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6bdc4d45ec551b0800000000000000
+      internalID: -5668397692233075000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_8
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 33
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2821144228e00a40800000000000000
+      internalID: 5332517192675174445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_9
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 23
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effe1f561407e43c0800000000000000
+      internalID: -4373434761944633346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 53
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7154de9315717ff20800000000000000
+      internalID: 3456256876661785879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 31
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441d358009b8b6d00800000000000000
+      internalID: 967019995732365636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_12
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 19
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a6181e1aecd72c0800000000000000
+      internalID: -4432159263594288530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_13
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 27
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f3c4ac40a5a6730800000000000000
+      internalID: 3993102996237729694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_14
       rect:
         serializedVersion: 2
         x: 6
@@ -128,8 +480,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 807dc692141e71e30800000000000000
-      internalID: 4474292424799999752
+      spriteID: 282f8c8ac247e4510800000000000000
+      internalID: 1535292258139042434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231f102da495de920800000000000000
+      internalID: 3021169102921265458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 1
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48fd8549dc918b30800000000000000
+      internalID: 4287880777222191178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b565a5883b9feed0800000000000000
+      internalID: -2382515010793019975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_18
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 0
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10c14e04aa9148e0800000000000000
+      internalID: -1710916354019573729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_MagmaBug_Normal_19
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fee61f8c8f1ed850800000000000000
+      internalID: 6403590408723951352
       vertices: []
       indices: 
       edges: []
@@ -149,6 +611,25 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       05_MagmaBug_Normal_0: 4474292424799999752
+      05_MagmaBug_Normal_1: -6074311339626646561
+      05_MagmaBug_Normal_10: 3456256876661785879
+      05_MagmaBug_Normal_11: 967019995732365636
+      05_MagmaBug_Normal_12: -4432159263594288530
+      05_MagmaBug_Normal_13: 3993102996237729694
+      05_MagmaBug_Normal_14: 1535292258139042434
+      05_MagmaBug_Normal_15: 3021169102921265458
+      05_MagmaBug_Normal_16: 4287880777222191178
+      05_MagmaBug_Normal_17: -2382515010793019975
+      05_MagmaBug_Normal_18: -1710916354019573729
+      05_MagmaBug_Normal_19: 6403590408723951352
+      05_MagmaBug_Normal_2: -323033022377919423
+      05_MagmaBug_Normal_3: 5829095966056375242
+      05_MagmaBug_Normal_4: 1093680038132430996
+      05_MagmaBug_Normal_5: -4845264203254586782
+      05_MagmaBug_Normal_6: -6537811640146372180
+      05_MagmaBug_Normal_7: -5668397692233075000
+      05_MagmaBug_Normal_8: 5332517192675174445
+      05_MagmaBug_Normal_9: -4373434761944633346
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

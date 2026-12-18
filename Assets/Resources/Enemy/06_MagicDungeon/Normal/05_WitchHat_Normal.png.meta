@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: 4aa5c9ea079fcdc42a972bf6c002df5f
+guid: 6cb7e7d521b5d0e47b2ae0a75762b37f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6536859634946693636
-    second: 05_WitchHat_Normal_0
+      213: -1459698421538431131
+    second: 05_WitchHat_Normal-sheet_0
+  - first:
+      213: 6102310571002735754
+    second: 05_WitchHat_Normal-sheet_1
+  - first:
+      213: -8506461069517394357
+    second: 05_WitchHat_Normal-sheet_2
+  - first:
+      213: -8453630427364522520
+    second: 05_WitchHat_Normal-sheet_3
+  - first:
+      213: 2143243535278826369
+    second: 05_WitchHat_Normal-sheet_4
+  - first:
+      213: 6264004258791731091
+    second: 05_WitchHat_Normal-sheet_5
+  - first:
+      213: -4699120046530361419
+    second: 05_WitchHat_Normal-sheet_6
+  - first:
+      213: -1444686664988989992
+    second: 05_WitchHat_Normal-sheet_7
+  - first:
+      213: 8477205075566160559
+    second: 05_WitchHat_Normal-sheet_8
+  - first:
+      213: -5408623280841009057
+    second: 05_WitchHat_Normal-sheet_9
+  - first:
+      213: -2460866693305781086
+    second: 05_WitchHat_Normal-sheet_10
+  - first:
+      213: 3046887745597962285
+    second: 05_WitchHat_Normal-sheet_11
+  - first:
+      213: -6533071745101389233
+    second: 05_WitchHat_Normal-sheet_12
+  - first:
+      213: 5899792768857859898
+    second: 05_WitchHat_Normal-sheet_13
+  - first:
+      213: -4946417868848387512
+    second: 05_WitchHat_Normal-sheet_14
+  - first:
+      213: -3305176399052760514
+    second: 05_WitchHat_Normal-sheet_15
+  - first:
+      213: -7389334896814298997
+    second: 05_WitchHat_Normal-sheet_16
+  - first:
+      213: 8140194091954801484
+    second: 05_WitchHat_Normal-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +164,271 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 05_WitchHat_Normal_0
+      name: 05_WitchHat_Normal-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 63
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fd009f40c1ebbe0800000000000000
+      internalID: -1459698421538431131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 63
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8caab50223cfa450800000000000000
+      internalID: 6102310571002735754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 63
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ee9b7f9baf2f980800000000000000
+      internalID: -8506461069517394357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 63
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e501826aebaeaa80800000000000000
+      internalID: -8453630427364522520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 63
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1836273d3a45ebd10800000000000000
+      internalID: 2143243535278826369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 63
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fa0dc6fa63ee650800000000000000
+      internalID: 6264004258791731091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 31
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b704a5f63f59ceb0800000000000000
+      internalID: -4699120046530361419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 32
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d56699e12173fbe0800000000000000
+      internalID: -1444686664988989992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 32
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa62412a1515a570800000000000000
+      internalID: 8477205075566160559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 32
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58509d38c5b0f4b0800000000000000
+      internalID: -5408623280841009057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 32
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a43be9d7ce39ddd0800000000000000
+      internalID: -2460866693305781086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 32
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d287bd2f248b84a20800000000000000
+      internalID: 3046887745597962285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_12
       rect:
         serializedVersion: 2
         x: 5
@@ -128,8 +443,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 40a5697443797ba50800000000000000
-      internalID: 6536859634946693636
+      spriteID: f42271d8cddd555a0800000000000000
+      internalID: -6533071745101389233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 0
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37e03cc34640e150800000000000000
+      internalID: 5899792768857859898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 0
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84aa5a0d72bca5bb0800000000000000
+      internalID: -4946417868848387512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a947e9397a122d0800000000000000
+      internalID: -3305176399052760514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b886cfccf0fc37990800000000000000
+      internalID: -7389334896814298997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_WitchHat_Normal-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b03b5e567c7f070800000000000000
+      internalID: 8140194091954801484
       vertices: []
       indices: 
       edges: []
@@ -148,7 +573,24 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      05_WitchHat_Normal_0: 6536859634946693636
+      05_WitchHat_Normal-sheet_0: -1459698421538431131
+      05_WitchHat_Normal-sheet_1: 6102310571002735754
+      05_WitchHat_Normal-sheet_10: -2460866693305781086
+      05_WitchHat_Normal-sheet_11: 3046887745597962285
+      05_WitchHat_Normal-sheet_12: -6533071745101389233
+      05_WitchHat_Normal-sheet_13: 5899792768857859898
+      05_WitchHat_Normal-sheet_14: -4946417868848387512
+      05_WitchHat_Normal-sheet_15: -3305176399052760514
+      05_WitchHat_Normal-sheet_16: -7389334896814298997
+      05_WitchHat_Normal-sheet_17: 8140194091954801484
+      05_WitchHat_Normal-sheet_2: -8506461069517394357
+      05_WitchHat_Normal-sheet_3: -8453630427364522520
+      05_WitchHat_Normal-sheet_4: 2143243535278826369
+      05_WitchHat_Normal-sheet_5: 6264004258791731091
+      05_WitchHat_Normal-sheet_6: -4699120046530361419
+      05_WitchHat_Normal-sheet_7: -1444686664988989992
+      05_WitchHat_Normal-sheet_8: 8477205075566160559
+      05_WitchHat_Normal-sheet_9: -5408623280841009057
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
