@@ -17,33 +17,33 @@ MonoBehaviour:
     m_Hash: 252483654
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_Leviathan_Normal_0
-      m_Hash: 259455093
+    - m_Name: Move1
+      m_Hash: 472647562
       m_Sprite: {fileID: 1598177741, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1598177741, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_1
-      m_Hash: 946981091
+    - m_Name: Move2
+      m_Hash: 86332976
       m_Sprite: {fileID: 1729245136, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1729245136, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_2
-      m_Hash: 561551705
+    - m_Name: Move3
+      m_Hash: 841115302
       m_Sprite: {fileID: -966329512, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -966329512, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_3
-      m_Hash: 377465295
+    - m_Name: Move4
+      m_Hash: 742847237
       m_Sprite: {fileID: 1371151676, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1371151676, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_4
-      m_Hash: 136002668
+    - m_Name: Move5
+      m_Hash: 457294739
       m_Sprite: {fileID: 424625852, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 424625852, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_5
-      m_Hash: 1058802938
+    - m_Name: Move6
+      m_Hash: 38310441
       m_Sprite: {fileID: 978046355, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 978046355, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
@@ -53,33 +53,33 @@ MonoBehaviour:
     m_Hash: 7088141
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_Leviathan_Normal_6
-      m_Hash: 638934336
+    - m_Name: Attack1
+      m_Hash: 1026424610
       m_Sprite: {fileID: -1761798452, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1761798452, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_7
-      m_Hash: 286420438
+    - m_Name: Attack2
+      m_Hash: 606383768
       m_Sprite: {fileID: 1681950655, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1681950655, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_8
-      m_Hash: 28143687
+    - m_Name: Attack3
+      m_Hash: 321101326
       m_Sprite: {fileID: -94623901, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -94623901, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_9
-      m_Hash: 917127377
+    - m_Name: Attack4
+      m_Hash: 222759853
       m_Sprite: {fileID: 180168841, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 180168841, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_10
-      m_Hash: 220208427
+    - m_Name: Attack5
+      m_Hash: 977287995
       m_Sprite: {fileID: -1344522294, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1344522294, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_11
-      m_Hash: 975646141
+    - m_Name: Attack6
+      m_Hash: 592013953
       m_Sprite: {fileID: -1635776274, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -1635776274, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
@@ -89,38 +89,38 @@ MonoBehaviour:
     m_Hash: 219670042
     m_CategoryList: []
     m_OverrideEntries:
-    - m_Name: 01_Leviathan_Normal_12
-      m_Hash: 590248967
+    - m_Name: Dead1
+      m_Hash: 1056112939
       m_Sprite: {fileID: -862026773, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -862026773, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_13
-      m_Hash: 338250897
+    - m_Name: Dead2
+      m_Hash: 670716049
       m_Sprite: {fileID: -4572018, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -4572018, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_14
-      m_Hash: 172874034
+    - m_Name: Dead3
+      m_Hash: 285040647
       m_Sprite: {fileID: 1184847179, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1184847179, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_15
-      m_Hash: 1028319652
+    - m_Name: Dead4
+      m_Hash: 244970916
       m_Sprite: {fileID: -993451064, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: -993451064, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_16
-      m_Hash: 608417822
+    - m_Name: Dead5
+      m_Hash: 966706482
       m_Sprite: {fileID: 1910389124, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 1910389124, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
-    - m_Name: 01_Leviathan_Normal_17
-      m_Hash: 323258504
+    - m_Name: Dead6
+      m_Hash: 546804872
       m_Sprite: {fileID: 708124103, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
       m_FromMain: 0
       m_SpriteOverride: {fileID: 708124103, guid: bd0d92f8216446c4dab26e1dd2981635, type: 3}
     m_FromMain: 0
     m_EntryOverrideCount: 6
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639333014628052982
+  m_ModificationHash: 639332700052984643
   m_Version: 1
