@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_0
+      name: 05_WitchHat_Abyss_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 63
-        width: 22
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4f703860d2d357fd0800000000000000
-      internalID: -2344900767384401932
+      spriteID: c25d0ebe67ebb3e419be9146750babdf
+      internalID: 438596320
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_1
+      name: 05_WitchHat_Abyss_1
       rect:
         serializedVersion: 2
-        x: 37
-        y: 63
-        width: 21
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 06e591064510e6ee0800000000000000
-      internalID: -1266072983343374752
+      spriteID: 3c1f3f0169b3efa4ab501cbe844dbe08
+      internalID: 28958355
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_2
+      name: 05_WitchHat_Abyss_2
       rect:
         serializedVersion: 2
-        x: 68
-        y: 72
-        width: 22
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e9ae49b27e562b990800000000000000
-      internalID: -7371717596509050210
+      spriteID: 042c3ba06ada7014e8f4059d179e24f3
+      internalID: 292723153
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_3
+      name: 05_WitchHat_Abyss_3
       rect:
         serializedVersion: 2
-        x: 101
-        y: 74
-        width: 21
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 42d34e13a714d4e60800000000000000
-      internalID: 7948080910457650468
+      spriteID: 8a88ae14b6a0101479f126ae6ad05937
+      internalID: 561394166
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_4
+      name: 05_WitchHat_Abyss_4
       rect:
         serializedVersion: 2
-        x: 133
-        y: 71
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e31a82ebd9c382150800000000000000
-      internalID: 5847990764338454846
+      spriteID: e5cea09368875b3498b9c331eccb2216
+      internalID: -1439857029
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_5
+      name: 05_WitchHat_Abyss_5
       rect:
         serializedVersion: 2
-        x: 165
-        y: 63
-        width: 21
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 873ca02017ace8760800000000000000
-      internalID: 7462124219313865592
+      spriteID: 0dccc0d7f6b615b4ea2e0ffa98473984
+      internalID: -2137774032
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_6
+      name: 05_WitchHat_Abyss_6
       rect:
         serializedVersion: 2
-        x: 5
-        y: 31
-        width: 22
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0a15b470a8859fa10800000000000000
-      internalID: 1943682064038187424
+      spriteID: a022a3c9e7625b541a4ce3d1baf4a312
+      internalID: 1132166562
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_7
+      name: 05_WitchHat_Abyss_7
       rect:
         serializedVersion: 2
-        x: 38
-        y: 31
-        width: 20
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c4cb3a226004d5600800000000000000
-      internalID: 458593132156795980
+      spriteID: cc2275c93b1386148865c84067586227
+      internalID: 395437273
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_8
+      name: 05_WitchHat_Abyss_8
       rect:
         serializedVersion: 2
-        x: 69
-        y: 31
-        width: 21
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 77e56fed20b261370800000000000000
-      internalID: 8292863055179964023
+      spriteID: 7f67422139656494db4a3614d6abe2ce
+      internalID: -702507092
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_9
+      name: 05_WitchHat_Abyss_9
       rect:
         serializedVersion: 2
-        x: 100
-        y: 39
-        width: 21
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f136c0e6a6fd35d30800000000000000
-      internalID: 4419121307586421535
+      spriteID: 7d442af536385db4ca9930b7e1c3270d
+      internalID: -656498966
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_10
+      name: 05_WitchHat_Abyss_10
       rect:
         serializedVersion: 2
-        x: 133
-        y: 31
-        width: 21
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2d3bd804b6599d630800000000000000
-      internalID: 3952354435871388626
+      spriteID: 5d78ab68b8eb74e45aa14689b6f425e6
+      internalID: -1043102304
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_11
+      name: 05_WitchHat_Abyss_11
       rect:
         serializedVersion: 2
-        x: 165
-        y: 31
-        width: 21
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e039658261caa38c0800000000000000
-      internalID: -4018710506308726002
+      spriteID: 3fcb41cb66cfb5d41b947d8c808b9cbd
+      internalID: 92601172
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_12
+      name: 05_WitchHat_Abyss_12
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 0
-        width: 22
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a6c48b4140936e0a0800000000000000
-      internalID: -6852727093307356054
+      spriteID: f6afc5fe3c323e840a6cc15656b63eb9
+      internalID: 1992628389
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_13
+      name: 05_WitchHat_Abyss_13
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 0
-        width: 21
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1b5138edbdb7025b0800000000000000
-      internalID: -5395176169328667215
+      spriteID: a57b54505823946438ee05c44be2cf93
+      internalID: 1106243004
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_14
+      name: 05_WitchHat_Abyss_14
       rect:
         serializedVersion: 2
-        x: 69
+        x: 64
         y: 0
-        width: 22
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7c93eabe2af1d4b00800000000000000
-      internalID: 814341892223154631
+      spriteID: 5f86f208bff11684d8ab9601b67021df
+      internalID: 1197089576
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_15
+      name: 05_WitchHat_Abyss_15
       rect:
         serializedVersion: 2
-        x: 101
+        x: 96
         y: 0
-        width: 22
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 83df7f2b1dcbeb0d0800000000000000
-      internalID: -3405076659408732872
+      spriteID: baeecc2215a51d541a7e36e4fa69ca87
+      internalID: 1771892020
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_16
+      name: 05_WitchHat_Abyss_16
       rect:
         serializedVersion: 2
-        x: 133
+        x: 128
         y: 0
-        width: 21
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 629d777e65d95c710800000000000000
-      internalID: 1712948229860481318
+      spriteID: 496979311a1862648b1d74bc90b69008
+      internalID: -1677360756
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_WitchHat_Abyss-sheet_17
+      name: 05_WitchHat_Abyss_17
       rect:
         serializedVersion: 2
-        x: 165
+        x: 160
         y: 0
-        width: 21
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7a95cea869df52180800000000000000
-      internalID: -9140621045660886617
+      spriteID: 354e16bdab52efb4298ffcc5613c40e6
+      internalID: 406631913
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9ec96508dcf343e4dacbed5b730f8052
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      05_WitchHat_Abyss-sheet_0: -2344900767384401932
-      05_WitchHat_Abyss-sheet_1: -1266072983343374752
-      05_WitchHat_Abyss-sheet_10: 3952354435871388626
-      05_WitchHat_Abyss-sheet_11: -4018710506308726002
-      05_WitchHat_Abyss-sheet_12: -6852727093307356054
-      05_WitchHat_Abyss-sheet_13: -5395176169328667215
-      05_WitchHat_Abyss-sheet_14: 814341892223154631
-      05_WitchHat_Abyss-sheet_15: -3405076659408732872
-      05_WitchHat_Abyss-sheet_16: 1712948229860481318
-      05_WitchHat_Abyss-sheet_17: -9140621045660886617
-      05_WitchHat_Abyss-sheet_2: -7371717596509050210
-      05_WitchHat_Abyss-sheet_3: 7948080910457650468
-      05_WitchHat_Abyss-sheet_4: 5847990764338454846
-      05_WitchHat_Abyss-sheet_5: 7462124219313865592
-      05_WitchHat_Abyss-sheet_6: 1943682064038187424
-      05_WitchHat_Abyss-sheet_7: 458593132156795980
-      05_WitchHat_Abyss-sheet_8: 8292863055179964023
-      05_WitchHat_Abyss-sheet_9: 4419121307586421535
+      05_WitchHat_Abyss_0: 438596320
+      05_WitchHat_Abyss_1: 28958355
+      05_WitchHat_Abyss_10: -1043102304
+      05_WitchHat_Abyss_11: 92601172
+      05_WitchHat_Abyss_12: 1992628389
+      05_WitchHat_Abyss_13: 1106243004
+      05_WitchHat_Abyss_14: 1197089576
+      05_WitchHat_Abyss_15: 1771892020
+      05_WitchHat_Abyss_16: -1677360756
+      05_WitchHat_Abyss_17: 406631913
+      05_WitchHat_Abyss_2: 292723153
+      05_WitchHat_Abyss_3: 561394166
+      05_WitchHat_Abyss_4: -1439857029
+      05_WitchHat_Abyss_5: -2137774032
+      05_WitchHat_Abyss_6: 1132166562
+      05_WitchHat_Abyss_7: 395437273
+      05_WitchHat_Abyss_8: -702507092
+      05_WitchHat_Abyss_9: -656498966
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

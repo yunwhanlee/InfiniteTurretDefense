@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_0
+      name: 01_VoidBeast_Abyss_0
       rect:
         serializedVersion: 2
-        x: 2
-        y: 63
-        width: 28
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d85d004a5d4bee0c0800000000000000
-      internalID: -4544496144297699955
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 34
+        x: 0
         y: 64
-        width: 27
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d8e574c388b31ba20800000000000000
-      internalID: 3076305476783660685
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_2
-      rect:
-        serializedVersion: 2
-        x: 67
-        y: 64
-        width: 26
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c5ba15533ab32da70800000000000000
-      internalID: 8850201789896698716
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_3
-      rect:
-        serializedVersion: 2
-        x: 99
-        y: 64
-        width: 26
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0921e8dbc5db079b0800000000000000
-      internalID: -5084355773286444400
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_4
-      rect:
-        serializedVersion: 2
-        x: 130
-        y: 32
-        width: 27
+        width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c4c4b5162e275fd10800000000000000
-      internalID: 2158757913015569484
+      spriteID: 88dca1f19bd8fa646a6da7aa6e51d28a
+      internalID: 1097200025
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_5
+      name: 01_VoidBeast_Abyss_1
       rect:
         serializedVersion: 2
-        x: 131
+        x: 32
         y: 64
-        width: 26
+        width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 842da4b71cf5b3470800000000000000
-      internalID: 8375393216627397192
+      spriteID: ddb36c0ee472d944d99f5e5d36eaf963
+      internalID: -219744515
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_6
+      name: 01_VoidBeast_Abyss_2
       rect:
         serializedVersion: 2
-        x: 162
+        x: 64
         y: 64
-        width: 27
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 37a3878d36453b8d0800000000000000
-      internalID: -2831826952875656589
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_7
-      rect:
-        serializedVersion: 2
-        x: 2
-        y: 31
-        width: 28
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b955e4241db1e60c0800000000000000
-      internalID: -4580693185414670949
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_8
-      rect:
-        serializedVersion: 2
-        x: 34
-        y: 32
-        width: 27
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: db08abafc03c23120800000000000000
-      internalID: 2392188812600705213
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_9
-      rect:
-        serializedVersion: 2
-        x: 66
-        y: 32
-        width: 27
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 89db00641b4951f90800000000000000
-      internalID: -6983512158063510120
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_10
-      rect:
-        serializedVersion: 2
-        x: 66
-        y: 0
-        width: 26
+        width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a059ac752b07348e0800000000000000
-      internalID: -1710399522191272694
+      spriteID: e5df404b280644349ae7e3ae68daa4e9
+      internalID: 1568361023
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_11
+      name: 01_VoidBeast_Abyss_3
       rect:
         serializedVersion: 2
-        x: 98
-        y: 32
-        width: 27
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6a54841e32df1b730800000000000000
-      internalID: 4013267073509115302
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_12
-      rect:
-        serializedVersion: 2
-        x: 98
-        y: 0
-        width: 27
+        x: 96
+        y: 64
+        width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: acc62291dad6a2280800000000000000
-      internalID: -9067314309538616118
+      spriteID: 63848cbb5d4de6640b8c5b7aa54eaf8a
+      internalID: 318256905
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_13
+      name: 01_VoidBeast_Abyss_4
       rect:
         serializedVersion: 2
-        x: 162
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf29b5c07a868e744bec2120aad5377c
+      internalID: -952916170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ff46572f8f8d8c42b8d1117dd173dc2
+      internalID: 1805791513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 32
-        width: 27
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ae33c1f4ea97f4e90800000000000000
-      internalID: -7039273902998277142
+      spriteID: 34e28231d97d3ad4286ef720a94e5e2c
+      internalID: 1328337258
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_14
+      name: 01_VoidBeast_Abyss_7
       rect:
         serializedVersion: 2
-        x: 2
-        y: 0
-        width: 28
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c9c7c38b7a1647260800000000000000
-      internalID: 7094402685993778332
+      spriteID: 1d134b99057759b489808cbb172454e0
+      internalID: -213562164
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_15
+      name: 01_VoidBeast_Abyss_8
       rect:
         serializedVersion: 2
-        x: 34
-        y: 0
-        width: 26
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c4b109b2f61e48f00800000000000000
-      internalID: 1118266475083209548
+      spriteID: e8cdaec19d7b6df4ea31a2fdf31494e1
+      internalID: 1709314838
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_16
+      name: 01_VoidBeast_Abyss_9
       rect:
         serializedVersion: 2
-        x: 130
-        y: 0
-        width: 27
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4014461c082804380800000000000000
-      internalID: -8989041366719512316
+      spriteID: 4e47ffacbf565bb45a0159ba598d3591
+      internalID: -353983653
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_VoidBeast_Abyss-sheet_17
+      name: 01_VoidBeast_Abyss_10
       rect:
         serializedVersion: 2
-        x: 162
-        y: 0
-        width: 27
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1cb7ace610808ef20800000000000000
-      internalID: 3452017916626238401
+      spriteID: 35c3b2c123f501649abd9c6210f74f93
+      internalID: -2017013047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bf3d783e8cb2384195fb3073aa10d52
+      internalID: 935486900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c55b1da57b9d8b4f9be517d4a45d7f6
+      internalID: -212273404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0e85cc352f3f24faf8f9367bcf0763
+      internalID: 1103615634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a31d713cc12974a4a8247c6dd66b0c21
+      internalID: -362038655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d800f70ea3be6c4089a50ea4f93ccef
+      internalID: 1492379257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bcc72cc46aeb1040801ba58565007f7
+      internalID: 1281468516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_VoidBeast_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c79e4459160c74983abe32f0b66aed
+      internalID: 748062343
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 34c7d22c80407314e90fb38c500babad
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_VoidBeast_Abyss-sheet_0: -4544496144297699955
-      01_VoidBeast_Abyss-sheet_1: 3076305476783660685
-      01_VoidBeast_Abyss-sheet_10: -1710399522191272694
-      01_VoidBeast_Abyss-sheet_11: 4013267073509115302
-      01_VoidBeast_Abyss-sheet_12: -9067314309538616118
-      01_VoidBeast_Abyss-sheet_13: -7039273902998277142
-      01_VoidBeast_Abyss-sheet_14: 7094402685993778332
-      01_VoidBeast_Abyss-sheet_15: 1118266475083209548
-      01_VoidBeast_Abyss-sheet_16: -8989041366719512316
-      01_VoidBeast_Abyss-sheet_17: 3452017916626238401
-      01_VoidBeast_Abyss-sheet_2: 8850201789896698716
-      01_VoidBeast_Abyss-sheet_3: -5084355773286444400
-      01_VoidBeast_Abyss-sheet_4: 2158757913015569484
-      01_VoidBeast_Abyss-sheet_5: 8375393216627397192
-      01_VoidBeast_Abyss-sheet_6: -2831826952875656589
-      01_VoidBeast_Abyss-sheet_7: -4580693185414670949
-      01_VoidBeast_Abyss-sheet_8: 2392188812600705213
-      01_VoidBeast_Abyss-sheet_9: -6983512158063510120
+      01_VoidBeast_Abyss_0: 1097200025
+      01_VoidBeast_Abyss_1: -219744515
+      01_VoidBeast_Abyss_10: -2017013047
+      01_VoidBeast_Abyss_11: 935486900
+      01_VoidBeast_Abyss_12: -212273404
+      01_VoidBeast_Abyss_13: 1103615634
+      01_VoidBeast_Abyss_14: -362038655
+      01_VoidBeast_Abyss_15: 1492379257
+      01_VoidBeast_Abyss_16: 1281468516
+      01_VoidBeast_Abyss_17: 748062343
+      01_VoidBeast_Abyss_2: 1568361023
+      01_VoidBeast_Abyss_3: 318256905
+      01_VoidBeast_Abyss_4: -952916170
+      01_VoidBeast_Abyss_5: 1805791513
+      01_VoidBeast_Abyss_6: 1328337258
+      01_VoidBeast_Abyss_7: -213562164
+      01_VoidBeast_Abyss_8: 1709314838
+      01_VoidBeast_Abyss_9: -353983653
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

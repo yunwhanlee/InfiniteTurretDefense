@@ -94,7 +94,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -108,7 +108,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -131,7 +131,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -170,441 +170,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_0
+      name: 02_StoneBeast_Normal_0
       rect:
         serializedVersion: 2
-        x: 3
+        x: 0
         y: 64
-        width: 25
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 990bd96de1c683f70800000000000000
-      internalID: 9167195921218121881
+      spriteID: e0c56080250dee7429729e70e167dce0
+      internalID: 470038608
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_1
+      name: 02_StoneBeast_Normal_1
       rect:
         serializedVersion: 2
-        x: 35
+        x: 32
         y: 64
-        width: 25
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 335ff8614ce3342e0800000000000000
-      internalID: -2142799985785178829
+      spriteID: 6027a691642e4004db3019e30d283c68
+      internalID: 831278721
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_2
+      name: 02_StoneBeast_Normal_2
       rect:
         serializedVersion: 2
-        x: 67
+        x: 64
         y: 64
-        width: 24
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 67b8639b2af7e2280800000000000000
-      internalID: -9066168662981440650
+      spriteID: f5469b4c20724934aa35d6494c11bc0c
+      internalID: -1010681201
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_3
+      name: 02_StoneBeast_Normal_3
       rect:
         serializedVersion: 2
-        x: 99
+        x: 96
         y: 64
-        width: 24
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c2a2d183d4b587ac0800000000000000
-      internalID: -3857232693630784980
+      spriteID: 0360a56335240ef4f92a9da5cd9dfd4c
+      internalID: -1085544156
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_4
+      name: 02_StoneBeast_Normal_4
       rect:
         serializedVersion: 2
-        x: 131
+        x: 128
         y: 64
-        width: 24
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 05e2fd0bd13420820800000000000000
-      internalID: 2882940506271067728
+      spriteID: 422fd044afe60b24089c087927570726
+      internalID: -245241940
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_5
+      name: 02_StoneBeast_Normal_5
       rect:
         serializedVersion: 2
-        x: 163
+        x: 160
         y: 64
-        width: 24
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0a3b9a44f8458a0c0800000000000000
-      internalID: -4564305248030968928
+      spriteID: 74ea45c56dbec314ab32be43b9fd3df7
+      internalID: -1763215316
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_6
+      name: 02_StoneBeast_Normal_6
       rect:
         serializedVersion: 2
-        x: 3
+        x: 0
         y: 32
-        width: 25
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 520ec8e354e7f4d00800000000000000
-      internalID: 959124081520468005
+      spriteID: d3f45b18b112b0440a9de7e2d519fbaf
+      internalID: -887097169
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_7
+      name: 02_StoneBeast_Normal_7
       rect:
         serializedVersion: 2
-        x: 35
+        x: 32
         y: 32
-        width: 25
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 370e5b1ab95ddfb70800000000000000
-      internalID: 8934532100182630515
+      spriteID: 6531b09f21e7e0440b87c3d4246947ca
+      internalID: -2073713602
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_8
+      name: 02_StoneBeast_Normal_8
       rect:
         serializedVersion: 2
-        x: 67
+        x: 64
         y: 32
-        width: 25
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c1e8dda3fb77d9290800000000000000
-      internalID: -7882012109618442724
+      spriteID: 4c00809e22a0dc8478652f6c84928da7
+      internalID: -402123443
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_9
+      name: 02_StoneBeast_Normal_9
       rect:
         serializedVersion: 2
-        x: 99
+        x: 96
         y: 32
-        width: 25
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dcb37af70bdf7f3a0800000000000000
-      internalID: -6631552991782028339
+      spriteID: 123d031a640bfa34c93ddae5ca88bdbf
+      internalID: 130895611
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_10
+      name: 02_StoneBeast_Normal_10
       rect:
         serializedVersion: 2
-        x: 131
+        x: 128
         y: 32
-        width: 25
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2104e1314014fe7c0800000000000000
-      internalID: -4039938854971621358
+      spriteID: 7fa351cb68de98f4c8c144c768a88379
+      internalID: -779763225
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_11
+      name: 02_StoneBeast_Normal_11
       rect:
         serializedVersion: 2
-        x: 143
-        y: 46
-        width: 8
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e2d5dbcc08b20cb90800000000000000
-      internalID: -7223725970111505106
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_12
-      rect:
-        serializedVersion: 2
-        x: 151
-        y: 43
-        width: 6
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 906b959b89c697be0800000000000000
-      internalID: -1479031599414004215
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_13
-      rect:
-        serializedVersion: 2
-        x: 163
+        x: 160
         y: 32
-        width: 25
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5e5a179005ff71b80800000000000000
-      internalID: -8423983858752313883
+      spriteID: 13087d5c8e351394e9bfd2fadc23a69c
+      internalID: 1764650126
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_14
+      name: 02_StoneBeast_Normal_12
       rect:
         serializedVersion: 2
-        x: 3
+        x: 0
         y: 0
-        width: 25
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fbbfe2b7f68b1fa90800000000000000
-      internalID: -7281836333533824065
+      spriteID: fff80d9348cbc6e4e8afc49abcb672da
+      internalID: -685666678
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_15
+      name: 02_StoneBeast_Normal_13
       rect:
         serializedVersion: 2
-        x: 34
+        x: 32
         y: 0
-        width: 27
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 93c2a05d1f82e1840800000000000000
-      internalID: 5196636039158574137
+      spriteID: 2e470111125c2b54b9222dbb9e726a1a
+      internalID: -1089066659
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_16
+      name: 02_StoneBeast_Normal_14
       rect:
         serializedVersion: 2
-        x: 65
+        x: 64
         y: 0
-        width: 29
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 436fcc09dedf49ac0800000000000000
-      internalID: -3849172584716503500
+      spriteID: 00070826698a71b4aa9964bee369d3f7
+      internalID: 584623002
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_17
+      name: 02_StoneBeast_Normal_15
       rect:
         serializedVersion: 2
-        x: 97
+        x: 96
         y: 0
-        width: 29
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bcd7a17dac162f2d0800000000000000
-      internalID: -3246424857560580661
+      spriteID: e1c02a11fcd97494a80050bb26e69a41
+      internalID: 556776017
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_18
+      name: 02_StoneBeast_Normal_16
       rect:
         serializedVersion: 2
-        x: 129
+        x: 128
         y: 0
-        width: 29
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 68a4dc82b582c9330800000000000000
-      internalID: 3718891764292864646
+      spriteID: 2ecdf889205c1b643bdaa77ac6974107
+      internalID: -1919868861
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_StoneBeast_Normal-sheet_19
+      name: 02_StoneBeast_Normal_17
       rect:
         serializedVersion: 2
-        x: 161
+        x: 160
         y: 0
-        width: 29
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 44c468bfb43677370800000000000000
-      internalID: 8320228014583860292
+      spriteID: 0dc1043d22ccba845a838e20c6510fbf
+      internalID: -177154033
       vertices: []
       indices: 
       edges: []
@@ -613,7 +569,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5946273e916b0a541874636e74b87026
     internalID: 0
     vertices: []
     indices: 
@@ -621,28 +577,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      02_StoneBeast_Normal-sheet_0: 9167195921218121881
-      02_StoneBeast_Normal-sheet_1: -2142799985785178829
-      02_StoneBeast_Normal-sheet_10: -4039938854971621358
-      02_StoneBeast_Normal-sheet_11: -7223725970111505106
-      02_StoneBeast_Normal-sheet_12: -1479031599414004215
-      02_StoneBeast_Normal-sheet_13: -8423983858752313883
-      02_StoneBeast_Normal-sheet_14: -7281836333533824065
-      02_StoneBeast_Normal-sheet_15: 5196636039158574137
-      02_StoneBeast_Normal-sheet_16: -3849172584716503500
-      02_StoneBeast_Normal-sheet_17: -3246424857560580661
-      02_StoneBeast_Normal-sheet_18: 3718891764292864646
-      02_StoneBeast_Normal-sheet_19: 8320228014583860292
-      02_StoneBeast_Normal-sheet_2: -9066168662981440650
-      02_StoneBeast_Normal-sheet_3: -3857232693630784980
-      02_StoneBeast_Normal-sheet_4: 2882940506271067728
-      02_StoneBeast_Normal-sheet_5: -4564305248030968928
-      02_StoneBeast_Normal-sheet_6: 959124081520468005
-      02_StoneBeast_Normal-sheet_7: 8934532100182630515
-      02_StoneBeast_Normal-sheet_8: -7882012109618442724
-      02_StoneBeast_Normal-sheet_9: -6631552991782028339
+      02_StoneBeast_Normal_0: 470038608
+      02_StoneBeast_Normal_1: 831278721
+      02_StoneBeast_Normal_10: -779763225
+      02_StoneBeast_Normal_11: 1764650126
+      02_StoneBeast_Normal_12: -685666678
+      02_StoneBeast_Normal_13: -1089066659
+      02_StoneBeast_Normal_14: 584623002
+      02_StoneBeast_Normal_15: 556776017
+      02_StoneBeast_Normal_16: -1919868861
+      02_StoneBeast_Normal_17: -177154033
+      02_StoneBeast_Normal_2: -1010681201
+      02_StoneBeast_Normal_3: -1085544156
+      02_StoneBeast_Normal_4: -245241940
+      02_StoneBeast_Normal_5: -1763215316
+      02_StoneBeast_Normal_6: -887097169
+      02_StoneBeast_Normal_7: -2073713602
+      02_StoneBeast_Normal_8: -402123443
+      02_StoneBeast_Normal_9: 130895611
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

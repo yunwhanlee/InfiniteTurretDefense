@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: 8181ea58a27cc0c49b4e995a73cef6de
+guid: f54d32afcfa681444a52e5b686bcff92
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6763950185085647366
-    second: 03_Kraken_Abyss_0
+      213: -4549250704381583498
+    second: 03_Kraken_Abyss-sheet_0
+  - first:
+      213: -7690303541287091238
+    second: 03_Kraken_Abyss-sheet_1
+  - first:
+      213: -1908148225520580446
+    second: 03_Kraken_Abyss-sheet_2
+  - first:
+      213: -7167779593513849077
+    second: 03_Kraken_Abyss-sheet_3
+  - first:
+      213: 7596101651788788826
+    second: 03_Kraken_Abyss-sheet_4
+  - first:
+      213: 5804175333989447741
+    second: 03_Kraken_Abyss-sheet_5
+  - first:
+      213: 2614441516125256666
+    second: 03_Kraken_Abyss-sheet_6
+  - first:
+      213: 7036102555533134376
+    second: 03_Kraken_Abyss-sheet_7
+  - first:
+      213: 6099822856300140404
+    second: 03_Kraken_Abyss-sheet_8
+  - first:
+      213: -3775118527524681981
+    second: 03_Kraken_Abyss-sheet_9
+  - first:
+      213: -3036195058895010245
+    second: 03_Kraken_Abyss-sheet_10
+  - first:
+      213: 8041969073215600390
+    second: 03_Kraken_Abyss-sheet_11
+  - first:
+      213: -2825833687501177846
+    second: 03_Kraken_Abyss-sheet_12
+  - first:
+      213: 7237399039132349032
+    second: 03_Kraken_Abyss-sheet_13
+  - first:
+      213: 6688430726867004266
+    second: 03_Kraken_Abyss-sheet_14
+  - first:
+      213: -7118839836726580423
+    second: 03_Kraken_Abyss-sheet_15
+  - first:
+      213: 7372226331283668269
+    second: 03_Kraken_Abyss-sheet_16
+  - first:
+      213: 7702965967649103352
+    second: 03_Kraken_Abyss-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -74,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -116,20 +167,394 @@ TextureImporter:
       name: 03_Kraken_Abyss_0
       rect:
         serializedVersion: 2
-        x: 3
-        y: 0
-        width: 26
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 60ab77c3bd06edd50800000000000000
-      internalID: 6763950185085647366
+      spriteID: 0734852dad92d304b94213dba55e6e4a
+      internalID: -76078465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a7e74e978a32344c8687017a4acdcac
+      internalID: 33356144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8452761f7f5264540bf4a67652d433eb
+      internalID: 906715682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a2db26e54e800d439bb538373c8ba8a
+      internalID: 866550444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80b7a00b15073ee43b33ac406d119523
+      internalID: 1941589512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 234900555541df142a750ae7c0221f5c
+      internalID: 1743551025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657983f2fc1c6de4cbe3eedc999cf01d
+      internalID: -792259340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b7a02311e63f284ba3365b5736febd6
+      internalID: -692363325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eca10f92ef504a4bb4825d4ce653941
+      internalID: -469355428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1634e644997f3143ad3128ab6bde04b
+      internalID: 1822234355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c84f6d4344809f745ab720c623727976
+      internalID: 659101579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26262de30aef0554fbec626c9333862a
+      internalID: 1055725296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39a99070c03525c4882cb07c032ff758
+      internalID: 178662139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b99099de7388b446825ff3f4d51163b
+      internalID: -857540134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c7fe9c49b87c35409f622c289157c47
+      internalID: 1484476420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd36c4d055bac94c95df8ba987dc7f0
+      internalID: -431721351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63192dae5afb1484db29e881de0ba3b5
+      internalID: -1600500457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Kraken_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d4aa125e4ca88c41a2d0c3ebf7bc098
+      internalID: 714545125
       vertices: []
       indices: 
       edges: []
@@ -138,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7763b24adc3ca0d42a688b27027de8a0
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      03_Kraken_Abyss_0: 6763950185085647366
+      03_Kraken_Abyss_0: -76078465
+      03_Kraken_Abyss_1: 33356144
+      03_Kraken_Abyss_10: 659101579
+      03_Kraken_Abyss_11: 1055725296
+      03_Kraken_Abyss_12: 178662139
+      03_Kraken_Abyss_13: -857540134
+      03_Kraken_Abyss_14: 1484476420
+      03_Kraken_Abyss_15: -431721351
+      03_Kraken_Abyss_16: -1600500457
+      03_Kraken_Abyss_17: 714545125
+      03_Kraken_Abyss_2: 906715682
+      03_Kraken_Abyss_3: 866550444
+      03_Kraken_Abyss_4: 1941589512
+      03_Kraken_Abyss_5: 1743551025
+      03_Kraken_Abyss_6: -792259340
+      03_Kraken_Abyss_7: -692363325
+      03_Kraken_Abyss_8: -469355428
+      03_Kraken_Abyss_9: 1822234355
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

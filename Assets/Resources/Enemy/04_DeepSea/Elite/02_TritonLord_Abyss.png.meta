@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: 32795012e4f768143bf4d4901560e220
+guid: 1e6869e3634ae87478ff40bf1a822b08
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2757630915002674366
-    second: 02_TritonLord_Abyss_0
+      213: -4553083318326016563
+    second: 02_TritonLord_Abyss-sheet_0
+  - first:
+      213: -6845323024358940168
+    second: 02_TritonLord_Abyss-sheet_1
+  - first:
+      213: 3603917133410560350
+    second: 02_TritonLord_Abyss-sheet_2
+  - first:
+      213: 3440910961930328817
+    second: 02_TritonLord_Abyss-sheet_3
+  - first:
+      213: -7305956547572181962
+    second: 02_TritonLord_Abyss-sheet_4
+  - first:
+      213: 5787113668685639731
+    second: 02_TritonLord_Abyss-sheet_5
+  - first:
+      213: 660538211916399816
+    second: 02_TritonLord_Abyss-sheet_6
+  - first:
+      213: -2337361034351992734
+    second: 02_TritonLord_Abyss-sheet_7
+  - first:
+      213: 1357698619802099513
+    second: 02_TritonLord_Abyss-sheet_8
+  - first:
+      213: 1515059397246853957
+    second: 02_TritonLord_Abyss-sheet_9
+  - first:
+      213: -6633460903804427780
+    second: 02_TritonLord_Abyss-sheet_10
+  - first:
+      213: 4425106974740540830
+    second: 02_TritonLord_Abyss-sheet_11
+  - first:
+      213: -5885243473018963135
+    second: 02_TritonLord_Abyss-sheet_12
+  - first:
+      213: 549480420963969347
+    second: 02_TritonLord_Abyss-sheet_13
+  - first:
+      213: 5538480804659093939
+    second: 02_TritonLord_Abyss-sheet_14
+  - first:
+      213: 7848186081416326695
+    second: 02_TritonLord_Abyss-sheet_15
+  - first:
+      213: 5356663317437501311
+    second: 02_TritonLord_Abyss-sheet_16
+  - first:
+      213: 5617810324601007702
+    second: 02_TritonLord_Abyss-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -74,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -116,20 +167,394 @@ TextureImporter:
       name: 02_TritonLord_Abyss_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 0
-        width: 25
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 24351a91b4deab9d0800000000000000
-      internalID: -2757630915002674366
+      spriteID: a3eb887f4ad21f149b25bf949c9bf3db
+      internalID: -1155365134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e1f6f24c5fd4d641bd4b8b6ef8c7ec0
+      internalID: -234211972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6963a207e3344cc4797e32e5986ec75e
+      internalID: -846665918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25230ef3c0c060745a26a0fad2a35263
+      internalID: 1527481186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d77442c1811af9418d04101acee8b8f
+      internalID: 89290179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17bc026d7a3b3b54d96bf8b452670573
+      internalID: -774139482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ddd4b29fecc19b4c848b6e84fb10956
+      internalID: 628717818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f89e549d14159429ea0898101c0d8a
+      internalID: -1178625885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5d7a7b61b7887542895deabedc1848d
+      internalID: 2126200252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 652be1e13a1b9934b90924a5857961e6
+      internalID: -1774860926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4b247f8d2c64a4595bbe2698938a00
+      internalID: 1903710880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f98628eedbce5084fb44100b7ab6e45b
+      internalID: 302477810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f68ac3c76a3beb14ea14ea881b5fe0da
+      internalID: 1359957778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf4009f8dbdd7641a19dd8166648c4d
+      internalID: -475608015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ed8489f03efd545b78be341a9da3a7
+      internalID: 2118851467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0463ebd945e03c4ab574d2a8c5555a0
+      internalID: 1634999225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a832ff93586a8424db311b353de762f9
+      internalID: -1478576771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ad9f425b69b1ea4ebbc76d93a2e8123
+      internalID: -1320605869
       vertices: []
       indices: 
       edges: []
@@ -138,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 2c06ff3e092a3de4bb1ab3d38c9cb8f9
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      02_TritonLord_Abyss_0: -2757630915002674366
+      02_TritonLord_Abyss_0: -1155365134
+      02_TritonLord_Abyss_1: -234211972
+      02_TritonLord_Abyss_10: 1903710880
+      02_TritonLord_Abyss_11: 302477810
+      02_TritonLord_Abyss_12: 1359957778
+      02_TritonLord_Abyss_13: -475608015
+      02_TritonLord_Abyss_14: 2118851467
+      02_TritonLord_Abyss_15: 1634999225
+      02_TritonLord_Abyss_16: -1478576771
+      02_TritonLord_Abyss_17: -1320605869
+      02_TritonLord_Abyss_2: -846665918
+      02_TritonLord_Abyss_3: 1527481186
+      02_TritonLord_Abyss_4: 89290179
+      02_TritonLord_Abyss_5: -774139482
+      02_TritonLord_Abyss_6: 628717818
+      02_TritonLord_Abyss_7: -1178625885
+      02_TritonLord_Abyss_8: 2126200252
+      02_TritonLord_Abyss_9: -1774860926
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_0
+      name: 03_CrystalMage_Normal_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 63
-        width: 22
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 05ff155bb329f4a50800000000000000
-      internalID: 6507580771716431696
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 36
+        x: 0
         y: 64
-        width: 22
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b400f4bf486cba5f0800000000000000
-      internalID: -744283038945443765
+      spriteID: af91f2e7204ec6347918c93650e568be
+      internalID: 344741566
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_2
+      name: 03_CrystalMage_Normal_1
       rect:
         serializedVersion: 2
-        x: 68
+        x: 32
         y: 64
-        width: 21
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 96c887b62c59d9be0800000000000000
-      internalID: -1468853241193657239
+      spriteID: 603a1b5ff9b0f1a4bbd87cb33435ea28
+      internalID: -1023228883
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_3
+      name: 03_CrystalMage_Normal_2
       rect:
         serializedVersion: 2
-        x: 100
+        x: 64
         y: 64
-        width: 19
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d9a47dad094e14880800000000000000
-      internalID: -8628364100267193699
+      spriteID: 0e329dec0b11f7b4397d65ac9f95f384
+      internalID: 1694229342
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_4
+      name: 03_CrystalMage_Normal_3
       rect:
         serializedVersion: 2
-        x: 132
-        y: 61
-        width: 20
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a029835a59f99cdd0800000000000000
-      internalID: -2465263855937744374
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_5
-      rect:
-        serializedVersion: 2
-        x: 164
+        x: 96
         y: 64
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: be9bf164a84aaabb0800000000000000
-      internalID: -4923942328787289621
+      spriteID: 95037dc890bd25547a419e3000ec0ec7
+      internalID: 41862271
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_6
+      name: 03_CrystalMage_Normal_4
       rect:
         serializedVersion: 2
-        x: 5
-        y: 31
-        width: 22
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 23a51861cd85982d0800000000000000
-      internalID: -3275989551641699790
+      spriteID: 23409ab722c92e846a0daf78b50ec1fd
+      internalID: 533917709
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_7
+      name: 03_CrystalMage_Normal_5
       rect:
         serializedVersion: 2
-        x: 38
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b85f2714779e7eb4096e0f2ea2170fdd
+      internalID: -803132862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_CrystalMage_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 32
-        width: 20
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3b23c2b76d5eccac0800000000000000
-      internalID: -3833436473446878541
+      spriteID: 68cf65a5423d06349a6f9bc950aec683
+      internalID: 1998447178
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_8
+      name: 03_CrystalMage_Normal_7
       rect:
         serializedVersion: 2
-        x: 72
+        x: 32
         y: 32
-        width: 17
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ff059d7944ca1a530800000000000000
-      internalID: 3864559365865951487
+      spriteID: 4c01b0015042b3b4daf9b337c749ca45
+      internalID: 1112421292
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_9
+      name: 03_CrystalMage_Normal_8
       rect:
         serializedVersion: 2
-        x: 101
+        x: 64
         y: 32
-        width: 21
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a25ead4938839e6a0800000000000000
-      internalID: -6419537656050686678
+      spriteID: 22e3e2ae7f5c0d942a85a994f5ebf482
+      internalID: -822289776
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_10
+      name: 03_CrystalMage_Normal_9
       rect:
         serializedVersion: 2
-        x: 131
+        x: 96
         y: 32
-        width: 26
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 16e41d5c293994dd0800000000000000
-      internalID: -2501305859434262943
+      spriteID: ea6d1fabe31aa5b4697a5721f4c05150
+      internalID: -1565013111
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_11
+      name: 03_CrystalMage_Normal_10
       rect:
         serializedVersion: 2
-        x: 163
+        x: 128
         y: 32
-        width: 26
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5e2573868e81bd9b0800000000000000
-      internalID: -5054418770333314331
+      spriteID: 9fdef24ae952bad488d18591246e0d92
+      internalID: -696451895
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_12
+      name: 03_CrystalMage_Normal_11
       rect:
         serializedVersion: 2
-        x: 5
-        y: 0
-        width: 22
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bb9d9ba25fc81c090800000000000000
-      internalID: -8015970877131073093
+      spriteID: 6c18583e21af4a14084dd876726ee6e4
+      internalID: -882948901
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_13
+      name: 03_CrystalMage_Normal_12
       rect:
         serializedVersion: 2
-        x: 40
+        x: 0
         y: 0
-        width: 17
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 099e45e94cdcf7c50800000000000000
-      internalID: 6665272217885272464
+      spriteID: 50c9697bb74765847be99562eb4207e7
+      internalID: -395676097
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_14
+      name: 03_CrystalMage_Normal_13
       rect:
         serializedVersion: 2
-        x: 72
+        x: 32
         y: 0
-        width: 17
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f68598bc2f15a11e0800000000000000
-      internalID: -2226376962542577553
+      spriteID: 58a1ba7a6d9bc60488c654eda26dd6e1
+      internalID: 851326445
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_15
+      name: 03_CrystalMage_Normal_14
       rect:
         serializedVersion: 2
-        x: 100
+        x: 64
         y: 0
-        width: 23
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b9541062373f5d90800000000000000
-      internalID: -7106900997467514444
+      spriteID: 02b6284a660b9d84eba459bb4c231a48
+      internalID: -1719011532
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_16
+      name: 03_CrystalMage_Normal_15
       rect:
         serializedVersion: 2
-        x: 131
+        x: 96
         y: 0
-        width: 26
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ab4014ae1942d3bf0800000000000000
-      internalID: -343077787491302214
+      spriteID: 7d54d032404b48f4b903c1dbd66a282f
+      internalID: 830870837
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Normal-sheet_17
+      name: 03_CrystalMage_Normal_16
       rect:
         serializedVersion: 2
-        x: 163
+        x: 128
         y: 0
-        width: 26
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c7cd9baac027eb620800000000000000
-      internalID: 2791794217745767548
+      spriteID: 7fcccc64e71ca7d4daadc4d141b8a709
+      internalID: 1222542648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_CrystalMage_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856863eef5f5cb341a3ae98ed3aef24b
+      internalID: 941512239
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5c1f11f005e67b2498453ce7902152fb
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      03_CrystalMage_Normal-sheet_0: 6507580771716431696
-      03_CrystalMage_Normal-sheet_1: -744283038945443765
-      03_CrystalMage_Normal-sheet_10: -2501305859434262943
-      03_CrystalMage_Normal-sheet_11: -5054418770333314331
-      03_CrystalMage_Normal-sheet_12: -8015970877131073093
-      03_CrystalMage_Normal-sheet_13: 6665272217885272464
-      03_CrystalMage_Normal-sheet_14: -2226376962542577553
-      03_CrystalMage_Normal-sheet_15: -7106900997467514444
-      03_CrystalMage_Normal-sheet_16: -343077787491302214
-      03_CrystalMage_Normal-sheet_17: 2791794217745767548
-      03_CrystalMage_Normal-sheet_2: -1468853241193657239
-      03_CrystalMage_Normal-sheet_3: -8628364100267193699
-      03_CrystalMage_Normal-sheet_4: -2465263855937744374
-      03_CrystalMage_Normal-sheet_5: -4923942328787289621
-      03_CrystalMage_Normal-sheet_6: -3275989551641699790
-      03_CrystalMage_Normal-sheet_7: -3833436473446878541
-      03_CrystalMage_Normal-sheet_8: 3864559365865951487
-      03_CrystalMage_Normal-sheet_9: -6419537656050686678
+      03_CrystalMage_Normal_0: 344741566
+      03_CrystalMage_Normal_1: -1023228883
+      03_CrystalMage_Normal_10: -696451895
+      03_CrystalMage_Normal_11: -882948901
+      03_CrystalMage_Normal_12: -395676097
+      03_CrystalMage_Normal_13: 851326445
+      03_CrystalMage_Normal_14: -1719011532
+      03_CrystalMage_Normal_15: 830870837
+      03_CrystalMage_Normal_16: 1222542648
+      03_CrystalMage_Normal_17: 941512239
+      03_CrystalMage_Normal_2: 1694229342
+      03_CrystalMage_Normal_3: 41862271
+      03_CrystalMage_Normal_4: 533917709
+      03_CrystalMage_Normal_5: -803132862
+      03_CrystalMage_Normal_6: 1998447178
+      03_CrystalMage_Normal_7: 1112421292
+      03_CrystalMage_Normal_8: -822289776
+      03_CrystalMage_Normal_9: -1565013111
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,7 +95,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -134,177 +134,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 03_TempleMultiEye_Abyss-sheet_0
+      name: 03_TempleMultiEye_Abyss_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 65
-        width: 192
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d10c65a7fd944fc40800000000000000
-      internalID: 5545138265378963485
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_TempleMultiEye_Abyss-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 33
-        width: 192
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: df91e836e887da030800000000000000
-      internalID: 3507592237742430717
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_TempleMultiEye_Abyss-sheet_2
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1
+        y: 64
         width: 32
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 429fee3e848c297a0800000000000000
-      internalID: -6371810307388540636
+      spriteID: 8cbebec2d2184e446ad781d37eb8e727
+      internalID: -1345092004
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_TempleMultiEye_Abyss-sheet_3
+      name: 03_TempleMultiEye_Abyss_1
       rect:
         serializedVersion: 2
         x: 32
-        y: 2
-        width: 31
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a0f5ffd75ea7a30b0800000000000000
-      internalID: -5748146848305029366
+      spriteID: 7b3d74ee7e609564b92e7f0a360659f2
+      internalID: 391709848
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_TempleMultiEye_Abyss-sheet_4
+      name: 03_TempleMultiEye_Abyss_2
       rect:
         serializedVersion: 2
-        x: 65
-        y: 1
-        width: 30
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eefda0524d1b5ab30800000000000000
-      internalID: 4298036944107659246
+      spriteID: 8547306ef9a5a364ebe3dde16bc652d4
+      internalID: 941182199
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_TempleMultiEye_Abyss-sheet_5
+      name: 03_TempleMultiEye_Abyss_3
       rect:
         serializedVersion: 2
-        x: 98
-        y: 1
-        width: 28
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f4de6e93317451ea0800000000000000
-      internalID: -5902733588697780913
+      spriteID: ebdaf2b89bae5884f9bd0878faa21bd3
+      internalID: 193614259
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_TempleMultiEye_Abyss-sheet_6
+      name: 03_TempleMultiEye_Abyss_4
       rect:
         serializedVersion: 2
-        x: 129
-        y: 1
-        width: 30
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 72c18b34b238a9e70800000000000000
-      internalID: 9122748217035332647
+      spriteID: 08806968803a42545a9a5db2d2e290be
+      internalID: -1868820668
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_TempleMultiEye_Abyss-sheet_7
+      name: 03_TempleMultiEye_Abyss_5
       rect:
         serializedVersion: 2
         x: 160
-        y: 1
+        y: 64
         width: 32
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6449ad3bfeba3e870800000000000000
-      internalID: 8710995150267651142
+      spriteID: f91ac142c58c1af49a8949649711dd0d
+      internalID: -499212581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6e218c3df983ff4b84d9236c4b926fe
+      internalID: 689033125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab6b0372e15bbef44aac6bccbdc2f3c0
+      internalID: 766137891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3acb276015a7abe4885873e6900b65e3
+      internalID: 1358716183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d13dc2580a5309a4f9467f30ff70d0e1
+      internalID: 1575226669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddfaeb8a998786c4ab4b98d5d58a5ece
+      internalID: -164314609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdfe63046c262b347b36f08cd5a64f36
+      internalID: 2084551820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 766a4bd80f4038248b933a6bb456f5e5
+      internalID: -1744377280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe82ea3449eafd47b74050058318977
+      internalID: -1806798034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 130abdcb2ec18c845baea1aeca77f145
+      internalID: -859510334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff12ee5765729014fb4380a7501c5bc8
+      internalID: -1872285373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfd20b402267f004f834bd92546fcba1
+      internalID: 1920272384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_TempleMultiEye_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84a254222a277dd46ac17b6de0c7f83c
+      internalID: 580044250
       vertices: []
       indices: 
       edges: []
@@ -313,7 +533,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a3ca6dfd14c3af04faf005540eebfc40
     internalID: 0
     vertices: []
     indices: 
@@ -321,16 +541,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      03_TempleMultiEye_Abyss-sheet_0: 5545138265378963485
-      03_TempleMultiEye_Abyss-sheet_1: 3507592237742430717
-      03_TempleMultiEye_Abyss-sheet_2: -6371810307388540636
-      03_TempleMultiEye_Abyss-sheet_3: -5748146848305029366
-      03_TempleMultiEye_Abyss-sheet_4: 4298036944107659246
-      03_TempleMultiEye_Abyss-sheet_5: -5902733588697780913
-      03_TempleMultiEye_Abyss-sheet_6: 9122748217035332647
-      03_TempleMultiEye_Abyss-sheet_7: 8710995150267651142
+      03_TempleMultiEye_Abyss_0: -1345092004
+      03_TempleMultiEye_Abyss_1: 391709848
+      03_TempleMultiEye_Abyss_10: -164314609
+      03_TempleMultiEye_Abyss_11: 2084551820
+      03_TempleMultiEye_Abyss_12: -1744377280
+      03_TempleMultiEye_Abyss_13: -1806798034
+      03_TempleMultiEye_Abyss_14: -859510334
+      03_TempleMultiEye_Abyss_15: -1872285373
+      03_TempleMultiEye_Abyss_16: 1920272384
+      03_TempleMultiEye_Abyss_17: 580044250
+      03_TempleMultiEye_Abyss_2: 941182199
+      03_TempleMultiEye_Abyss_3: 193614259
+      03_TempleMultiEye_Abyss_4: -1868820668
+      03_TempleMultiEye_Abyss_5: -499212581
+      03_TempleMultiEye_Abyss_6: 689033125
+      03_TempleMultiEye_Abyss_7: 766137891
+      03_TempleMultiEye_Abyss_8: 1358716183
+      03_TempleMultiEye_Abyss_9: 1575226669
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

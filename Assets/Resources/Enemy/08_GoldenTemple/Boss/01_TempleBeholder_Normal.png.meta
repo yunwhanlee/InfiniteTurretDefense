@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_0
+      name: 01_TempleBeholder_Normal_0
       rect:
         serializedVersion: 2
-        x: 2
-        y: 100
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ab0554c1162670eb0800000000000000
-      internalID: -4753722712440614726
+      spriteID: 551ef27140f4dda4a894e9aadecabe18
+      internalID: 166910834
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_1
+      name: 01_TempleBeholder_Normal_1
       rect:
         serializedVersion: 2
-        x: 50
-        y: 101
-        width: 43
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7d7d0aa981f0ffae0800000000000000
-      internalID: -1513474351425333289
+      spriteID: 0a32c358460f5d8479414e962a713c59
+      internalID: -1476825179
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_2
+      name: 01_TempleBeholder_Normal_2
       rect:
         serializedVersion: 2
-        x: 98
-        y: 101
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1a792145f0f9bea60800000000000000
-      internalID: 7704426475731195809
+      spriteID: b57b4249f2ff3c44690531d4aff48ac8
+      internalID: 1673443924
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_3
+      name: 01_TempleBeholder_Normal_3
       rect:
         serializedVersion: 2
-        x: 146
-        y: 102
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 823ce29f392ada730800000000000000
-      internalID: 4012041599481463592
+      spriteID: 2293b242e62e3674d91c765cc858afeb
+      internalID: 305143177
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_4
+      name: 01_TempleBeholder_Normal_4
       rect:
         serializedVersion: 2
-        x: 194
-        y: 102
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7c553946b77a89e40800000000000000
-      internalID: 5663460679828592071
+      spriteID: ec2909809e943b3428492564b8e866d7
+      internalID: 1342470870
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_5
+      name: 01_TempleBeholder_Normal_5
       rect:
         serializedVersion: 2
-        x: 242
-        y: 101
-        width: 43
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 091f03d00327a9340800000000000000
-      internalID: 4871331497659920784
+      spriteID: d1304c50fb81b2342bb6ab0351d509ca
+      internalID: 1966354457
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_6
+      name: 01_TempleBeholder_Normal_6
       rect:
         serializedVersion: 2
-        x: 2
-        y: 53
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6eff543243b79f120800000000000000
-      internalID: 2448123336312881126
+      spriteID: b92536618e06a4341b5762b2ebaff2ca
+      internalID: 1103851404
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_7
+      name: 01_TempleBeholder_Normal_7
       rect:
         serializedVersion: 2
-        x: 50
-        y: 53
-        width: 43
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f3ed1c3895f771a20800000000000000
-      internalID: 3033032896496655935
+      spriteID: ef4125f5030b57c40aaa9c3c948af31f
+      internalID: 1915162927
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_8
+      name: 01_TempleBeholder_Normal_8
       rect:
         serializedVersion: 2
-        x: 98
-        y: 52
-        width: 43
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e55de401308a12770800000000000000
-      internalID: 8584327095856846174
+      spriteID: ccfe142de4d9d3547bab2a28c16cc340
+      internalID: 1434866981
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_9
+      name: 01_TempleBeholder_Normal_9
       rect:
         serializedVersion: 2
-        x: 146
-        y: 53
-        width: 44
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2c914255cd3e554a0800000000000000
-      internalID: -6605122743008224830
+      spriteID: 89e5a4f8dfd3dcc479c357b9f229738c
+      internalID: 1848014257
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_10
+      name: 01_TempleBeholder_Normal_10
       rect:
         serializedVersion: 2
-        x: 194
-        y: 52
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2375f7c95bb2b3440800000000000000
-      internalID: 4916571477219694386
+      spriteID: 115b01336619b39489287d956e0160e7
+      internalID: -1405576739
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_11
+      name: 01_TempleBeholder_Normal_11
       rect:
         serializedVersion: 2
-        x: 242
-        y: 52
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f135ecc175b9f0db0800000000000000
-      internalID: -4823465877442768097
+      spriteID: 2b7825993425b5b46be54c0827daa0e2
+      internalID: -1383882155
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_12
+      name: 01_TempleBeholder_Normal_12
       rect:
         serializedVersion: 2
-        x: 2
-        y: 4
-        width: 43
-        height: 40
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a55c5803af41abc20800000000000000
-      internalID: 3222911548125463898
+      spriteID: 4c79fc79ad08d584599b5cdfc4918baa
+      internalID: 1512085291
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_13
+      name: 01_TempleBeholder_Normal_13
       rect:
         serializedVersion: 2
-        x: 50
-        y: 4
-        width: 43
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bbd58576e28da8d90800000000000000
-      internalID: -7094620569154855493
+      spriteID: 572166d0944b3b6418dbeeb931982d30
+      internalID: -684102890
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_14
+      name: 01_TempleBeholder_Normal_14
       rect:
         serializedVersion: 2
-        x: 98
-        y: 4
-        width: 43
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9c85da094ddafdbb0800000000000000
-      internalID: -4909013940338599735
+      spriteID: 15c87a59dbb2ea64fbcafa9f3eb50834
+      internalID: -2067857168
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_15
+      name: 01_TempleBeholder_Normal_15
       rect:
         serializedVersion: 2
-        x: 146
-        y: 6
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bb22f65b5f1c8a520800000000000000
-      internalID: 2713632036545831611
+      spriteID: 036a691cce4505940a3789a638300f9c
+      internalID: 1958377567
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_16
+      name: 01_TempleBeholder_Normal_16
       rect:
         serializedVersion: 2
-        x: 194
-        y: 6
-        width: 43
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7f6efbdda34a22da0800000000000000
-      internalID: -5971029583204456713
+      spriteID: 1dc787506203e31418412d4565543b6a
+      internalID: 539617712
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Normal-sheet_17
+      name: 01_TempleBeholder_Normal_17
       rect:
         serializedVersion: 2
-        x: 241
-        y: 4
-        width: 44
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b3ddefb6f53c93f0800000000000000
-      internalID: -892779292227939404
+      spriteID: d4e7bb4326878ad4193a1b9f55ae1cf2
+      internalID: 63928403
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5725e531e5eb6004a81210d390c7410e
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":48.0,"y":48.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_TempleBeholder_Normal-sheet_0: -4753722712440614726
-      01_TempleBeholder_Normal-sheet_1: -1513474351425333289
-      01_TempleBeholder_Normal-sheet_10: 4916571477219694386
-      01_TempleBeholder_Normal-sheet_11: -4823465877442768097
-      01_TempleBeholder_Normal-sheet_12: 3222911548125463898
-      01_TempleBeholder_Normal-sheet_13: -7094620569154855493
-      01_TempleBeholder_Normal-sheet_14: -4909013940338599735
-      01_TempleBeholder_Normal-sheet_15: 2713632036545831611
-      01_TempleBeholder_Normal-sheet_16: -5971029583204456713
-      01_TempleBeholder_Normal-sheet_17: -892779292227939404
-      01_TempleBeholder_Normal-sheet_2: 7704426475731195809
-      01_TempleBeholder_Normal-sheet_3: 4012041599481463592
-      01_TempleBeholder_Normal-sheet_4: 5663460679828592071
-      01_TempleBeholder_Normal-sheet_5: 4871331497659920784
-      01_TempleBeholder_Normal-sheet_6: 2448123336312881126
-      01_TempleBeholder_Normal-sheet_7: 3033032896496655935
-      01_TempleBeholder_Normal-sheet_8: 8584327095856846174
-      01_TempleBeholder_Normal-sheet_9: -6605122743008224830
+      01_TempleBeholder_Normal_0: 166910834
+      01_TempleBeholder_Normal_1: -1476825179
+      01_TempleBeholder_Normal_10: -1405576739
+      01_TempleBeholder_Normal_11: -1383882155
+      01_TempleBeholder_Normal_12: 1512085291
+      01_TempleBeholder_Normal_13: -684102890
+      01_TempleBeholder_Normal_14: -2067857168
+      01_TempleBeholder_Normal_15: 1958377567
+      01_TempleBeholder_Normal_16: 539617712
+      01_TempleBeholder_Normal_17: 63928403
+      01_TempleBeholder_Normal_2: 1673443924
+      01_TempleBeholder_Normal_3: 305143177
+      01_TempleBeholder_Normal_4: 1342470870
+      01_TempleBeholder_Normal_5: 1966354457
+      01_TempleBeholder_Normal_6: 1103851404
+      01_TempleBeholder_Normal_7: 1915162927
+      01_TempleBeholder_Normal_8: 1434866981
+      01_TempleBeholder_Normal_9: 1848014257
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

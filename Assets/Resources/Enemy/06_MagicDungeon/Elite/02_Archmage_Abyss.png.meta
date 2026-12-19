@@ -91,7 +91,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -105,7 +105,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -128,7 +128,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -167,419 +167,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_0
+      name: 02_Archmage_Abyss_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 63
-        width: 21
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 631a763cc15bfb560800000000000000
-      internalID: 7331777853524517174
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 38
-        y: 63
-        width: 21
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1cffac37bf4e34e20800000000000000
-      internalID: 3333759917814906817
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_2
-      rect:
-        serializedVersion: 2
-        x: 38
-        y: 31
-        width: 20
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3db81e91e8be542d0800000000000000
-      internalID: -3294968556799554605
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_3
-      rect:
-        serializedVersion: 2
-        x: 70
-        y: 63
-        width: 21
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4fd8ebff94c8a7670800000000000000
-      internalID: 8537290293085375988
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_4
-      rect:
-        serializedVersion: 2
-        x: 71
-        y: 31
-        width: 18
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: de5a9f180ee3c6190800000000000000
-      internalID: -7967924506751031827
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_5
-      rect:
-        serializedVersion: 2
-        x: 100
-        y: 60
-        width: 24
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9b0cc72a21ef2b150800000000000000
-      internalID: 5887047018915610809
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_6
-      rect:
-        serializedVersion: 2
-        x: 101
-        y: 31
-        width: 21
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 41f23dcb55a977b40800000000000000
-      internalID: 5437984768104017684
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_7
-      rect:
-        serializedVersion: 2
-        x: 132
-        y: 54
-        width: 24
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a0ab5fded86238580800000000000000
-      internalID: -8826168453691491830
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_8
-      rect:
-        serializedVersion: 2
-        x: 166
-        y: 57
-        width: 22
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e9e9eeae028cb5210800000000000000
-      internalID: 1322870959269387934
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_9
-      rect:
-        serializedVersion: 2
-        x: 6
-        y: 31
-        width: 21
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e50aa2b8317b23f00800000000000000
-      internalID: 1095138953971540062
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_10
-      rect:
-        serializedVersion: 2
-        x: 71
-        y: 0
-        width: 20
+        x: 0
+        y: 64
+        width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 787a93485dd20d510800000000000000
-      internalID: 1571806665021958023
+      spriteID: 93067736afe2c33419214b3c5446cfa4
+      internalID: -227265185
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_11
+      name: 02_Archmage_Abyss_1
       rect:
         serializedVersion: 2
-        x: 109
-        y: 27
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9e1af42120f594e70800000000000000
-      internalID: 9099908984580579817
+      spriteID: 71e484c50ad7b11489100c9fe79b41b1
+      internalID: -1028323499
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_12
+      name: 02_Archmage_Abyss_2
       rect:
         serializedVersion: 2
-        x: 131
-        y: 24
-        width: 24
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d8af82529d060cb60800000000000000
-      internalID: 7764312243334347405
+      spriteID: 1a18d32fb1deb98409941cae51eddf23
+      internalID: 1629230019
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_13
+      name: 02_Archmage_Abyss_3
       rect:
         serializedVersion: 2
-        x: 166
-        y: 31
-        width: 22
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 72b01d1d1311cae20800000000000000
-      internalID: 3363081927410125607
+      spriteID: d9c94df9f9c314444b8fbeda6414cda5
+      internalID: -1176281580
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_14
+      name: 02_Archmage_Abyss_4
       rect:
         serializedVersion: 2
-        x: 6
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56051d31ba70690499fe9fc9219953dd
+      internalID: 901832653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32db3db07121174408332b5a03dd1546
+      internalID: -1049726880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9b71ab2e2491941ab456962218a364
+      internalID: 1482855908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70b39d9ca5b21ad4fa6449d7ca4050a4
+      internalID: 178678678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553e7ecfd807eb247a1d39985479881c
+      internalID: 1549171018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ad8704a673261438025d6c61a0ed7f
+      internalID: -398467848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 807f61e771cad1c419e245e8a7671fb0
+      internalID: -2027989376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00dd81612bcccc2428f314f2cd38eb2b
+      internalID: -503265484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 0
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f84d3b6e125b17300800000000000000
-      internalID: 248178611691181199
+      spriteID: e8ac9f42d9005334c836abf9ec49fc19
+      internalID: 517106697
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_15
+      name: 02_Archmage_Abyss_13
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 0
-        width: 22
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a76331b419f21e500800000000000000
-      internalID: 423672141025851002
+      spriteID: ce766b7dcc4980d4d841a11cb30a82d5
+      internalID: -325402014
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_16
+      name: 02_Archmage_Abyss_14
       rect:
         serializedVersion: 2
-        x: 104
+        x: 64
         y: 0
-        width: 18
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e76093707f476fe30800000000000000
-      internalID: 4536942278949275262
+      spriteID: c4437c9a7232c7d43b4790462a20dc61
+      internalID: -1863155010
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_17
+      name: 02_Archmage_Abyss_15
       rect:
         serializedVersion: 2
-        x: 138
+        x: 96
         y: 0
-        width: 17
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1e99ee470bdf74110800000000000000
-      internalID: 1245242756309096929
+      spriteID: 1fccdea30d54066429ac56a0e59b1031
+      internalID: 1785041409
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Abyss-sheet_18
+      name: 02_Archmage_Abyss_16
       rect:
         serializedVersion: 2
-        x: 168
+        x: 128
         y: 0
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5107deddbd37bc180800000000000000
-      internalID: -9094047634386227179
+      spriteID: 1145fb425030a64498a3f1f1bf47293d
+      internalID: -650067898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Archmage_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab69c601c46b66b40831ea3c987c4a86
+      internalID: 1323919335
       vertices: []
       indices: 
       edges: []
@@ -588,7 +566,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0167eb862cbb9ab48b80210e1e26f81a
     internalID: 0
     vertices: []
     indices: 
@@ -596,27 +574,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      02_Archmage_Abyss-sheet_0: 7331777853524517174
-      02_Archmage_Abyss-sheet_1: 3333759917814906817
-      02_Archmage_Abyss-sheet_10: 1571806665021958023
-      02_Archmage_Abyss-sheet_11: 9099908984580579817
-      02_Archmage_Abyss-sheet_12: 7764312243334347405
-      02_Archmage_Abyss-sheet_13: 3363081927410125607
-      02_Archmage_Abyss-sheet_14: 248178611691181199
-      02_Archmage_Abyss-sheet_15: 423672141025851002
-      02_Archmage_Abyss-sheet_16: 4536942278949275262
-      02_Archmage_Abyss-sheet_17: 1245242756309096929
-      02_Archmage_Abyss-sheet_18: -9094047634386227179
-      02_Archmage_Abyss-sheet_2: -3294968556799554605
-      02_Archmage_Abyss-sheet_3: 8537290293085375988
-      02_Archmage_Abyss-sheet_4: -7967924506751031827
-      02_Archmage_Abyss-sheet_5: 5887047018915610809
-      02_Archmage_Abyss-sheet_6: 5437984768104017684
-      02_Archmage_Abyss-sheet_7: -8826168453691491830
-      02_Archmage_Abyss-sheet_8: 1322870959269387934
-      02_Archmage_Abyss-sheet_9: 1095138953971540062
+      02_Archmage_Abyss_0: -227265185
+      02_Archmage_Abyss_1: -1028323499
+      02_Archmage_Abyss_10: -2027989376
+      02_Archmage_Abyss_11: -503265484
+      02_Archmage_Abyss_12: 517106697
+      02_Archmage_Abyss_13: -325402014
+      02_Archmage_Abyss_14: -1863155010
+      02_Archmage_Abyss_15: 1785041409
+      02_Archmage_Abyss_16: -650067898
+      02_Archmage_Abyss_17: 1323919335
+      02_Archmage_Abyss_2: 1629230019
+      02_Archmage_Abyss_3: -1176281580
+      02_Archmage_Abyss_4: 901832653
+      02_Archmage_Abyss_5: -1049726880
+      02_Archmage_Abyss_6: 1482855908
+      02_Archmage_Abyss_7: 178678678
+      02_Archmage_Abyss_8: 1549171018
+      02_Archmage_Abyss_9: -398467848
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_0
+      name: 03_Skeleton_Abyss_0
       rect:
         serializedVersion: 2
-        x: 4
+        x: 0
         y: 64
-        width: 24
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b3e27bdc01e255c0800000000000000
-      internalID: -4228069654809877580
+      spriteID: a9b6c7811ab70834a8c45b6b1f6696be
+      internalID: -517688248
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_1
+      name: 03_Skeleton_Abyss_1
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 64
-        width: 23
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 27aeb4e77b6e2d550800000000000000
-      internalID: 6184258914105420402
+      spriteID: 3bd599115ad93104fb955c5336995a37
+      internalID: 1361416786
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_2
+      name: 03_Skeleton_Abyss_2
       rect:
         serializedVersion: 2
-        x: 70
+        x: 64
         y: 64
-        width: 22
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cbe2f8b2b7f9427f0800000000000000
-      internalID: -638209895819170116
+      spriteID: 4bd96d061bf8e8d4aa9e129dd0f5266f
+      internalID: -1273640974
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_3
+      name: 03_Skeleton_Abyss_3
       rect:
         serializedVersion: 2
-        x: 101
+        x: 96
         y: 64
-        width: 23
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3c383b5f88ce1b1b0800000000000000
-      internalID: -5642468785136630845
+      spriteID: 6c70847c2864433479a15e7647c8cfe8
+      internalID: -2088846597
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_4
+      name: 03_Skeleton_Abyss_4
       rect:
         serializedVersion: 2
-        x: 132
+        x: 128
         y: 64
-        width: 24
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b297e3ce1881c8c80800000000000000
-      internalID: -8319247465366783701
+      spriteID: 79edca3353cb3cf46a18730bf63a77d0
+      internalID: -758340657
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_5
+      name: 03_Skeleton_Abyss_5
       rect:
         serializedVersion: 2
-        x: 164
+        x: 160
         y: 64
-        width: 24
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ef0a6c54f101ded40800000000000000
-      internalID: 5615162036901552382
+      spriteID: 82d730a674108ed42a49465227a37ead
+      internalID: -1383664289
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_6
+      name: 03_Skeleton_Abyss_6
       rect:
         serializedVersion: 2
-        x: 4
+        x: 0
         y: 32
-        width: 23
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 575e643c5a7251820800000000000000
-      internalID: 2888258328927331701
+      spriteID: 3a105bac7d7e1524a8414a399f3bd532
+      internalID: -654487957
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_7
+      name: 03_Skeleton_Abyss_7
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 32
-        width: 23
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e2a1567f83e3f3ba0800000000000000
-      internalID: -6107094155301414354
+      spriteID: 45ef73672c6a46d4f8afb9b6c09974c0
+      internalID: -548335935
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_8
+      name: 03_Skeleton_Abyss_8
       rect:
         serializedVersion: 2
-        x: 70
+        x: 64
         y: 32
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3f0283d5dd8a6e530800000000000000
-      internalID: 3883977397358829811
+      spriteID: 5fdd879de12445d48b0d11d15fbd1908
+      internalID: -1059024342
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_9
+      name: 03_Skeleton_Abyss_9
       rect:
         serializedVersion: 2
-        x: 103
+        x: 96
         y: 32
-        width: 15
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 968983771250837d0800000000000000
-      internalID: -2938593115566991255
+      spriteID: 1d5ee692ed82da54a9cc27fd82cf7257
+      internalID: 818699121
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_10
+      name: 03_Skeleton_Abyss_10
       rect:
         serializedVersion: 2
-        x: 134
+        x: 128
         y: 32
-        width: 17
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0b4f8dbd3bdfd1090800000000000000
-      internalID: -8062008808993917776
+      spriteID: 7dde81c7dccede04fbe20a2979ff43dc
+      internalID: -1935539574
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_11
+      name: 03_Skeleton_Abyss_11
       rect:
         serializedVersion: 2
-        x: 166
+        x: 160
         y: 32
-        width: 22
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 890869536646dcfe0800000000000000
-      internalID: -1167166338270592872
+      spriteID: ed58b3ded8a64f4428d4682cefd7fd93
+      internalID: 2033082007
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_12
+      name: 03_Skeleton_Abyss_12
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 0
-        width: 22
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 37c76f03ce74ee810800000000000000
-      internalID: 1796452381126720627
+      spriteID: 5be7e90ca4930ae42a842c8140af0821
+      internalID: 1331642749
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_13
+      name: 03_Skeleton_Abyss_13
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 0
-        width: 22
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 160436bff7e419640800000000000000
-      internalID: 5084931765863399521
+      spriteID: 844b840a1bdc2af40951b603b04b2b8b
+      internalID: 1994202330
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_14
+      name: 03_Skeleton_Abyss_14
       rect:
         serializedVersion: 2
-        x: 68
+        x: 64
         y: 0
-        width: 24
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2a3cb0dfe8500e520800000000000000
-      internalID: 2729187485875422114
+      spriteID: cad7ab2e33a69d14d83970b7256ba16f
+      internalID: 1177187236
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_15
+      name: 03_Skeleton_Abyss_15
       rect:
         serializedVersion: 2
-        x: 99
+        x: 96
         y: 0
-        width: 26
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f5b4e34f82d8b3470800000000000000
-      internalID: 8375443139061500767
+      spriteID: 8007ac45c3a2d9644b1d8108f43389ac
+      internalID: 809370239
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_16
+      name: 03_Skeleton_Abyss_16
       rect:
         serializedVersion: 2
-        x: 131
+        x: 128
         y: 0
-        width: 26
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 949380e0e1301a650800000000000000
-      internalID: 6242273986131540297
+      spriteID: f80a2d50c7e158c4ea55130ad4f4fa6d
+      internalID: 2062051892
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_Skeleton_Abyss_sheet_17
+      name: 03_Skeleton_Abyss_17
       rect:
         serializedVersion: 2
-        x: 162
+        x: 160
         y: 0
-        width: 27
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1da635a1e4ad8a170800000000000000
-      internalID: 8190035951357225681
+      spriteID: 04826f24ca6d9484290ba684c375210e
+      internalID: -633389142
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 80145a6c895f1d342a8d5ce6bbcc5d62
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      03_Skeleton_Abyss_sheet_0: -4228069654809877580
-      03_Skeleton_Abyss_sheet_1: 6184258914105420402
-      03_Skeleton_Abyss_sheet_10: -8062008808993917776
-      03_Skeleton_Abyss_sheet_11: -1167166338270592872
-      03_Skeleton_Abyss_sheet_12: 1796452381126720627
-      03_Skeleton_Abyss_sheet_13: 5084931765863399521
-      03_Skeleton_Abyss_sheet_14: 2729187485875422114
-      03_Skeleton_Abyss_sheet_15: 8375443139061500767
-      03_Skeleton_Abyss_sheet_16: 6242273986131540297
-      03_Skeleton_Abyss_sheet_17: 8190035951357225681
-      03_Skeleton_Abyss_sheet_2: -638209895819170116
-      03_Skeleton_Abyss_sheet_3: -5642468785136630845
-      03_Skeleton_Abyss_sheet_4: -8319247465366783701
-      03_Skeleton_Abyss_sheet_5: 5615162036901552382
-      03_Skeleton_Abyss_sheet_6: 2888258328927331701
-      03_Skeleton_Abyss_sheet_7: -6107094155301414354
-      03_Skeleton_Abyss_sheet_8: 3883977397358829811
-      03_Skeleton_Abyss_sheet_9: -2938593115566991255
+      03_Skeleton_Abyss_0: -517688248
+      03_Skeleton_Abyss_1: 1361416786
+      03_Skeleton_Abyss_10: -1935539574
+      03_Skeleton_Abyss_11: 2033082007
+      03_Skeleton_Abyss_12: 1331642749
+      03_Skeleton_Abyss_13: 1994202330
+      03_Skeleton_Abyss_14: 1177187236
+      03_Skeleton_Abyss_15: 809370239
+      03_Skeleton_Abyss_16: 2062051892
+      03_Skeleton_Abyss_17: -633389142
+      03_Skeleton_Abyss_2: -1273640974
+      03_Skeleton_Abyss_3: -2088846597
+      03_Skeleton_Abyss_4: -758340657
+      03_Skeleton_Abyss_5: -1383664289
+      03_Skeleton_Abyss_6: -654487957
+      03_Skeleton_Abyss_7: -548335935
+      03_Skeleton_Abyss_8: -1059024342
+      03_Skeleton_Abyss_9: 818699121
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

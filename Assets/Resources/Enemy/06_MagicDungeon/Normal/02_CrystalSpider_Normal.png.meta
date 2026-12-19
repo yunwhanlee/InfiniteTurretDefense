@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_0
+      name: 02_CrystalSpider_Normal_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 63
-        width: 23
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6eb1dbe43314a2f40800000000000000
-      internalID: 5704443566638308326
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 38
+        x: 0
         y: 64
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1b9e5f7383ae44810800000000000000
-      internalID: 1748780082504526257
+      spriteID: 6d488eb6bdb325f4f8b1b9a39907d892
+      internalID: 1081452655
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_2
+      name: 02_CrystalSpider_Normal_1
       rect:
         serializedVersion: 2
-        x: 70
-        y: 65
-        width: 21
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7e918731873da7140800000000000000
-      internalID: 4718316072300190183
+      spriteID: 45aec1ac8dff45f42bb0380f16267774
+      internalID: -1566846297
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_3
+      name: 02_CrystalSpider_Normal_2
       rect:
         serializedVersion: 2
-        x: 103
-        y: 67
-        width: 19
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ff55ff222dbac83d0800000000000000
-      internalID: -3202996315948624385
+      spriteID: 6414c9ab90989794cb3286b240e4aada
+      internalID: 1513532991
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_4
+      name: 02_CrystalSpider_Normal_3
       rect:
         serializedVersion: 2
-        x: 135
-        y: 67
-        width: 19
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e13317ea4edd7f610800000000000000
-      internalID: 1655035362330882846
+      spriteID: 2f17519da70792244afde9366b8efea3
+      internalID: 233037170
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_5
+      name: 02_CrystalSpider_Normal_4
       rect:
         serializedVersion: 2
-        x: 167
-        y: 65
-        width: 19
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c6179d293f1fe8460800000000000000
-      internalID: 7245994878928777580
+      spriteID: 091701fd20f4c0749bae94bbc1149c47
+      internalID: -1781313813
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_6
+      name: 02_CrystalSpider_Normal_5
       rect:
         serializedVersion: 2
-        x: 5
-        y: 31
-        width: 23
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f0ee0cc5f748d55d0800000000000000
-      internalID: -3072153688244949489
+      spriteID: 77c115364e354724e8cb18bfa41b5a18
+      internalID: -1473631741
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_7
+      name: 02_CrystalSpider_Normal_6
       rect:
         serializedVersion: 2
-        x: 38
+        x: 0
         y: 32
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9cf63530fe1d53920800000000000000
-      internalID: 2969510353803898825
+      spriteID: e33b45d83cba3454b94f2b72df531e93
+      internalID: -1233687921
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_8
+      name: 02_CrystalSpider_Normal_7
       rect:
         serializedVersion: 2
-        x: 69
-        y: 33
-        width: 22
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4c87ae451624feee0800000000000000
-      internalID: -1229691187444942652
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_9
-      rect:
-        serializedVersion: 2
-        x: 101
-        y: 40
-        width: 22
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 857f9644a764c07a0800000000000000
-      internalID: -6409670678707308712
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_10
-      rect:
-        serializedVersion: 2
-        x: 133
-        y: 34
-        width: 22
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 70f688b039b810160800000000000000
-      internalID: 6990021560325664519
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_11
-      rect:
-        serializedVersion: 2
-        x: 165
+        x: 32
         y: 32
-        width: 22
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5d69be75768df2d90800000000000000
-      internalID: -7120234547481176363
+      spriteID: 0299404f59d1f5e4991a6cf73e0bed22
+      internalID: -297741205
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_12
+      name: 02_CrystalSpider_Normal_8
       rect:
         serializedVersion: 2
-        x: 5
-        y: 0
-        width: 23
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5f750116a3615a3f0800000000000000
-      internalID: -890280911343429643
+      spriteID: 19f683b3740c38b46981e066e98c01bd
+      internalID: 148773610
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_13
+      name: 02_CrystalSpider_Normal_9
       rect:
         serializedVersion: 2
-        x: 37
-        y: 0
-        width: 23
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c95bf937035be780800000000000000
-      internalID: -8652730968559625792
+      spriteID: a2b3b1a8be202d842b3e673991357c90
+      internalID: 1664092098
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_14
+      name: 02_CrystalSpider_Normal_10
       rect:
         serializedVersion: 2
-        x: 68
-        y: 0
-        width: 25
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f9036455b41eea530800000000000000
-      internalID: 3868276843627294879
+      spriteID: 4f65b69d36519314e97528fd6ac85930
+      internalID: 1019753383
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_15
+      name: 02_CrystalSpider_Normal_11
       rect:
         serializedVersion: 2
-        x: 99
-        y: 0
-        width: 27
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d21ab32f907ac1040800000000000000
-      internalID: 4619750978935824685
+      spriteID: fe10c841a26b52743abedfe1fe18dc94
+      internalID: 1664500785
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_16
+      name: 02_CrystalSpider_Normal_12
       rect:
         serializedVersion: 2
-        x: 130
+        x: 0
         y: 0
-        width: 29
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 690f260a28197eff0800000000000000
-      internalID: -6876884195151722
+      spriteID: 999a4ac72536bc444a12f0d4a8d264b7
+      internalID: -165561911
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_CrystalSpider_Normal-sheet_17
+      name: 02_CrystalSpider_Normal_13
       rect:
         serializedVersion: 2
-        x: 163
+        x: 32
         y: 0
-        width: 28
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b37ef2f6ff3477e70800000000000000
-      internalID: 9112827135368619835
+      spriteID: 9fad917d6087d024d855432b5c3339c3
+      internalID: 1811728263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Normal_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e869fcd0731716f47b5d1fe4e43bb9d1
+      internalID: -82089540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Normal_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bea3c417b0ae6804c937f9aa8920ab4e
+      internalID: -1225380752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2913d271ec10327458cdb45604fbc5ca
+      internalID: -1580973219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_CrystalSpider_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf8726a81bc8bdf4a8685efa526905fe
+      internalID: 675135657
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 4ad80c4e296091c408a15d3f7fb2b2df
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      02_CrystalSpider_Normal-sheet_0: 5704443566638308326
-      02_CrystalSpider_Normal-sheet_1: 1748780082504526257
-      02_CrystalSpider_Normal-sheet_10: 6990021560325664519
-      02_CrystalSpider_Normal-sheet_11: -7120234547481176363
-      02_CrystalSpider_Normal-sheet_12: -890280911343429643
-      02_CrystalSpider_Normal-sheet_13: -8652730968559625792
-      02_CrystalSpider_Normal-sheet_14: 3868276843627294879
-      02_CrystalSpider_Normal-sheet_15: 4619750978935824685
-      02_CrystalSpider_Normal-sheet_16: -6876884195151722
-      02_CrystalSpider_Normal-sheet_17: 9112827135368619835
-      02_CrystalSpider_Normal-sheet_2: 4718316072300190183
-      02_CrystalSpider_Normal-sheet_3: -3202996315948624385
-      02_CrystalSpider_Normal-sheet_4: 1655035362330882846
-      02_CrystalSpider_Normal-sheet_5: 7245994878928777580
-      02_CrystalSpider_Normal-sheet_6: -3072153688244949489
-      02_CrystalSpider_Normal-sheet_7: 2969510353803898825
-      02_CrystalSpider_Normal-sheet_8: -1229691187444942652
-      02_CrystalSpider_Normal-sheet_9: -6409670678707308712
+      02_CrystalSpider_Normal_0: 1081452655
+      02_CrystalSpider_Normal_1: -1566846297
+      02_CrystalSpider_Normal_10: 1019753383
+      02_CrystalSpider_Normal_11: 1664500785
+      02_CrystalSpider_Normal_12: -165561911
+      02_CrystalSpider_Normal_13: 1811728263
+      02_CrystalSpider_Normal_14: -82089540
+      02_CrystalSpider_Normal_15: -1225380752
+      02_CrystalSpider_Normal_16: -1580973219
+      02_CrystalSpider_Normal_17: 675135657
+      02_CrystalSpider_Normal_2: 1513532991
+      02_CrystalSpider_Normal_3: 233037170
+      02_CrystalSpider_Normal_4: -1781313813
+      02_CrystalSpider_Normal_5: -1473631741
+      02_CrystalSpider_Normal_6: -1233687921
+      02_CrystalSpider_Normal_7: -297741205
+      02_CrystalSpider_Normal_8: 148773610
+      02_CrystalSpider_Normal_9: 1664092098
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

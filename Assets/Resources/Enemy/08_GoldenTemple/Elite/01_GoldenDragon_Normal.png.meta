@@ -91,7 +91,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -105,7 +105,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -128,7 +128,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -167,419 +167,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_0
+      name: 01_GoldenDragon_Normal_0
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 64
-        width: 21
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0e7d59be312df0b00800000000000000
-      internalID: 797086642066544608
+      spriteID: 3069657f86f742847bfec2092a170938
+      internalID: 1953159558
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_1
+      name: 01_GoldenDragon_Normal_1
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 64
-        width: 22
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a2d50e7e6e7235ae0800000000000000
-      internalID: -1561860773081227990
+      spriteID: ad651342507a4304ca9d3193758c51ea
+      internalID: -865501812
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_2
+      name: 01_GoldenDragon_Normal_2
       rect:
         serializedVersion: 2
-        x: 68
+        x: 64
         y: 64
-        width: 23
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9b09502516ab06a80800000000000000
-      internalID: -8475569571560582983
+      spriteID: aacf65ffe189c8640bb17c01a9999dc5
+      internalID: -1248482410
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_3
+      name: 01_GoldenDragon_Normal_3
       rect:
         serializedVersion: 2
-        x: 100
+        x: 96
         y: 64
-        width: 23
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ef8939d0fa26945b0800000000000000
-      internalID: -5383663375558141698
+      spriteID: 9179602ae795627429ea5d265c4cd328
+      internalID: -1242111796
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_4
+      name: 01_GoldenDragon_Normal_4
       rect:
         serializedVersion: 2
-        x: 132
+        x: 128
         y: 64
-        width: 23
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 37bf51ba9f4d080f0800000000000000
-      internalID: -1116658538805593229
+      spriteID: bb68494ec48f95046bd736ea91784947
+      internalID: -1527788748
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_5
+      name: 01_GoldenDragon_Normal_5
       rect:
         serializedVersion: 2
-        x: 164
+        x: 160
         y: 64
-        width: 23
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 86421740f7f4351d0800000000000000
-      internalID: -3363257089761663896
+      spriteID: a5ae4809d04138c4e9318b936bef55ec
+      internalID: -1258880353
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_6
+      name: 01_GoldenDragon_Normal_6
       rect:
         serializedVersion: 2
-        x: 4
+        x: 0
         y: 32
-        width: 23
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8a09cadb18b548970800000000000000
-      internalID: 8756224188306198696
+      spriteID: b06343b9c0bbb3a4180988003eba0142
+      internalID: -1140459251
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_7
+      name: 01_GoldenDragon_Normal_7
       rect:
         serializedVersion: 2
-        x: 36
+        x: 32
         y: 32
-        width: 24
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e28683386934b9f40800000000000000
-      internalID: 5736252864112125998
+      spriteID: 940a77a5e0cc050498e4b5580ac3c89a
+      internalID: -2085375010
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_8
+      name: 01_GoldenDragon_Normal_8
       rect:
         serializedVersion: 2
-        x: 68
+        x: 64
         y: 32
-        width: 25
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4f5458f3d49d2ebe0800000000000000
-      internalID: -1449357204258470412
+      spriteID: 4be1da6ea5827984ebfc77efefddb4bc
+      internalID: -373714938
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_9
+      name: 01_GoldenDragon_Normal_9
       rect:
         serializedVersion: 2
-        x: 100
+        x: 96
         y: 32
-        width: 25
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d487ac2b0cb1f9b80800000000000000
-      internalID: -8385953466693289907
+      spriteID: 6222892d27a55184abde022bbb30ee6f
+      internalID: -1521048347
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_10
+      name: 01_GoldenDragon_Normal_10
       rect:
         serializedVersion: 2
-        x: 148
-        y: 54
-        width: 8
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 809e4b4110c38b890800000000000000
-      internalID: -7442132408889710328
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_11
-      rect:
-        serializedVersion: 2
-        x: 132
+        x: 128
         y: 32
-        width: 23
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 59968fd51812938d0800000000000000
-      internalID: -2866222848333551211
+      spriteID: de61896ef9bd0b441ae7e8c0052809e2
+      internalID: 313363555
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_12
+      name: 01_GoldenDragon_Normal_11
       rect:
         serializedVersion: 2
-        x: 165
+        x: 160
         y: 32
-        width: 22
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ca3f38c86a01fe5d0800000000000000
-      internalID: -3031185716688981076
+      spriteID: edd56c3589bd8fc488338ed5a227f0bc
+      internalID: 550807132
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_13
+      name: 01_GoldenDragon_Normal_12
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 0
-        width: 22
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8ab92ddd58b60b750800000000000000
-      internalID: 6318668499897195432
+      spriteID: 61912c4acf91c1d4bb895f9a5106ad87
+      internalID: 1235892056
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_14
+      name: 01_GoldenDragon_Normal_13
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 0
-        width: 22
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 18834c82179b6c0d0800000000000000
-      internalID: -3402828572765439871
+      spriteID: 5c40da6da2d9e0c4980042f82a192c46
+      internalID: -1270661172
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_15
+      name: 01_GoldenDragon_Normal_14
       rect:
         serializedVersion: 2
-        x: 69
+        x: 64
         y: 0
-        width: 22
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7c4afdf5290dc9900800000000000000
-      internalID: 692657769800508615
+      spriteID: 8fb37fc0bf97b85488265019d2afc9f3
+      internalID: 656417390
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_16
+      name: 01_GoldenDragon_Normal_15
       rect:
         serializedVersion: 2
-        x: 100
+        x: 96
         y: 0
-        width: 24
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5b27b148af9344b50800000000000000
-      internalID: 6576445103988765365
+      spriteID: 4e342e25161887745ae3f4f8f0457c0f
+      internalID: -62493621
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_17
+      name: 01_GoldenDragon_Normal_16
       rect:
         serializedVersion: 2
-        x: 131
+        x: 128
         y: 0
-        width: 25
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9525041e7f9b03e50800000000000000
-      internalID: 6787129112734487129
+      spriteID: 57eb5bd69a4a71747a9ce4bae80c0f27
+      internalID: -1582744611
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenDragon_Normal-sheet_18
+      name: 01_GoldenDragon_Normal_17
       rect:
         serializedVersion: 2
-        x: 162
+        x: 160
         y: 0
-        width: 26
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aa4b118014f11d750800000000000000
-      internalID: 6327873315600970922
+      spriteID: 030e19600a9c556468c1b2b9b1f8fdb7
+      internalID: -1678902267
       vertices: []
       indices: 
       edges: []
@@ -588,7 +566,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 95f2dd2c93fbdb74981ee9736e20b094
     internalID: 0
     vertices: []
     indices: 
@@ -596,27 +574,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_GoldenDragon_Normal-sheet_0: 797086642066544608
-      01_GoldenDragon_Normal-sheet_1: -1561860773081227990
-      01_GoldenDragon_Normal-sheet_10: -7442132408889710328
-      01_GoldenDragon_Normal-sheet_11: -2866222848333551211
-      01_GoldenDragon_Normal-sheet_12: -3031185716688981076
-      01_GoldenDragon_Normal-sheet_13: 6318668499897195432
-      01_GoldenDragon_Normal-sheet_14: -3402828572765439871
-      01_GoldenDragon_Normal-sheet_15: 692657769800508615
-      01_GoldenDragon_Normal-sheet_16: 6576445103988765365
-      01_GoldenDragon_Normal-sheet_17: 6787129112734487129
-      01_GoldenDragon_Normal-sheet_18: 6327873315600970922
-      01_GoldenDragon_Normal-sheet_2: -8475569571560582983
-      01_GoldenDragon_Normal-sheet_3: -5383663375558141698
-      01_GoldenDragon_Normal-sheet_4: -1116658538805593229
-      01_GoldenDragon_Normal-sheet_5: -3363257089761663896
-      01_GoldenDragon_Normal-sheet_6: 8756224188306198696
-      01_GoldenDragon_Normal-sheet_7: 5736252864112125998
-      01_GoldenDragon_Normal-sheet_8: -1449357204258470412
-      01_GoldenDragon_Normal-sheet_9: -8385953466693289907
+      01_GoldenDragon_Normal_0: 1953159558
+      01_GoldenDragon_Normal_1: -865501812
+      01_GoldenDragon_Normal_10: 313363555
+      01_GoldenDragon_Normal_11: 550807132
+      01_GoldenDragon_Normal_12: 1235892056
+      01_GoldenDragon_Normal_13: -1270661172
+      01_GoldenDragon_Normal_14: 656417390
+      01_GoldenDragon_Normal_15: -62493621
+      01_GoldenDragon_Normal_16: -1582744611
+      01_GoldenDragon_Normal_17: -1678902267
+      01_GoldenDragon_Normal_2: -1248482410
+      01_GoldenDragon_Normal_3: -1242111796
+      01_GoldenDragon_Normal_4: -1527788748
+      01_GoldenDragon_Normal_5: -1258880353
+      01_GoldenDragon_Normal_6: -1140459251
+      01_GoldenDragon_Normal_7: -2085375010
+      01_GoldenDragon_Normal_8: -373714938
+      01_GoldenDragon_Normal_9: -1521048347
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_0
+      name: 01_CrawlingMummy_Abyss_0
       rect:
         serializedVersion: 2
-        x: 7
+        x: 0
         y: 64
-        width: 17
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7bd2a4117bbf4c1e0800000000000000
-      internalID: -2178339556052816457
+      spriteID: 09a8941d2c403f6428d7a0839d9335dc
+      internalID: -116263919
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_1
+      name: 01_CrawlingMummy_Abyss_1
       rect:
         serializedVersion: 2
-        x: 39
+        x: 32
         y: 64
-        width: 17
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b7ae4bdeab8f0f9c0800000000000000
-      internalID: -3895340195939816837
+      spriteID: dbf5416bdc271cc4bb86df634d1a4c6e
+      internalID: 1661427495
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_2
+      name: 01_CrawlingMummy_Abyss_2
       rect:
         serializedVersion: 2
-        x: 72
-        y: 65
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 79088aa2c2db4b600800000000000000
-      internalID: 483219057427382423
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_3
-      rect:
-        serializedVersion: 2
-        x: 104
-        y: 66
-        width: 15
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f5b729635455949a0800000000000000
-      internalID: -6248369252243178657
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_4
-      rect:
-        serializedVersion: 2
-        x: 135
-        y: 65
-        width: 17
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: be3113c4779092500800000000000000
-      internalID: 371838852218819563
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_5
-      rect:
-        serializedVersion: 2
-        x: 167
+        x: 64
         y: 64
-        width: 17
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2b2580e9dde66a5f0800000000000000
-      internalID: -745786790165065038
+      spriteID: 4d458f84db5051d4581155942aeb8c17
+      internalID: -1364074494
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_6
+      name: 01_CrawlingMummy_Abyss_3
       rect:
         serializedVersion: 2
-        x: 7
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4243242cfc8ba78419ccde99249eafb1
+      internalID: -1588712012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_CrawlingMummy_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d6c82237395544f8b1ec036bbe1b1a
+      internalID: -382500314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_CrawlingMummy_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68d7f4b0139762f4b9d4ca9877a80b23
+      internalID: 854852287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_CrawlingMummy_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 32
-        width: 17
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f50514185f436b110800000000000000
-      internalID: 1276265773446287455
+      spriteID: 763918f20daf4314dbe66619af07eaee
+      internalID: 1431335632
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_7
+      name: 01_CrawlingMummy_Abyss_7
       rect:
         serializedVersion: 2
-        x: 40
-        y: 33
-        width: 14
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f9d66ab03e077da10800000000000000
-      internalID: 1934138685434260895
+      spriteID: dd2fdc98f8e9da24284db540c8127ea4
+      internalID: 1201702784
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_8
+      name: 01_CrawlingMummy_Abyss_8
       rect:
         serializedVersion: 2
-        x: 72
-        y: 36
-        width: 15
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 47c2f684bb5eea260800000000000000
-      internalID: 7110873454201482356
+      spriteID: f02657b141d19324991e67203c405100
+      internalID: 1211437833
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_9
+      name: 01_CrawlingMummy_Abyss_9
       rect:
         serializedVersion: 2
-        x: 104
-        y: 35
-        width: 15
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c2c199541dca22930800000000000000
-      internalID: 4117043024185859116
+      spriteID: f8d3b45481c469f4890f7e6aadd31246
+      internalID: -1996651007
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_10
+      name: 01_CrawlingMummy_Abyss_10
       rect:
         serializedVersion: 2
-        x: 136
-        y: 33
-        width: 15
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 19427979820654f20800000000000000
-      internalID: 3406234420633871505
+      spriteID: 0af88c41802754742ba337fab397b999
+      internalID: 1708829769
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_11
+      name: 01_CrawlingMummy_Abyss_11
       rect:
         serializedVersion: 2
-        x: 168
-        y: 33
-        width: 17
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 06d6939fb49bc5960800000000000000
-      internalID: 7592146807794789728
+      spriteID: 41ab4a3c89f3bc64e916e6fde61d9901
+      internalID: 2004668324
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_12
+      name: 01_CrawlingMummy_Abyss_12
       rect:
         serializedVersion: 2
-        x: 7
+        x: 0
         y: 0
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fee0539b20fd5b4d0800000000000000
-      internalID: -3119341964094009617
+      spriteID: ab24299b77dc8d7489a85d05b550b910
+      internalID: 76613470
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_13
+      name: 01_CrawlingMummy_Abyss_13
       rect:
         serializedVersion: 2
-        x: 39
+        x: 32
         y: 0
-        width: 16
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3a57225651ff050c0800000000000000
-      internalID: -4588887552934382173
+      spriteID: 158e6462988fe004f8c722a357e1f7b3
+      internalID: -1283303942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_14
+      name: 01_CrawlingMummy_Abyss_14
       rect:
         serializedVersion: 2
-        x: 70
+        x: 64
         y: 0
-        width: 17
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 161d0b543b2cf2c00800000000000000
-      internalID: 878134527584686433
+      spriteID: 7bcf60f2a8e6b3b47a456fd8497d8246
+      internalID: 846174966
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_15
+      name: 01_CrawlingMummy_Abyss_15
       rect:
         serializedVersion: 2
-        x: 102
+        x: 96
         y: 0
-        width: 19
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0a218425a337b9810800000000000000
-      internalID: 1773137572626174624
+      spriteID: af03a939ebd18c645b9cc8eb13282ccf
+      internalID: 932294308
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_16
+      name: 01_CrawlingMummy_Abyss_16
       rect:
         serializedVersion: 2
-        x: 133
+        x: 128
         y: 0
-        width: 20
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2088b817a882536e0800000000000000
-      internalID: -1858534696144893950
+      spriteID: 2b3829dd06aea3741974c69a7b9d1145
+      internalID: -318988448
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrawlingMummy_Abyss-sheet_17
+      name: 01_CrawlingMummy_Abyss_17
       rect:
         serializedVersion: 2
-        x: 165
+        x: 160
         y: 0
-        width: 20
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 951c55a0c0efff4c0800000000000000
-      internalID: -4251400195548004007
+      spriteID: 6e94d1342c4741241aee8e5a44b9d922
+      internalID: -948631555
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 7fb107167ff5bfe418a7894d4b6caf7e
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_CrawlingMummy_Abyss-sheet_0: -2178339556052816457
-      01_CrawlingMummy_Abyss-sheet_1: -3895340195939816837
-      01_CrawlingMummy_Abyss-sheet_10: 3406234420633871505
-      01_CrawlingMummy_Abyss-sheet_11: 7592146807794789728
-      01_CrawlingMummy_Abyss-sheet_12: -3119341964094009617
-      01_CrawlingMummy_Abyss-sheet_13: -4588887552934382173
-      01_CrawlingMummy_Abyss-sheet_14: 878134527584686433
-      01_CrawlingMummy_Abyss-sheet_15: 1773137572626174624
-      01_CrawlingMummy_Abyss-sheet_16: -1858534696144893950
-      01_CrawlingMummy_Abyss-sheet_17: -4251400195548004007
-      01_CrawlingMummy_Abyss-sheet_2: 483219057427382423
-      01_CrawlingMummy_Abyss-sheet_3: -6248369252243178657
-      01_CrawlingMummy_Abyss-sheet_4: 371838852218819563
-      01_CrawlingMummy_Abyss-sheet_5: -745786790165065038
-      01_CrawlingMummy_Abyss-sheet_6: 1276265773446287455
-      01_CrawlingMummy_Abyss-sheet_7: 1934138685434260895
-      01_CrawlingMummy_Abyss-sheet_8: 7110873454201482356
-      01_CrawlingMummy_Abyss-sheet_9: 4117043024185859116
+      01_CrawlingMummy_Abyss_0: -116263919
+      01_CrawlingMummy_Abyss_1: 1661427495
+      01_CrawlingMummy_Abyss_10: 1708829769
+      01_CrawlingMummy_Abyss_11: 2004668324
+      01_CrawlingMummy_Abyss_12: 76613470
+      01_CrawlingMummy_Abyss_13: -1283303942
+      01_CrawlingMummy_Abyss_14: 846174966
+      01_CrawlingMummy_Abyss_15: 932294308
+      01_CrawlingMummy_Abyss_16: -318988448
+      01_CrawlingMummy_Abyss_17: -948631555
+      01_CrawlingMummy_Abyss_2: -1364074494
+      01_CrawlingMummy_Abyss_3: -1588712012
+      01_CrawlingMummy_Abyss_4: -382500314
+      01_CrawlingMummy_Abyss_5: 854852287
+      01_CrawlingMummy_Abyss_6: 1431335632
+      01_CrawlingMummy_Abyss_7: 1201702784
+      01_CrawlingMummy_Abyss_8: 1211437833
+      01_CrawlingMummy_Abyss_9: -1996651007
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

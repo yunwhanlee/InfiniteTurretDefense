@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_0
+      name: 03_CrystalMage_Abyss_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 63
-        width: 22
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fcac9614da6104f60800000000000000
-      internalID: 8016432270102088399
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 37
-        y: 63
-        width: 21
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 262e0211e4f08bff0800000000000000
-      internalID: -20249370353933726
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_2
-      rect:
-        serializedVersion: 2
-        x: 71
-        y: 63
-        width: 18
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bcaafe7ae81a00ae0800000000000000
-      internalID: -1585089434759484725
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_3
-      rect:
-        serializedVersion: 2
-        x: 100
+        x: 0
         y: 64
-        width: 21
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: eb0986f91df1e7210800000000000000
-      internalID: 1332537524931301566
+      spriteID: 68e35b9e43190f943a1e62375767995b
+      internalID: -1971098072
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_4
+      name: 03_CrystalMage_Abyss_1
       rect:
         serializedVersion: 2
-        x: 130
+        x: 32
         y: 64
-        width: 23
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 89d12d4dff0e04dc0800000000000000
-      internalID: -3656675508033020520
+      spriteID: dad7208c1162ddd4fa8f85783facd661
+      internalID: 1028010648
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_5
+      name: 03_CrystalMage_Abyss_2
       rect:
         serializedVersion: 2
-        x: 163
+        x: 64
         y: 64
-        width: 22
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c8670b44d93fbaf0800000000000000
-      internalID: -378520259721205564
+      spriteID: 460c03912563f7d4e8ef82043e25973c
+      internalID: 1210637795
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_6
+      name: 03_CrystalMage_Abyss_3
       rect:
         serializedVersion: 2
-        x: 5
-        y: 31
-        width: 22
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8c95eb38639519190800000000000000
-      internalID: -7957480975913559608
+      spriteID: 975a0256244c2db44a3e38fbd69a52ac
+      internalID: -355850498
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_7
+      name: 03_CrystalMage_Abyss_4
       rect:
         serializedVersion: 2
-        x: 39
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b6838785cf6db4a80aeaf2972d0949
+      internalID: 1669897344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_CrystalMage_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5c8f4371a04da4bbc68dff6a00c07a
+      internalID: 1098829519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_CrystalMage_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 32
-        width: 19
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e87c1328e25b3d9c0800000000000000
-      internalID: -3903577240642664562
+      spriteID: 083543cade5362e4a938fee7148b69c1
+      internalID: -146262602
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_8
+      name: 03_CrystalMage_Abyss_7
       rect:
         serializedVersion: 2
-        x: 71
+        x: 32
         y: 32
-        width: 20
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6d865a35d4441e9c0800000000000000
-      internalID: -3899760703419619114
+      spriteID: b75580c0dd8ab954a96e442dacef5680
+      internalID: -638384598
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_9
+      name: 03_CrystalMage_Abyss_8
       rect:
         serializedVersion: 2
-        x: 101
-        y: 31
-        width: 22
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 43b11a38597e22070800000000000000
-      internalID: 8080275310800608052
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_10
-      rect:
-        serializedVersion: 2
-        x: 135
+        x: 64
         y: 32
-        width: 20
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 26df39ce5a3888220800000000000000
-      internalID: 2488383542784163170
+      spriteID: 35c578380ca71ad4481951ca6ad116d9
+      internalID: 49311717
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_11
+      name: 03_CrystalMage_Abyss_9
       rect:
         serializedVersion: 2
-        x: 167
+        x: 96
         y: 32
-        width: 23
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dd9615d96302c6630800000000000000
-      internalID: 3921544794472540637
+      spriteID: 9776e8af3fee3a0469a91d299630e55e
+      internalID: 1702769217
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_12
+      name: 03_CrystalMage_Abyss_10
       rect:
         serializedVersion: 2
-        x: 5
-        y: 0
-        width: 22
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 64feaa80b4542a860800000000000000
-      internalID: 7539664914741915462
+      spriteID: 1caa94abdad7acb439780fa4bd64b779
+      internalID: 314413580
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_13
+      name: 03_CrystalMage_Abyss_11
       rect:
         serializedVersion: 2
-        x: 39
-        y: 0
-        width: 20
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c589d96db2676770800000000000000
-      internalID: 8603954178778826180
+      spriteID: bb131b20eab583f49bc940585402c1ad
+      internalID: 147296657
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_14
+      name: 03_CrystalMage_Abyss_12
       rect:
         serializedVersion: 2
-        x: 71
+        x: 0
         y: 0
-        width: 18
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 46014ee331e972a30800000000000000
-      internalID: 4190491783788236900
+      spriteID: a85f5e37713d3d04b9e134a2183dd1ca
+      internalID: 1134940675
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_15
+      name: 03_CrystalMage_Abyss_13
       rect:
         serializedVersion: 2
-        x: 102
+        x: 32
         y: 0
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: febfcd0746f80ff80800000000000000
-      internalID: -8074796470322267153
+      spriteID: 34baf11d63813ae448e611985bfa2001
+      internalID: 833511152
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_16
+      name: 03_CrystalMage_Abyss_14
       rect:
         serializedVersion: 2
-        x: 134
+        x: 64
         y: 0
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a78aa344f7792b530800000000000000
-      internalID: 3869321602726013050
+      spriteID: 91e1379c6d682904eaa26d7d8ed5b2c2
+      internalID: -1556562835
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_CrystalMage_Abyss-sheet_17
+      name: 03_CrystalMage_Abyss_15
       rect:
         serializedVersion: 2
-        x: 166
+        x: 96
         y: 0
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7bd474717ae4475d0800000000000000
-      internalID: -3065738966775411273
+      spriteID: ef74903a6aebf0a4db14bbf9b8785d42
+      internalID: 1591897042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_CrystalMage_Abyss_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39023daaa8661484b999414636089c24
+      internalID: -277109447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_CrystalMage_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3779c972db9bc6e4ca74b720227e500b
+      internalID: -1479787820
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 3f35248ba777b604882c3dc14de145ff
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      03_CrystalMage_Abyss-sheet_0: 8016432270102088399
-      03_CrystalMage_Abyss-sheet_1: -20249370353933726
-      03_CrystalMage_Abyss-sheet_10: 2488383542784163170
-      03_CrystalMage_Abyss-sheet_11: 3921544794472540637
-      03_CrystalMage_Abyss-sheet_12: 7539664914741915462
-      03_CrystalMage_Abyss-sheet_13: 8603954178778826180
-      03_CrystalMage_Abyss-sheet_14: 4190491783788236900
-      03_CrystalMage_Abyss-sheet_15: -8074796470322267153
-      03_CrystalMage_Abyss-sheet_16: 3869321602726013050
-      03_CrystalMage_Abyss-sheet_17: -3065738966775411273
-      03_CrystalMage_Abyss-sheet_2: -1585089434759484725
-      03_CrystalMage_Abyss-sheet_3: 1332537524931301566
-      03_CrystalMage_Abyss-sheet_4: -3656675508033020520
-      03_CrystalMage_Abyss-sheet_5: -378520259721205564
-      03_CrystalMage_Abyss-sheet_6: -7957480975913559608
-      03_CrystalMage_Abyss-sheet_7: -3903577240642664562
-      03_CrystalMage_Abyss-sheet_8: -3899760703419619114
-      03_CrystalMage_Abyss-sheet_9: 8080275310800608052
+      03_CrystalMage_Abyss_0: -1971098072
+      03_CrystalMage_Abyss_1: 1028010648
+      03_CrystalMage_Abyss_10: 314413580
+      03_CrystalMage_Abyss_11: 147296657
+      03_CrystalMage_Abyss_12: 1134940675
+      03_CrystalMage_Abyss_13: 833511152
+      03_CrystalMage_Abyss_14: -1556562835
+      03_CrystalMage_Abyss_15: 1591897042
+      03_CrystalMage_Abyss_16: -277109447
+      03_CrystalMage_Abyss_17: -1479787820
+      03_CrystalMage_Abyss_2: 1210637795
+      03_CrystalMage_Abyss_3: -355850498
+      03_CrystalMage_Abyss_4: 1669897344
+      03_CrystalMage_Abyss_5: 1098829519
+      03_CrystalMage_Abyss_6: -146262602
+      03_CrystalMage_Abyss_7: -638384598
+      03_CrystalMage_Abyss_8: 49311717
+      03_CrystalMage_Abyss_9: 1702769217
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

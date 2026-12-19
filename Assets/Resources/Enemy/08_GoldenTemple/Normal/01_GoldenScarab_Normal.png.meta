@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_0
+      name: 01_GoldenScarab_Normal_0
       rect:
         serializedVersion: 2
-        x: 8
+        x: 0
         y: 64
-        width: 17
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1c2fa82e87d8a43f0800000000000000
-      internalID: -915764023880125759
+      spriteID: 3b539bd87b503714d8578f21a972c330
+      internalID: -1190106797
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_1
+      name: 01_GoldenScarab_Normal_1
       rect:
         serializedVersion: 2
-        x: 39
+        x: 32
         y: 64
-        width: 17
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3daeab928be988ac0800000000000000
-      internalID: -3852654967404172589
+      spriteID: ced07bbf33001fe4597d7c686d748998
+      internalID: -2071849144
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_2
+      name: 01_GoldenScarab_Normal_2
       rect:
         serializedVersion: 2
-        x: 71
+        x: 64
         y: 64
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81350b7149ecf9490800000000000000
-      internalID: -7737238499351309544
+      spriteID: 7cf3114dbbb9d824fb64c07913f97ee7
+      internalID: -888262622
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_3
+      name: 01_GoldenScarab_Normal_3
       rect:
         serializedVersion: 2
-        x: 103
+        x: 96
         y: 64
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 25df546f9dd022220800000000000000
-      internalID: 2459543576288558418
+      spriteID: 6385c1483604ada42911b36cc7b560b3
+      internalID: -1911685677
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_4
+      name: 01_GoldenScarab_Normal_4
       rect:
         serializedVersion: 2
-        x: 135
+        x: 128
         y: 64
-        width: 18
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 887a64a3b03836ba0800000000000000
-      internalID: -6096885386283931768
+      spriteID: b71b1adcf057b3c4ba5471f9884e3932
+      internalID: -1163030377
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_5
+      name: 01_GoldenScarab_Normal_5
       rect:
         serializedVersion: 2
-        x: 167
+        x: 160
         y: 64
-        width: 18
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0e6f19e7484d60d90800000000000000
-      internalID: -7131779294370335008
+      spriteID: 772e31658542ef04486fbaa918c1f2b1
+      internalID: 1279922198
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_6
+      name: 01_GoldenScarab_Normal_6
       rect:
         serializedVersion: 2
-        x: 7
+        x: 0
         y: 32
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8218b7ba6a7985da0800000000000000
-      internalID: -5955843765100117720
+      spriteID: 6b842d0a37492524ab34314506db9ea9
+      internalID: -1410967465
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_7
+      name: 01_GoldenScarab_Normal_7
       rect:
         serializedVersion: 2
-        x: 38
+        x: 32
         y: 32
-        width: 18
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ec44fd0b9b8da4790800000000000000
-      internalID: -7544979933657873202
+      spriteID: 95553e40183c1054eb8e812ec3b2b39c
+      internalID: 303997118
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_8
+      name: 01_GoldenScarab_Normal_8
       rect:
         serializedVersion: 2
-        x: 71
+        x: 64
         y: 32
-        width: 18
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6876057be96b86be0800000000000000
-      internalID: -1483735284421990522
+      spriteID: be209ca4414690f47b0c5bec903ad930
+      internalID: -2001795231
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_9
+      name: 01_GoldenScarab_Normal_9
       rect:
         serializedVersion: 2
-        x: 103
+        x: 96
         y: 32
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 56e73d897fac3db20800000000000000
-      internalID: 3158090928486579813
+      spriteID: ac07c805055ce684289f9c22d659eb06
+      internalID: -1827282395
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_10
+      name: 01_GoldenScarab_Normal_10
       rect:
         serializedVersion: 2
-        x: 135
+        x: 128
         y: 32
-        width: 18
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8e4b40cc6b8364450800000000000000
-      internalID: 6072603505313756392
+      spriteID: 3bc3214d20434fd45a6951f32157aa15
+      internalID: -2074060746
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_11
+      name: 01_GoldenScarab_Normal_11
       rect:
         serializedVersion: 2
-        x: 168
+        x: 160
         y: 32
-        width: 17
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ec49e195f41844f20800000000000000
-      internalID: 3405989395996513486
+      spriteID: e8983ed87e432964b833ad773b580fe4
+      internalID: 1332822829
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_12
+      name: 01_GoldenScarab_Normal_12
       rect:
         serializedVersion: 2
-        x: 8
+        x: 0
         y: 0
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6380d1e438a5a0b70800000000000000
-      internalID: 8865998336429983798
+      spriteID: 31025c836a9fdce4eb56aad0b32fb748
+      internalID: -1927723012
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_13
+      name: 01_GoldenScarab_Normal_13
       rect:
         serializedVersion: 2
-        x: 39
-        y: 1
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 397417cca4df7b410800000000000000
-      internalID: 1492940299195991955
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_14
-      rect:
-        serializedVersion: 2
-        x: 71
-        y: 1
-        width: 18
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d2e471849fbeb0700800000000000000
-      internalID: 507758838898183725
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_15
-      rect:
-        serializedVersion: 2
-        x: 101
+        x: 32
         y: 0
-        width: 21
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 74c8dd22ebe4767d0800000000000000
-      internalID: -2925282854418150329
+      spriteID: f58e1c446449d894d802d932e36c457b
+      internalID: -1242819502
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_16
+      name: 01_GoldenScarab_Normal_14
       rect:
         serializedVersion: 2
-        x: 135
+        x: 64
         y: 0
-        width: 18
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4cbf2c35540d24040800000000000000
-      internalID: 4630492363066899396
+      spriteID: bdba47ed3ebd3ef42b2ddec76d582517
+      internalID: 129610032
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Normal-sheet_17
+      name: 01_GoldenScarab_Normal_15
       rect:
         serializedVersion: 2
-        x: 167
+        x: 96
         y: 0
-        width: 17
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f9f10c3de785fb210800000000000000
-      internalID: 1350895714976145311
+      spriteID: 93b2d439617528740a56eca3780f157f
+      internalID: 757172876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenScarab_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed1860a9bdb63f4aa1a624b11615d8f
+      internalID: -2055015264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenScarab_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aa03b45e865ca842b03d0ead8df4e01
+      internalID: -112246780
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 809d1d8aa4ecc634e9302f42bec57cfa
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_GoldenScarab_Normal-sheet_0: -915764023880125759
-      01_GoldenScarab_Normal-sheet_1: -3852654967404172589
-      01_GoldenScarab_Normal-sheet_10: 6072603505313756392
-      01_GoldenScarab_Normal-sheet_11: 3405989395996513486
-      01_GoldenScarab_Normal-sheet_12: 8865998336429983798
-      01_GoldenScarab_Normal-sheet_13: 1492940299195991955
-      01_GoldenScarab_Normal-sheet_14: 507758838898183725
-      01_GoldenScarab_Normal-sheet_15: -2925282854418150329
-      01_GoldenScarab_Normal-sheet_16: 4630492363066899396
-      01_GoldenScarab_Normal-sheet_17: 1350895714976145311
-      01_GoldenScarab_Normal-sheet_2: -7737238499351309544
-      01_GoldenScarab_Normal-sheet_3: 2459543576288558418
-      01_GoldenScarab_Normal-sheet_4: -6096885386283931768
-      01_GoldenScarab_Normal-sheet_5: -7131779294370335008
-      01_GoldenScarab_Normal-sheet_6: -5955843765100117720
-      01_GoldenScarab_Normal-sheet_7: -7544979933657873202
-      01_GoldenScarab_Normal-sheet_8: -1483735284421990522
-      01_GoldenScarab_Normal-sheet_9: 3158090928486579813
+      01_GoldenScarab_Normal_0: -1190106797
+      01_GoldenScarab_Normal_1: -2071849144
+      01_GoldenScarab_Normal_10: -2074060746
+      01_GoldenScarab_Normal_11: 1332822829
+      01_GoldenScarab_Normal_12: -1927723012
+      01_GoldenScarab_Normal_13: -1242819502
+      01_GoldenScarab_Normal_14: 129610032
+      01_GoldenScarab_Normal_15: 757172876
+      01_GoldenScarab_Normal_16: -2055015264
+      01_GoldenScarab_Normal_17: -112246780
+      01_GoldenScarab_Normal_2: -888262622
+      01_GoldenScarab_Normal_3: -1911685677
+      01_GoldenScarab_Normal_4: -1163030377
+      01_GoldenScarab_Normal_5: 1279922198
+      01_GoldenScarab_Normal_6: -1410967465
+      01_GoldenScarab_Normal_7: 303997118
+      01_GoldenScarab_Normal_8: -2001795231
+      01_GoldenScarab_Normal_9: -1827282395
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

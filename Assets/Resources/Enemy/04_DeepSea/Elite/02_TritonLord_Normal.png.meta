@@ -1,10 +1,61 @@
 fileFormatVersion: 2
-guid: 9e0601aa0d65cc845984d1557bd0248e
+guid: b9a1e5be3fd0fd1489232058a39dbd36
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6650540288594710658
-    second: 02_TritonLord_Normal_0
+      213: 1154130640594790134
+    second: 02_TritonLord_Normal-sheet_0
+  - first:
+      213: 2080578596684209782
+    second: 02_TritonLord_Normal-sheet_1
+  - first:
+      213: 7812676228166173488
+    second: 02_TritonLord_Normal-sheet_2
+  - first:
+      213: 938112197463797618
+    second: 02_TritonLord_Normal-sheet_3
+  - first:
+      213: 4708685251928869456
+    second: 02_TritonLord_Normal-sheet_4
+  - first:
+      213: -6702734941503904320
+    second: 02_TritonLord_Normal-sheet_5
+  - first:
+      213: -2713441322837899516
+    second: 02_TritonLord_Normal-sheet_6
+  - first:
+      213: -2697269869480872422
+    second: 02_TritonLord_Normal-sheet_7
+  - first:
+      213: -3751665842602104724
+    second: 02_TritonLord_Normal-sheet_8
+  - first:
+      213: -5488561220123622895
+    second: 02_TritonLord_Normal-sheet_9
+  - first:
+      213: 23398294608009055
+    second: 02_TritonLord_Normal-sheet_10
+  - first:
+      213: -940312397152335855
+    second: 02_TritonLord_Normal-sheet_11
+  - first:
+      213: -8895137205094324841
+    second: 02_TritonLord_Normal-sheet_12
+  - first:
+      213: -144884587765259587
+    second: 02_TritonLord_Normal-sheet_13
+  - first:
+      213: -6949871328314302028
+    second: 02_TritonLord_Normal-sheet_14
+  - first:
+      213: 86264006115335245
+    second: 02_TritonLord_Normal-sheet_15
+  - first:
+      213: -1275179901728903144
+    second: 02_TritonLord_Normal-sheet_16
+  - first:
+      213: 460150097761496799
+    second: 02_TritonLord_Normal-sheet_17
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -74,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -116,20 +167,394 @@ TextureImporter:
       name: 02_TritonLord_Normal_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 0
-        width: 25
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e7f63e5f7d884b3a0800000000000000
-      internalID: -6650540288594710658
+      spriteID: 71d4b616346871147bd16097a37f8552
+      internalID: -1332551735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb07c6a190fd6a4a9d2efed382548ae
+      internalID: -762794261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ab133fdd2fa97f4e9c1f494075b741b
+      internalID: 2071951530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9704d6d172ea244aa25a7f0e7a430be
+      internalID: -1398707127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af763f2197292774697534bf0c404a9b
+      internalID: -355191867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd9571ead2fbcf49873c35f22ea11ae
+      internalID: 1917790025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c76a73700c7d24e8faddd34e22fb61
+      internalID: -1871084066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b231e657f343b874a8e918f0b83b29b6
+      internalID: -2109750375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b30b37dad133244088f27f606122558
+      internalID: -856276939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ecd953209c2cb84bb5d1650446e189a
+      internalID: -1192955456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6913e80a4afff544927062a43cb453c
+      internalID: -1212986525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f304e883b2c2bfc4eb313e5d77a079dd
+      internalID: -1474793927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 318ab35eaf928bb4e8f20977188cf867
+      internalID: 922159610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_13
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff7a318447529e4e87381f999a903e7
+      internalID: -1882427368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 843d7a09d2dbe6a44b1b39496e04c00c
+      internalID: -2112772329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf9b84790736ee428dbf77da220a8a3
+      internalID: 1239609795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9b82fc3a46d96747bb23609d81ac7cb
+      internalID: -535009182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TritonLord_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f7ac8c04c9c584eb9d7e216adc7434
+      internalID: 157208151
       vertices: []
       indices: 
       edges: []
@@ -138,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9f8bcea734eb3c743aed20bff31bdab2
     internalID: 0
     vertices: []
     indices: 
@@ -146,9 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      02_TritonLord_Normal_0: -6650540288594710658
+      02_TritonLord_Normal_0: -1332551735
+      02_TritonLord_Normal_1: -762794261
+      02_TritonLord_Normal_10: -1212986525
+      02_TritonLord_Normal_11: -1474793927
+      02_TritonLord_Normal_12: 922159610
+      02_TritonLord_Normal_13: -1882427368
+      02_TritonLord_Normal_14: -2112772329
+      02_TritonLord_Normal_15: 1239609795
+      02_TritonLord_Normal_16: -535009182
+      02_TritonLord_Normal_17: 157208151
+      02_TritonLord_Normal_2: 2071951530
+      02_TritonLord_Normal_3: -1398707127
+      02_TritonLord_Normal_4: -355191867
+      02_TritonLord_Normal_5: 1917790025
+      02_TritonLord_Normal_6: -1871084066
+      02_TritonLord_Normal_7: -2109750375
+      02_TritonLord_Normal_8: -856276939
+      02_TritonLord_Normal_9: -1192955456
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

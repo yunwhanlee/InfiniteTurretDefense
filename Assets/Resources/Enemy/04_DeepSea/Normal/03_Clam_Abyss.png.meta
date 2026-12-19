@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 24
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_0
+      name: 03_Clam_Abyss_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 63
-        width: 21
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ae7061cd2c7089180800000000000000
-      internalID: -9108521712859346966
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 38
+        x: 0
         y: 64
-        width: 21
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 43569728b0fe83280800000000000000
-      internalID: -9063231417370450636
+      spriteID: 8b161451ca0c26f40a30e1f845d40974
+      internalID: -2061586528
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_2
+      name: 03_Clam_Abyss_1
       rect:
         serializedVersion: 2
-        x: 70
+        x: 32
         y: 64
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2272043b5965b5720800000000000000
-      internalID: 2835955591317301026
+      spriteID: 247f7c3a0643eee409cbb6696480c5ef
+      internalID: -1528476228
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_3
+      name: 03_Clam_Abyss_2
       rect:
         serializedVersion: 2
-        x: 102
+        x: 64
         y: 64
-        width: 21
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 88d053ea9ef77a110800000000000000
-      internalID: 1272126061382274440
+      spriteID: 73bb37fd733557349bc81656ad43ae96
+      internalID: -656862677
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_4
+      name: 03_Clam_Abyss_3
       rect:
         serializedVersion: 2
-        x: 134
+        x: 96
         y: 64
-        width: 20
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4ca4fe0b535709e70800000000000000
-      internalID: 9119918118887443140
+      spriteID: f3960644dff00e5409f3520d0ff63f6f
+      internalID: -1864206370
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_5
+      name: 03_Clam_Abyss_4
       rect:
         serializedVersion: 2
-        x: 166
+        x: 128
         y: 64
-        width: 21
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5cdf50fbe28e8d630800000000000000
-      internalID: 3952163960488590789
+      spriteID: 93c3f60673edac942bb60d56e2675f02
+      internalID: 193776534
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_6
+      name: 03_Clam_Abyss_5
       rect:
         serializedVersion: 2
-        x: 6
-        y: 31
-        width: 21
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e82dc987a217be5f0800000000000000
-      internalID: -726362487664094578
+      spriteID: e791a67a096252249929b74f74ba985a
+      internalID: 664082556
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_7
+      name: 03_Clam_Abyss_6
       rect:
         serializedVersion: 2
-        x: 38
+        x: 0
         y: 32
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ca80ae96a9f8bf420800000000000000
-      internalID: 2664881497884461228
+      spriteID: 45aec861b98fa1b47a8912d668810fbd
+      internalID: -47156126
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_8
+      name: 03_Clam_Abyss_7
       rect:
         serializedVersion: 2
-        x: 70
+        x: 32
         y: 32
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f3e165a0a08bc5130800000000000000
-      internalID: 3556920158978448959
+      spriteID: 06a17604217449847b957edac0aacca9
+      internalID: 1459407701
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_9
+      name: 03_Clam_Abyss_8
       rect:
         serializedVersion: 2
-        x: 102
+        x: 64
         y: 32
-        width: 21
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 078bfc7b8cff29e90800000000000000
-      internalID: -7020267631574796176
+      spriteID: 5c412669f35f66946aa1d94c44acdbb7
+      internalID: 1715996228
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_10
+      name: 03_Clam_Abyss_9
       rect:
         serializedVersion: 2
-        x: 134
+        x: 96
         y: 32
-        width: 21
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 44f4d99f574b38d00800000000000000
-      internalID: 973820363234168644
+      spriteID: 4119c22398ab1234c86a93faf8fcab43
+      internalID: 306733294
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_11
+      name: 03_Clam_Abyss_10
       rect:
         serializedVersion: 2
-        x: 166
+        x: 128
         y: 32
-        width: 21
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 69cc813fe9643f650800000000000000
-      internalID: 6265429155099757718
+      spriteID: a6f77dfc39b30bf41949e5b3a3732148
+      internalID: -1061678586
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_12
+      name: 03_Clam_Abyss_11
       rect:
         serializedVersion: 2
-        x: 6
-        y: 0
-        width: 21
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bf3ba6cbbd6581620800000000000000
-      internalID: 2745039474641253371
+      spriteID: b698687cc0b56e44b8c3600e0687ddd7
+      internalID: 290803324
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_13
+      name: 03_Clam_Abyss_12
       rect:
         serializedVersion: 2
-        x: 38
+        x: 0
         y: 0
-        width: 21
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f779f3fef48bfa6c0800000000000000
-      internalID: -4129879679819606145
+      spriteID: 4cc415e3a51d59a4a8b6f89cd6bcc771
+      internalID: -2043954751
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_14
+      name: 03_Clam_Abyss_13
       rect:
         serializedVersion: 2
-        x: 70
+        x: 32
         y: 0
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5461a2728af986470800000000000000
-      internalID: 8388129850537940549
+      spriteID: 908f0452b90ccaa489f78d4515f90eb4
+      internalID: -1786960153
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_15
+      name: 03_Clam_Abyss_14
       rect:
         serializedVersion: 2
-        x: 102
+        x: 64
         y: 0
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 45ae828a320a5b2d0800000000000000
-      internalID: -3263526279954503084
+      spriteID: d691bca6b3ee76641b6ff6e7a5db5e26
+      internalID: -2024642779
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_16
+      name: 03_Clam_Abyss_15
       rect:
         serializedVersion: 2
-        x: 134
+        x: 96
         y: 0
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 91613022901cb5f20800000000000000
-      internalID: 3412533387632776729
+      spriteID: 073cdd8c51ddfcc4699242c4393e76c9
+      internalID: -1082600936
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_AbyssClam_Normal-sheet_17
+      name: 03_Clam_Abyss_16
       rect:
         serializedVersion: 2
-        x: 166
+        x: 128
         y: 0
-        width: 21
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1f3fc01bd07a14c20800000000000000
-      internalID: 3189013688401851377
+      spriteID: 7cce02a9362f98744972452c0ceb8e9d
+      internalID: 346117468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_Clam_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e3c409d35c236544b4386e2004d154f
+      internalID: 1261904176
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 638d9c917e3dc1e47b3f4cbac8ac22d0
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      03_AbyssClam_Normal-sheet_0: -9108521712859346966
-      03_AbyssClam_Normal-sheet_1: -9063231417370450636
-      03_AbyssClam_Normal-sheet_10: 973820363234168644
-      03_AbyssClam_Normal-sheet_11: 6265429155099757718
-      03_AbyssClam_Normal-sheet_12: 2745039474641253371
-      03_AbyssClam_Normal-sheet_13: -4129879679819606145
-      03_AbyssClam_Normal-sheet_14: 8388129850537940549
-      03_AbyssClam_Normal-sheet_15: -3263526279954503084
-      03_AbyssClam_Normal-sheet_16: 3412533387632776729
-      03_AbyssClam_Normal-sheet_17: 3189013688401851377
-      03_AbyssClam_Normal-sheet_2: 2835955591317301026
-      03_AbyssClam_Normal-sheet_3: 1272126061382274440
-      03_AbyssClam_Normal-sheet_4: 9119918118887443140
-      03_AbyssClam_Normal-sheet_5: 3952163960488590789
-      03_AbyssClam_Normal-sheet_6: -726362487664094578
-      03_AbyssClam_Normal-sheet_7: 2664881497884461228
-      03_AbyssClam_Normal-sheet_8: 3556920158978448959
-      03_AbyssClam_Normal-sheet_9: -7020267631574796176
+      03_Clam_Abyss_0: -2061586528
+      03_Clam_Abyss_1: -1528476228
+      03_Clam_Abyss_10: -1061678586
+      03_Clam_Abyss_11: 290803324
+      03_Clam_Abyss_12: -2043954751
+      03_Clam_Abyss_13: -1786960153
+      03_Clam_Abyss_14: -2024642779
+      03_Clam_Abyss_15: -1082600936
+      03_Clam_Abyss_16: 346117468
+      03_Clam_Abyss_17: 1261904176
+      03_Clam_Abyss_2: -656862677
+      03_Clam_Abyss_3: -1864206370
+      03_Clam_Abyss_4: 193776534
+      03_Clam_Abyss_5: 664082556
+      03_Clam_Abyss_6: -47156126
+      03_Clam_Abyss_7: 1459407701
+      03_Clam_Abyss_8: 1715996228
+      03_Clam_Abyss_9: 306733294
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

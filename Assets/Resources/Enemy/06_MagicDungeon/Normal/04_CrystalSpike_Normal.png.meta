@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_0
+      name: 04_CrystalSpike_Normal_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 63
-        width: 25
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7869b662610ba35a0800000000000000
-      internalID: -6540721899621869945
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 36
+        x: 0
         y: 64
-        width: 25
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: f31bab1ecbb93d050800000000000000
-      internalID: 5824169978663448895
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_2
-      rect:
-        serializedVersion: 2
-        x: 69
-        y: 64
-        width: 23
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 33471ea4802203b50800000000000000
-      internalID: 6570789275344925747
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_3
-      rect:
-        serializedVersion: 2
-        x: 70
-        y: 31
-        width: 23
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d2f281d76fb262a40800000000000000
-      internalID: 5343006345582358317
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_4
-      rect:
-        serializedVersion: 2
-        x: 101
-        y: 64
-        width: 23
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: bf2388d5317a76ce0800000000000000
-      internalID: -1411976256541936901
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_5
-      rect:
-        serializedVersion: 2
-        x: 101
-        y: 32
-        width: 22
+        width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4df6c677012b1bbe0800000000000000
-      internalID: -1463192620125884460
+      spriteID: 2f298e339d2019841b7ee25e198cfb95
+      internalID: -18916065
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_6
+      name: 04_CrystalSpike_Normal_1
       rect:
         serializedVersion: 2
-        x: 133
-        y: 58
-        width: 23
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3d6325646b5699b40800000000000000
-      internalID: 5447497057819571923
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_7
-      rect:
-        serializedVersion: 2
-        x: 165
+        x: 32
         y: 64
-        width: 23
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b7e4f03d510003a20800000000000000
-      internalID: 3039929842210393723
+      spriteID: d92731af7b439514f82bf480f302fd21
+      internalID: -1013125094
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_8
+      name: 04_CrystalSpike_Normal_2
       rect:
         serializedVersion: 2
-        x: 4
-        y: 31
-        width: 25
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8227741f0d903fd80800000000000000
-      internalID: -8218214102015184344
+      spriteID: 9882cb0df2f3e9840b7c7e436701eee8
+      internalID: 1753552332
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_9
+      name: 04_CrystalSpike_Normal_3
       rect:
         serializedVersion: 2
-        x: 36
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9407a837110fbd1489600624e32062bb
+      internalID: 1427152354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_CrystalSpike_Normal_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0823084d92d0e4c8b5f34f5cfd49e9
+      internalID: -1119690444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_CrystalSpike_Normal_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b8799dc87dbc04ca18c01e665783ed
+      internalID: -875361185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_CrystalSpike_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 32
-        width: 25
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5e0b10ccfd5b647d0800000000000000
-      internalID: -2934458134380302107
+      spriteID: 54d56af996dcc3c408d1a2f0016575b9
+      internalID: 851800888
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_10
+      name: 04_CrystalSpike_Normal_7
       rect:
         serializedVersion: 2
-        x: 132
+        x: 32
         y: 32
-        width: 23
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d964512eedd7b4480800000000000000
-      internalID: -8913892641220508003
+      spriteID: 53e473fa2f7fd4d46b38556f6adc42f8
+      internalID: 587887547
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_11
+      name: 04_CrystalSpike_Normal_8
       rect:
         serializedVersion: 2
-        x: 165
+        x: 64
         y: 32
-        width: 23
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ff18d8c92b81d4c70800000000000000
-      internalID: 8956842389319549439
+      spriteID: 50a15091013589743bfdc86330a91b38
+      internalID: 281364693
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_12
+      name: 04_CrystalSpike_Normal_9
       rect:
         serializedVersion: 2
-        x: 4
-        y: 0
-        width: 25
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f889441171a01ceb0800000000000000
-      internalID: -4701465441807853425
+      spriteID: 30a866e7926760f489fb4c4a995ebaeb
+      internalID: -1052262065
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_13
+      name: 04_CrystalSpike_Normal_10
       rect:
         serializedVersion: 2
-        x: 35
-        y: 0
-        width: 27
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 75aee265d0b090700800000000000000
-      internalID: 506948584964287063
+      spriteID: b0d766730fc435d46bf0971c4de6433b
+      internalID: -692207275
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_14
+      name: 04_CrystalSpike_Normal_11
       rect:
         serializedVersion: 2
-        x: 68
-        y: 0
-        width: 25
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 17289dbc75b3fc570800000000000000
-      internalID: 8489069070884897393
+      spriteID: 5758f71062b274c428be7d96bf990460
+      internalID: -1730937042
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_15
+      name: 04_CrystalSpike_Normal_12
       rect:
         serializedVersion: 2
-        x: 100
+        x: 0
         y: 0
-        width: 25
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: dc98329a6d6d19d90800000000000000
-      internalID: -7092651720682796595
+      spriteID: 2b5a9e75bf4b9f549b61d38ea16145df
+      internalID: -1161733074
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_16
+      name: 04_CrystalSpike_Normal_13
       rect:
         serializedVersion: 2
-        x: 132
+        x: 32
         y: 0
-        width: 25
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d2db2804ab681a230800000000000000
-      internalID: 3648345307651161389
+      spriteID: 6285e09707455824a9ff5ff2c93cdb2e
+      internalID: 2127650416
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_CrystalSpike_Normal-sheet_17
+      name: 04_CrystalSpike_Normal_14
       rect:
         serializedVersion: 2
-        x: 165
+        x: 64
         y: 0
-        width: 23
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f0ba90e8442ed31a0800000000000000
-      internalID: -6828052675955152113
+      spriteID: d35988eab0c84994bbf6476fd039ed5e
+      internalID: -1405189872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_CrystalSpike_Normal_15
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cded807f9edb6a8479a7e45c3ab36609
+      internalID: 300415165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_CrystalSpike_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ac1b22fbb466f45bcc4e4142b6e1cd
+      internalID: -2038951078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_CrystalSpike_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 656eae9d541f36b4daa409bfb1f609aa
+      internalID: 1541311185
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: d10e9eccb87e2c6429de68183152ca0d
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      04_CrystalSpike_Normal-sheet_0: -6540721899621869945
-      04_CrystalSpike_Normal-sheet_1: 5824169978663448895
-      04_CrystalSpike_Normal-sheet_10: -8913892641220508003
-      04_CrystalSpike_Normal-sheet_11: 8956842389319549439
-      04_CrystalSpike_Normal-sheet_12: -4701465441807853425
-      04_CrystalSpike_Normal-sheet_13: 506948584964287063
-      04_CrystalSpike_Normal-sheet_14: 8489069070884897393
-      04_CrystalSpike_Normal-sheet_15: -7092651720682796595
-      04_CrystalSpike_Normal-sheet_16: 3648345307651161389
-      04_CrystalSpike_Normal-sheet_17: -6828052675955152113
-      04_CrystalSpike_Normal-sheet_2: 6570789275344925747
-      04_CrystalSpike_Normal-sheet_3: 5343006345582358317
-      04_CrystalSpike_Normal-sheet_4: -1411976256541936901
-      04_CrystalSpike_Normal-sheet_5: -1463192620125884460
-      04_CrystalSpike_Normal-sheet_6: 5447497057819571923
-      04_CrystalSpike_Normal-sheet_7: 3039929842210393723
-      04_CrystalSpike_Normal-sheet_8: -8218214102015184344
-      04_CrystalSpike_Normal-sheet_9: -2934458134380302107
+      04_CrystalSpike_Normal_0: -18916065
+      04_CrystalSpike_Normal_1: -1013125094
+      04_CrystalSpike_Normal_10: -692207275
+      04_CrystalSpike_Normal_11: -1730937042
+      04_CrystalSpike_Normal_12: -1161733074
+      04_CrystalSpike_Normal_13: 2127650416
+      04_CrystalSpike_Normal_14: -1405189872
+      04_CrystalSpike_Normal_15: 300415165
+      04_CrystalSpike_Normal_16: -2038951078
+      04_CrystalSpike_Normal_17: 1541311185
+      04_CrystalSpike_Normal_2: 1753552332
+      04_CrystalSpike_Normal_3: 1427152354
+      04_CrystalSpike_Normal_4: -1119690444
+      04_CrystalSpike_Normal_5: -875361185
+      04_CrystalSpike_Normal_6: 851800888
+      04_CrystalSpike_Normal_7: 587887547
+      04_CrystalSpike_Normal_8: 281364693
+      04_CrystalSpike_Normal_9: -1052262065
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

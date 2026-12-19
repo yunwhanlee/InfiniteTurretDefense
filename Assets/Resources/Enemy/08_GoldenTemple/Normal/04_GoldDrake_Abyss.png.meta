@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_0
+      name: 04_GoldDrake_Abyss_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 65
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6c33b5b24e8c44400800000000000000
-      internalID: 307591556873532358
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 38
-        y: 65
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2545900bf8a5648c0800000000000000
-      internalID: -4015422444573993902
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_2
-      rect:
-        serializedVersion: 2
-        x: 70
-        y: 65
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ebef26c3710cd2b70800000000000000
-      internalID: 8875961646647017150
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_3
-      rect:
-        serializedVersion: 2
-        x: 102
+        x: 0
         y: 64
-        width: 20
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3f12fe4426a396680800000000000000
-      internalID: -8761407406334860813
+      spriteID: 85504be805506104399cac165f4b61a6
+      internalID: 479499178
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_4
+      name: 04_GoldDrake_Abyss_1
       rect:
         serializedVersion: 2
-        x: 134
+        x: 32
         y: 64
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e410c42003fbecb90800000000000000
-      internalID: -7219622939710455474
+      spriteID: 39e80b04d72ba7d46af9b67e1ce6b45b
+      internalID: -2179435
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_5
+      name: 04_GoldDrake_Abyss_2
       rect:
         serializedVersion: 2
-        x: 167
+        x: 64
         y: 64
-        width: 19
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 20d63468922e0d1d0800000000000000
-      internalID: -3327911456652694270
+      spriteID: 999bc5a1df3975740864e8ae756ce54d
+      internalID: -2004759377
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_6
+      name: 04_GoldDrake_Abyss_3
       rect:
         serializedVersion: 2
-        x: 6
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c4d851d4dce6cf4bbe1547de15bac8d
+      internalID: -350809545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_GoldDrake_Abyss_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae19a8a413afc0445ad03b9df07bdaf1
+      internalID: -431006619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_GoldDrake_Abyss_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 263718a782eda874a841d6512834903e
+      internalID: 1650433314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_GoldDrake_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 32
-        width: 20
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cf400902053126650800000000000000
-      internalID: 6224558869844067580
+      spriteID: f93973261df874f468408578fe376b97
+      internalID: 1296177859
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_7
+      name: 04_GoldDrake_Abyss_7
       rect:
         serializedVersion: 2
-        x: 38
-        y: 33
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b127bde6768ebe5f0800000000000000
-      internalID: -726231383951052261
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_8
-      rect:
-        serializedVersion: 2
-        x: 69
-        y: 33
-        width: 22
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 31fe89887dc03cef0800000000000000
-      internalID: -89213447768051949
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_9
-      rect:
-        serializedVersion: 2
-        x: 102
+        x: 32
         y: 32
-        width: 20
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d63cd52cc9555fdc0800000000000000
-      internalID: -3605881794876030099
+      spriteID: 920d72d0d418a5e4c856320da0064178
+      internalID: 163938542
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_10
+      name: 04_GoldDrake_Abyss_8
       rect:
         serializedVersion: 2
-        x: 134
+        x: 64
         y: 32
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 02a788f989a0301c0800000000000000
-      internalID: -4538772348831499744
+      spriteID: 324415c45ff3c884d804860d5eb86a57
+      internalID: -275646018
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_11
+      name: 04_GoldDrake_Abyss_9
       rect:
         serializedVersion: 2
-        x: 167
+        x: 96
         y: 32
-        width: 18
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 70dbd6a3cc139ec80800000000000000
-      internalID: -8293042485602697977
+      spriteID: f6fd3b0fc858c5b41971dd4be7028b63
+      internalID: -2103085772
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_12
+      name: 04_GoldDrake_Abyss_10
       rect:
         serializedVersion: 2
-        x: 5
-        y: 1
-        width: 22
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5be864d93a767db30800000000000000
-      internalID: 4312029120646516405
+      spriteID: 6f68814a5cb0dc64ab57407c7098dbdc
+      internalID: 7792134
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_13
+      name: 04_GoldDrake_Abyss_11
       rect:
         serializedVersion: 2
-        x: 37
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dfba5663fe7a4046b7eabde671f5eb4
+      internalID: -1306332074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_GoldDrake_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 0
-        width: 22
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3160811caa725bda0800000000000000
-      internalID: -5929789720025889261
+      spriteID: 3b574617507828f4891df96d864e9608
+      internalID: -1355744990
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_14
+      name: 04_GoldDrake_Abyss_13
       rect:
         serializedVersion: 2
-        x: 71
+        x: 32
         y: 0
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0fdb37296130a9cc0800000000000000
-      internalID: -3703644348077589008
+      spriteID: db159d5fd1ad03c4596a2466b325e6a4
+      internalID: 20767638
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_15
+      name: 04_GoldDrake_Abyss_14
       rect:
         serializedVersion: 2
-        x: 104
+        x: 64
         y: 0
-        width: 18
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4cf60561d592981e0800000000000000
-      internalID: -2195177863583338556
+      spriteID: e66172662472c434aa62176bc70bc007
+      internalID: -1440275478
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_16
+      name: 04_GoldDrake_Abyss_15
       rect:
         serializedVersion: 2
-        x: 133
+        x: 96
         y: 0
-        width: 22
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c135d82a41756ee30800000000000000
-      internalID: 4532405821133116188
+      spriteID: 45ccfc544de72e645a0f12f3fd982567
+      internalID: 742012718
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_GoldDrake_Abyss-sheet_17
+      name: 04_GoldDrake_Abyss_16
       rect:
         serializedVersion: 2
-        x: 164
+        x: 128
         y: 0
-        width: 22
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 22fd9b9aa47c5c6d0800000000000000
-      internalID: -2970749255691935966
+      spriteID: caf462769171bc94fad1c9935afd6fb9
+      internalID: -1407513773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_GoldDrake_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b49e04371ae97ae4dabd4d3f249571b5
+      internalID: -1801247299
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a0d0030457b80944283de7879da40577
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      04_GoldDrake_Abyss-sheet_0: 307591556873532358
-      04_GoldDrake_Abyss-sheet_1: -4015422444573993902
-      04_GoldDrake_Abyss-sheet_10: -4538772348831499744
-      04_GoldDrake_Abyss-sheet_11: -8293042485602697977
-      04_GoldDrake_Abyss-sheet_12: 4312029120646516405
-      04_GoldDrake_Abyss-sheet_13: -5929789720025889261
-      04_GoldDrake_Abyss-sheet_14: -3703644348077589008
-      04_GoldDrake_Abyss-sheet_15: -2195177863583338556
-      04_GoldDrake_Abyss-sheet_16: 4532405821133116188
-      04_GoldDrake_Abyss-sheet_17: -2970749255691935966
-      04_GoldDrake_Abyss-sheet_2: 8875961646647017150
-      04_GoldDrake_Abyss-sheet_3: -8761407406334860813
-      04_GoldDrake_Abyss-sheet_4: -7219622939710455474
-      04_GoldDrake_Abyss-sheet_5: -3327911456652694270
-      04_GoldDrake_Abyss-sheet_6: 6224558869844067580
-      04_GoldDrake_Abyss-sheet_7: -726231383951052261
-      04_GoldDrake_Abyss-sheet_8: -89213447768051949
-      04_GoldDrake_Abyss-sheet_9: -3605881794876030099
+      04_GoldDrake_Abyss_0: 479499178
+      04_GoldDrake_Abyss_1: -2179435
+      04_GoldDrake_Abyss_10: 7792134
+      04_GoldDrake_Abyss_11: -1306332074
+      04_GoldDrake_Abyss_12: -1355744990
+      04_GoldDrake_Abyss_13: 20767638
+      04_GoldDrake_Abyss_14: -1440275478
+      04_GoldDrake_Abyss_15: 742012718
+      04_GoldDrake_Abyss_16: -1407513773
+      04_GoldDrake_Abyss_17: -1801247299
+      04_GoldDrake_Abyss_2: -2004759377
+      04_GoldDrake_Abyss_3: -350809545
+      04_GoldDrake_Abyss_4: -431006619
+      04_GoldDrake_Abyss_5: 1650433314
+      04_GoldDrake_Abyss_6: 1296177859
+      04_GoldDrake_Abyss_7: 163938542
+      04_GoldDrake_Abyss_8: -275646018
+      04_GoldDrake_Abyss_9: -2103085772
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

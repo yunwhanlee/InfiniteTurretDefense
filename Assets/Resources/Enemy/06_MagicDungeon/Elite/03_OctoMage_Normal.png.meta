@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_0
+      name: 03_OctoMage_Normal_0
       rect:
         serializedVersion: 2
-        x: 3
-        y: 63
-        width: 25
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5142e5b1354025100800000000000000
-      internalID: 95143297116152853
+      spriteID: cf2d9b88d34437f499ed930d0891b2aa
+      internalID: -1780118700
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_1
+      name: 03_OctoMage_Normal_1
       rect:
         serializedVersion: 2
-        x: 35
-        y: 63
-        width: 25
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2037f54cfc0ee8e50800000000000000
-      internalID: 6813630469215580930
+      spriteID: 5e1a3a84a92b37f40ba4070049f6e3c3
+      internalID: -1020151785
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_2
+      name: 03_OctoMage_Normal_2
       rect:
         serializedVersion: 2
-        x: 68
-        y: 63
-        width: 24
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8136cab5d2c1f14d0800000000000000
-      internalID: -3161777432253668584
+      spriteID: 01c50c36d4c82d84c85e368d2faf3d4d
+      internalID: -1314645245
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_3
+      name: 03_OctoMage_Normal_3
       rect:
         serializedVersion: 2
-        x: 100
-        y: 63
-        width: 24
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a02b01cfe89805840800000000000000
-      internalID: 5210816016074977802
+      spriteID: e465c70b2a3656c4ca1dd7c1cd355a5a
+      internalID: 1497018900
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_4
+      name: 03_OctoMage_Normal_4
       rect:
         serializedVersion: 2
-        x: 132
-        y: 72
-        width: 24
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ac4bbe5dd84e58d70800000000000000
-      internalID: 9044886724474025162
+      spriteID: 5895c295c3cd01e41b1d6c4d9e70bc3c
+      internalID: 1450309025
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_5
+      name: 03_OctoMage_Normal_5
       rect:
         serializedVersion: 2
-        x: 164
-        y: 63
-        width: 25
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c96116627de590a70800000000000000
-      internalID: 8793664025572480668
+      spriteID: 34ca159da018bb34f8a48359282bcf99
+      internalID: -581721396
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_6
+      name: 03_OctoMage_Normal_6
       rect:
         serializedVersion: 2
-        x: 3
-        y: 31
-        width: 25
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b5ba5d832aeec1880800000000000000
-      internalID: -8638767604697814181
+      spriteID: 374e33ffbef6f2844a335dcbb3a48a92
+      internalID: -728856781
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_7
+      name: 03_OctoMage_Normal_7
       rect:
         serializedVersion: 2
-        x: 35
-        y: 31
-        width: 24
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d50523b1cab5a1bd0800000000000000
-      internalID: -2658711835260071843
+      spriteID: 433abb9f2bfa49f4b9732bd48095bb1f
+      internalID: -1722257847
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_8
+      name: 03_OctoMage_Normal_8
       rect:
         serializedVersion: 2
-        x: 67
-        y: 31
-        width: 25
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 45e7eb1b6b4bab8d0800000000000000
-      internalID: -2829750719089836460
+      spriteID: daad3a89daaeabf4e9302db1fe541a7a
+      internalID: -1798743955
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_9
+      name: 03_OctoMage_Normal_9
       rect:
         serializedVersion: 2
-        x: 99
-        y: 31
-        width: 26
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c6961d7c3bbf2bd70800000000000000
-      internalID: 9057578550165596524
+      spriteID: 42b37315b8c069a4a96aa17bd3771d24
+      internalID: -1638037112
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_10
+      name: 03_OctoMage_Normal_10
       rect:
         serializedVersion: 2
-        x: 131
-        y: 31
-        width: 26
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 61bcbdd85f5709050800000000000000
-      internalID: 5805269617187998486
+      spriteID: 00eced8665733604b9cd5a2a726fc1e2
+      internalID: 1694994854
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_11
+      name: 03_OctoMage_Normal_11
       rect:
         serializedVersion: 2
-        x: 163
-        y: 31
-        width: 26
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 19598c455db9e94d0800000000000000
-      internalID: -3125889750795774575
+      spriteID: 6684627d78f863043949b08e083b9cd4
+      internalID: 1645281614
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_12
+      name: 03_OctoMage_Normal_12
       rect:
         serializedVersion: 2
-        x: 3
+        x: 0
         y: 0
-        width: 25
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 684df6d32c374d4e0800000000000000
-      internalID: -1957812659907734394
+      spriteID: 9cb4e8923f2651a499fdfe77ea611b8e
+      internalID: 522575877
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_13
+      name: 03_OctoMage_Normal_13
       rect:
         serializedVersion: 2
-        x: 35
+        x: 32
         y: 0
-        width: 25
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fc4f4f17931f9b120800000000000000
-      internalID: 2430238702970401999
+      spriteID: 7fd9a05e73de45b439ebb61c168a02d3
+      internalID: 819638002
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_14
+      name: 03_OctoMage_Normal_14
       rect:
         serializedVersion: 2
-        x: 66
+        x: 64
         y: 0
-        width: 26
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 57e520e54f8679fd0800000000000000
-      internalID: -2335282483009790347
+      spriteID: f1116b6296b161d4aa09fb80ad73e838
+      internalID: -476738206
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_15
+      name: 03_OctoMage_Normal_15
       rect:
         serializedVersion: 2
-        x: 97
+        x: 96
         y: 0
-        width: 28
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aad7febf76f874970800000000000000
-      internalID: 8739111278706916778
+      spriteID: e5adb15d6610aeb479a2da66c41765bc
+      internalID: -1280171385
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_16
+      name: 03_OctoMage_Normal_16
       rect:
         serializedVersion: 2
         x: 128
         y: 0
-        width: 30
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d52d2bbcefff543c0800000000000000
-      internalID: -4375809993116298659
+      spriteID: 285eddb3ed694d348a57789747c7192c
+      internalID: -690001576
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 03_OctoMage_Normal-sheet_17
+      name: 03_OctoMage_Normal_17
       rect:
         serializedVersion: 2
-        x: 161
+        x: 160
         y: 0
-        width: 30
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a24c9bfe05dd5e000800000000000000
-      internalID: 64701109355791402
+      spriteID: c818d4c702e405747be0cbb99bebefeb
+      internalID: 514338374
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: f2c67bf386cd22146a9c83f763db3c2a
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      03_OctoMage_Normal-sheet_0: 95143297116152853
-      03_OctoMage_Normal-sheet_1: 6813630469215580930
-      03_OctoMage_Normal-sheet_10: 5805269617187998486
-      03_OctoMage_Normal-sheet_11: -3125889750795774575
-      03_OctoMage_Normal-sheet_12: -1957812659907734394
-      03_OctoMage_Normal-sheet_13: 2430238702970401999
-      03_OctoMage_Normal-sheet_14: -2335282483009790347
-      03_OctoMage_Normal-sheet_15: 8739111278706916778
-      03_OctoMage_Normal-sheet_16: -4375809993116298659
-      03_OctoMage_Normal-sheet_17: 64701109355791402
-      03_OctoMage_Normal-sheet_2: -3161777432253668584
-      03_OctoMage_Normal-sheet_3: 5210816016074977802
-      03_OctoMage_Normal-sheet_4: 9044886724474025162
-      03_OctoMage_Normal-sheet_5: 8793664025572480668
-      03_OctoMage_Normal-sheet_6: -8638767604697814181
-      03_OctoMage_Normal-sheet_7: -2658711835260071843
-      03_OctoMage_Normal-sheet_8: -2829750719089836460
-      03_OctoMage_Normal-sheet_9: 9057578550165596524
+      03_OctoMage_Normal_0: -1780118700
+      03_OctoMage_Normal_1: -1020151785
+      03_OctoMage_Normal_10: 1694994854
+      03_OctoMage_Normal_11: 1645281614
+      03_OctoMage_Normal_12: 522575877
+      03_OctoMage_Normal_13: 819638002
+      03_OctoMage_Normal_14: -476738206
+      03_OctoMage_Normal_15: -1280171385
+      03_OctoMage_Normal_16: -690001576
+      03_OctoMage_Normal_17: 514338374
+      03_OctoMage_Normal_2: -1314645245
+      03_OctoMage_Normal_3: 1497018900
+      03_OctoMage_Normal_4: 1450309025
+      03_OctoMage_Normal_5: -581721396
+      03_OctoMage_Normal_6: -728856781
+      03_OctoMage_Normal_7: -1722257847
+      03_OctoMage_Normal_8: -1798743955
+      03_OctoMage_Normal_9: -1638037112
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

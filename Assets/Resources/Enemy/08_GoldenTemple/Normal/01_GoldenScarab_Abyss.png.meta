@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_0
+      name: 01_GoldenScarab_Abyss_0
       rect:
         serializedVersion: 2
-        x: 7
+        x: 0
         y: 64
-        width: 18
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 86dfd2f9f216852c0800000000000000
-      internalID: -4442694175239045784
+      spriteID: ff658c711e5fdbc4cb89f5e813cbed90
+      internalID: 1506252271
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_1
+      name: 01_GoldenScarab_Abyss_1
       rect:
         serializedVersion: 2
-        x: 39
+        x: 32
         y: 64
-        width: 19
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c660018cb831ff270800000000000000
-      internalID: 8286363330462877292
+      spriteID: 6ab35de8f9be34349ad1be76de7b8196
+      internalID: -805211159
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_2
+      name: 01_GoldenScarab_Abyss_2
       rect:
         serializedVersion: 2
-        x: 71
-        y: 65
-        width: 19
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2a73056d2395e6bf0800000000000000
-      internalID: -329227647872649310
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_3
-      rect:
-        serializedVersion: 2
-        x: 103
+        x: 64
         y: 64
-        width: 19
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 314f78d4d3f8132d0800000000000000
-      internalID: -3300699558429330413
+      spriteID: cb8b0cabaaea2094fad590deb7582147
+      internalID: -64108618
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_4
+      name: 01_GoldenScarab_Abyss_3
       rect:
         serializedVersion: 2
-        x: 135
+        x: 96
         y: 64
-        width: 18
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6157400ff9870efc0800000000000000
-      internalID: -3467639084753324778
+      spriteID: 56f671ff726655c4cbd065e1ceb4a011
+      internalID: 1764359718
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_5
+      name: 01_GoldenScarab_Abyss_4
       rect:
         serializedVersion: 2
-        x: 167
+        x: 128
         y: 64
-        width: 18
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c707041030ea32910800000000000000
-      internalID: 1811482803062206588
+      spriteID: 8184ed105fabc284984d657460d39636
+      internalID: 584924646
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_6
+      name: 01_GoldenScarab_Abyss_5
       rect:
         serializedVersion: 2
-        x: 7
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aec2e1fa948aff641af0fa01eaf85e19
+      internalID: -1052294248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenScarab_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 32
-        width: 18
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fde425545534312e0800000000000000
-      internalID: -2156305763066032417
+      spriteID: da10848c5f1c14e42bdbf539b5a35ea3
+      internalID: -942443395
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_7
+      name: 01_GoldenScarab_Abyss_7
       rect:
         serializedVersion: 2
-        x: 38
-        y: 33
-        width: 19
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2fe370faeacaec130800000000000000
-      internalID: 3588995819321638642
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_8
-      rect:
-        serializedVersion: 2
-        x: 69
-        y: 34
-        width: 20
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0c37fc4bcd7caa700800000000000000
-      internalID: 552473655046534080
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_9
-      rect:
-        serializedVersion: 2
-        x: 102
-        y: 35
-        width: 19
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 61dd5fad461568960800000000000000
-      internalID: 7603854514473786646
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_10
-      rect:
-        serializedVersion: 2
-        x: 134
-        y: 34
-        width: 19
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9a03df3ebc85c5330800000000000000
-      internalID: 3700930626518331561
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_11
-      rect:
-        serializedVersion: 2
-        x: 167
+        x: 32
         y: 32
-        width: 18
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6842f1427ae2a7380800000000000000
-      internalID: -8972808012181855098
+      spriteID: 95b5011fec1374843a338ba1a2d0c89a
+      internalID: -1468663466
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_12
+      name: 01_GoldenScarab_Abyss_8
       rect:
         serializedVersion: 2
-        x: 6
-        y: 1
-        width: 18
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e83008fd04e307590800000000000000
-      internalID: -7678568916318157938
+      spriteID: af5e711765998c94899d9c579e80760c
+      internalID: 757748085
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_13
+      name: 01_GoldenScarab_Abyss_9
       rect:
         serializedVersion: 2
-        x: 37
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab6840ba9584b1e418c5deefac53f0f5
+      internalID: 295466652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenScarab_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f25c5828848f4749977fc21ef52240b
+      internalID: 619025084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenScarab_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4afb9d8ab0e976479e7e12896c9f413
+      internalID: 377926950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenScarab_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 0
-        width: 19
-        height: 12
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c806bd289e77144a0800000000000000
-      internalID: -6610870933196676980
+      spriteID: 884fda19540121946a826c4512827b76
+      internalID: 296563842
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_14
+      name: 01_GoldenScarab_Abyss_13
       rect:
         serializedVersion: 2
-        x: 71
+        x: 32
         y: 0
-        width: 17
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d4f9eb65ac6afb7a0800000000000000
-      internalID: -6359180760854913203
+      spriteID: 21a3049b7b8798b4bb925a8d8e9a427b
+      internalID: 2063759474
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_15
+      name: 01_GoldenScarab_Abyss_14
       rect:
         serializedVersion: 2
-        x: 103
+        x: 64
         y: 0
-        width: 17
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cce6123fc439d5390800000000000000
-      internalID: -7827938618594201908
+      spriteID: 0eb6859ccb4c1364bbc7b643333f4505
+      internalID: -1650260456
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_16
+      name: 01_GoldenScarab_Abyss_15
       rect:
         serializedVersion: 2
-        x: 134
+        x: 96
         y: 0
-        width: 18
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a3b3fe483bf1fce80800000000000000
-      internalID: -8156265544254801094
+      spriteID: d498c0c257906d8458ce2075e06ad0b3
+      internalID: 1899835227
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_GoldenScarab_Abyss-sheet_17
+      name: 01_GoldenScarab_Abyss_16
       rect:
         serializedVersion: 2
-        x: 165
+        x: 128
         y: 0
-        width: 19
-        height: 10
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b2ea4d8ba518bdf90800000000000000
-      internalID: -6927801375131390421
+      spriteID: 31dd9ddc0b12df643a2493e217df96a0
+      internalID: -3878231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_GoldenScarab_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51fd5c7d7771827488dd91fbe5f5e48a
+      internalID: -509295440
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 9f24957bcdc33444092f291d21af5f2d
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_GoldenScarab_Abyss-sheet_0: -4442694175239045784
-      01_GoldenScarab_Abyss-sheet_1: 8286363330462877292
-      01_GoldenScarab_Abyss-sheet_10: 3700930626518331561
-      01_GoldenScarab_Abyss-sheet_11: -8972808012181855098
-      01_GoldenScarab_Abyss-sheet_12: -7678568916318157938
-      01_GoldenScarab_Abyss-sheet_13: -6610870933196676980
-      01_GoldenScarab_Abyss-sheet_14: -6359180760854913203
-      01_GoldenScarab_Abyss-sheet_15: -7827938618594201908
-      01_GoldenScarab_Abyss-sheet_16: -8156265544254801094
-      01_GoldenScarab_Abyss-sheet_17: -6927801375131390421
-      01_GoldenScarab_Abyss-sheet_2: -329227647872649310
-      01_GoldenScarab_Abyss-sheet_3: -3300699558429330413
-      01_GoldenScarab_Abyss-sheet_4: -3467639084753324778
-      01_GoldenScarab_Abyss-sheet_5: 1811482803062206588
-      01_GoldenScarab_Abyss-sheet_6: -2156305763066032417
-      01_GoldenScarab_Abyss-sheet_7: 3588995819321638642
-      01_GoldenScarab_Abyss-sheet_8: 552473655046534080
-      01_GoldenScarab_Abyss-sheet_9: 7603854514473786646
+      01_GoldenScarab_Abyss_0: 1506252271
+      01_GoldenScarab_Abyss_1: -805211159
+      01_GoldenScarab_Abyss_10: 619025084
+      01_GoldenScarab_Abyss_11: 377926950
+      01_GoldenScarab_Abyss_12: 296563842
+      01_GoldenScarab_Abyss_13: 2063759474
+      01_GoldenScarab_Abyss_14: -1650260456
+      01_GoldenScarab_Abyss_15: 1899835227
+      01_GoldenScarab_Abyss_16: -3878231
+      01_GoldenScarab_Abyss_17: -509295440
+      01_GoldenScarab_Abyss_2: -64108618
+      01_GoldenScarab_Abyss_3: 1764359718
+      01_GoldenScarab_Abyss_4: 584924646
+      01_GoldenScarab_Abyss_5: -1052294248
+      01_GoldenScarab_Abyss_6: -942443395
+      01_GoldenScarab_Abyss_7: -1468663466
+      01_GoldenScarab_Abyss_8: 757748085
+      01_GoldenScarab_Abyss_9: 295466652
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

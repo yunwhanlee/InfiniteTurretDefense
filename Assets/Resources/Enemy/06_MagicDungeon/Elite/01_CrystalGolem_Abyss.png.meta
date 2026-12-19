@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_0
+      name: 01_CrystalGolem_Abyss_0
       rect:
         serializedVersion: 2
-        x: 1
-        y: 63
-        width: 30
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 47072295a94ad6260800000000000000
-      internalID: 7092505971005747316
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 35
+        x: 0
         y: 64
-        width: 25
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bd9831e47736d50f0800000000000000
-      internalID: -1126634967710594597
+      spriteID: 27e6b1a59d449b74599a8909d344c048
+      internalID: -727965625
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_2
+      name: 01_CrystalGolem_Abyss_1
       rect:
         serializedVersion: 2
-        x: 67
-        y: 65
-        width: 25
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bd8e090f0430e10e0800000000000000
-      internalID: -2297395182463555365
+      spriteID: bdac16e77818d90479f5229cd16afe5a
+      internalID: 1679862654
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_3
+      name: 01_CrystalGolem_Abyss_2
       rect:
         serializedVersion: 2
-        x: 98
-        y: 67
-        width: 27
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bfcba5b50e6f52880800000000000000
-      internalID: -8636225266947277573
+      spriteID: 378527ccdbc713b4a8f141e3ac8ccae2
+      internalID: 813614210
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_4
+      name: 01_CrystalGolem_Abyss_3
       rect:
         serializedVersion: 2
-        x: 129
-        y: 65
-        width: 27
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3adcb4308d4cf1490800000000000000
-      internalID: -7773277999770907229
+      spriteID: f090ee5159ba13140bf370cc89ceb582
+      internalID: -8543474
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_5
+      name: 01_CrystalGolem_Abyss_4
       rect:
         serializedVersion: 2
-        x: 161
-        y: 65
-        width: 27
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 501431454b7039530800000000000000
-      internalID: 3860437776672702725
+      spriteID: d2bf9ba49706b5749b81adeb7dd11eb4
+      internalID: 1418060002
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_6
+      name: 01_CrystalGolem_Abyss_5
       rect:
         serializedVersion: 2
-        x: 1
-        y: 31
-        width: 30
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 681638ee06009c3a0800000000000000
-      internalID: -6644779358890008186
+      spriteID: 4a4c942db06854d4291e8b23bef540ad
+      internalID: 501323430
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_7
+      name: 01_CrystalGolem_Abyss_6
       rect:
         serializedVersion: 2
-        x: 34
-        y: 33
-        width: 25
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1f2410a75f6d9af40800000000000000
-      internalID: 5740355549862642417
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_8
-      rect:
-        serializedVersion: 2
-        x: 66
-        y: 34
-        width: 27
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 08a7211ef9eb18d80800000000000000
-      internalID: -8250103448480875904
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_9
-      rect:
-        serializedVersion: 2
-        x: 98
-        y: 33
-        width: 26
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 57b7c9f18ac882d20800000000000000
-      internalID: 3254005384487926645
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_10
-      rect:
-        serializedVersion: 2
-        x: 131
+        x: 0
         y: 32
-        width: 27
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81d9e2a20b79550b0800000000000000
-      internalID: -5740515367136092904
+      spriteID: 08291ddd4ad51ae4abd7453d69bc0a7e
+      internalID: -1881569280
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_11
+      name: 01_CrystalGolem_Abyss_7
       rect:
         serializedVersion: 2
-        x: 163
+        x: 32
         y: 32
-        width: 26
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c8716604a5ccf4a50800000000000000
-      internalID: 6507644674573211532
+      spriteID: 2164cd8d347521e40bc06d7fc1f69c15
+      internalID: 1344745725
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_12
+      name: 01_CrystalGolem_Abyss_8
       rect:
         serializedVersion: 2
-        x: 1
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa44ce4480398e54ba8793ee727fe253
+      internalID: -147312686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_CrystalGolem_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e3a4d823282754489eb48f4535b7ed5
+      internalID: 39918363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_CrystalGolem_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb0a6a0510336714a96dcb39298ec7ad
+      internalID: 119513087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_CrystalGolem_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 582790c36ba4f8e409d80cb49f648d2e
+      internalID: -843906394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_CrystalGolem_Abyss_12
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 0
-        width: 30
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 771eb71f52a7eb090800000000000000
-      internalID: -8016835983289097865
+      spriteID: 0c629788f21fb4a45bcb3a37a46f6b80
+      internalID: -610797484
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_13
+      name: 01_CrystalGolem_Abyss_13
       rect:
         serializedVersion: 2
-        x: 35
-        y: 2
-        width: 25
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0519f37da3e5b1130800000000000000
-      internalID: 3538525539042038096
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_14
-      rect:
-        serializedVersion: 2
-        x: 68
+        x: 32
         y: 0
-        width: 23
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3edc8b971037df5f0800000000000000
-      internalID: -721293915135095325
+      spriteID: 1c1cacc059bd87f4ca3190bf3b72f434
+      internalID: 1423308791
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_15
+      name: 01_CrystalGolem_Abyss_14
       rect:
         serializedVersion: 2
-        x: 97
+        x: 64
         y: 0
-        width: 27
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9d5d00c2577e01480800000000000000
-      internalID: -8930383570640251431
+      spriteID: b0132edac2b94fa438eb925097eb2044
+      internalID: 2012867213
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_16
+      name: 01_CrystalGolem_Abyss_15
       rect:
         serializedVersion: 2
-        x: 129
+        x: 96
         y: 0
-        width: 30
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: efe3931a9e64fb130800000000000000
-      internalID: 3584661797656411902
+      spriteID: bd186d5ce8caed747848dee39c4e5155
+      internalID: -1056868133
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_CrystalGolem_Abyss-sheet_17
+      name: 01_CrystalGolem_Abyss_16
       rect:
         serializedVersion: 2
-        x: 161
+        x: 128
         y: 0
-        width: 30
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: cd8f1adfb52a95fa0800000000000000
-      internalID: -5811435328163940132
+      spriteID: a0196eb78550b7d4ebeda281fb29c631
+      internalID: 1653947651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_CrystalGolem_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3e2fcfbab043aa4185311faf4bfafff
+      internalID: -234952836
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: e7c2508654f643d459269ad4600bc3e7
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_CrystalGolem_Abyss-sheet_0: 7092505971005747316
-      01_CrystalGolem_Abyss-sheet_1: -1126634967710594597
-      01_CrystalGolem_Abyss-sheet_10: -5740515367136092904
-      01_CrystalGolem_Abyss-sheet_11: 6507644674573211532
-      01_CrystalGolem_Abyss-sheet_12: -8016835983289097865
-      01_CrystalGolem_Abyss-sheet_13: 3538525539042038096
-      01_CrystalGolem_Abyss-sheet_14: -721293915135095325
-      01_CrystalGolem_Abyss-sheet_15: -8930383570640251431
-      01_CrystalGolem_Abyss-sheet_16: 3584661797656411902
-      01_CrystalGolem_Abyss-sheet_17: -5811435328163940132
-      01_CrystalGolem_Abyss-sheet_2: -2297395182463555365
-      01_CrystalGolem_Abyss-sheet_3: -8636225266947277573
-      01_CrystalGolem_Abyss-sheet_4: -7773277999770907229
-      01_CrystalGolem_Abyss-sheet_5: 3860437776672702725
-      01_CrystalGolem_Abyss-sheet_6: -6644779358890008186
-      01_CrystalGolem_Abyss-sheet_7: 5740355549862642417
-      01_CrystalGolem_Abyss-sheet_8: -8250103448480875904
-      01_CrystalGolem_Abyss-sheet_9: 3254005384487926645
+      01_CrystalGolem_Abyss_0: -727965625
+      01_CrystalGolem_Abyss_1: 1679862654
+      01_CrystalGolem_Abyss_10: 119513087
+      01_CrystalGolem_Abyss_11: -843906394
+      01_CrystalGolem_Abyss_12: -610797484
+      01_CrystalGolem_Abyss_13: 1423308791
+      01_CrystalGolem_Abyss_14: 2012867213
+      01_CrystalGolem_Abyss_15: -1056868133
+      01_CrystalGolem_Abyss_16: 1653947651
+      01_CrystalGolem_Abyss_17: -234952836
+      01_CrystalGolem_Abyss_2: 813614210
+      01_CrystalGolem_Abyss_3: -8543474
+      01_CrystalGolem_Abyss_4: 1418060002
+      01_CrystalGolem_Abyss_5: 501323430
+      01_CrystalGolem_Abyss_6: -1881569280
+      01_CrystalGolem_Abyss_7: 1344745725
+      01_CrystalGolem_Abyss_8: -147312686
+      01_CrystalGolem_Abyss_9: 39918363
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,0 +1,894 @@
+fileFormatVersion: 2
+guid: 46dea18200a25bd4faabe2486d784784
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7879621330254938371
+    second: 02_TempleMinotaur_Abyss_0
+  - first:
+      213: 7581940314236903893
+    second: 02_TempleMinotaur_Abyss_1
+  - first:
+      213: -4884889809762226091
+    second: 02_TempleMinotaur_Abyss_2
+  - first:
+      213: -2722819949953335460
+    second: 02_TempleMinotaur_Abyss_3
+  - first:
+      213: 4620737747064870564
+    second: 02_TempleMinotaur_Abyss_4
+  - first:
+      213: -8183219166096966785
+    second: 02_TempleMinotaur_Abyss_5
+  - first:
+      213: -5680143971894054634
+    second: 02_TempleMinotaur_Abyss_6
+  - first:
+      213: 1624404691516210150
+    second: 02_TempleMinotaur_Abyss_7
+  - first:
+      213: -6438055284952150779
+    second: 02_TempleMinotaur_Abyss_8
+  - first:
+      213: 6373601273340209733
+    second: 02_TempleMinotaur_Abyss_9
+  - first:
+      213: 8762588248800823806
+    second: 02_TempleMinotaur_Abyss_10
+  - first:
+      213: 5836522087024121777
+    second: 02_TempleMinotaur_Abyss_11
+  - first:
+      213: 823419198346607945
+    second: 02_TempleMinotaur_Abyss_12
+  - first:
+      213: 4255458223650104747
+    second: 02_TempleMinotaur_Abyss_13
+  - first:
+      213: 904456006140171789
+    second: 02_TempleMinotaur_Abyss_14
+  - first:
+      213: -3119235191967681614
+    second: 02_TempleMinotaur_Abyss_15
+  - first:
+      213: -7854277575958508299
+    second: 02_TempleMinotaur_Abyss_16
+  - first:
+      213: 9061248057340242577
+    second: 02_TempleMinotaur_Abyss_17
+  - first:
+      213: -8452425266217037659
+    second: 02_TempleMinotaur_Abyss_18
+  - first:
+      213: -1979162959235882703
+    second: 02_TempleMinotaur_Abyss_19
+  - first:
+      213: -3279036440315589197
+    second: 02_TempleMinotaur_Abyss_20
+  - first:
+      213: 4962238806338172993
+    second: 02_TempleMinotaur_Abyss_21
+  - first:
+      213: 4648418907285576941
+    second: 02_TempleMinotaur_Abyss_22
+  - first:
+      213: -8211168541918212823
+    second: 02_TempleMinotaur_Abyss_23
+  - first:
+      213: 3543380356540340735
+    second: 02_TempleMinotaur_Abyss_24
+  - first:
+      213: -1649555449869181225
+    second: 02_TempleMinotaur_Abyss_25
+  - first:
+      213: 5418172708133139277
+    second: 02_TempleMinotaur_Abyss_26
+  - first:
+      213: -2945445456120717819
+    second: 02_TempleMinotaur_Abyss_27
+  - first:
+      213: 948962234521382772
+    second: 02_TempleMinotaur_Abyss_28
+  - first:
+      213: 6138188686939246760
+    second: 02_TempleMinotaur_Abyss_29
+  - first:
+      213: -4206015073587018852
+    second: 02_TempleMinotaur_Abyss_30
+  - first:
+      213: -3105473251116757345
+    second: 02_TempleMinotaur_Abyss_31
+  - first:
+      213: -1079976423522909307
+    second: 02_TempleMinotaur_Abyss_32
+  - first:
+      213: -2644741302739970368
+    second: 02_TempleMinotaur_Abyss_33
+  - first:
+      213: 9140471930690078375
+    second: 02_TempleMinotaur_Abyss_34
+  - first:
+      213: -1905123279457384135
+    second: 02_TempleMinotaur_Abyss_35
+  - first:
+      213: -3745816073935480495
+    second: 02_TempleMinotaur_Abyss_36
+  - first:
+      213: 1761049377663224901
+    second: 02_TempleMinotaur_Abyss_37
+  - first:
+      213: 520638011221867183
+    second: 02_TempleMinotaur_Abyss_38
+  - first:
+      213: -4157445162207793019
+    second: 02_TempleMinotaur_Abyss_39
+  - first:
+      213: -7032739247910440971
+    second: 02_TempleMinotaur_Abyss_40
+  - first:
+      213: 3255453492351093604
+    second: 02_TempleMinotaur_Abyss_41
+  - first:
+      213: -1962457110092101158
+    second: 02_TempleMinotaur_Abyss_42
+  - first:
+      213: -6472826913951051262
+    second: 02_TempleMinotaur_Abyss_43
+  - first:
+      213: 1372661146997620611
+    second: 02_TempleMinotaur_Abyss_44
+  - first:
+      213: -5160228149609586767
+    second: 02_TempleMinotaur_Abyss_45
+  - first:
+      213: -3581554452074059282
+    second: 02_TempleMinotaur_Abyss_46
+  - first:
+      213: 4802997067608558694
+    second: 02_TempleMinotaur_Abyss_47
+  - first:
+      213: 992927288001779904
+    second: 02_TempleMinotaur_Abyss_48
+  - first:
+      213: 3627565631996873240
+    second: 02_TempleMinotaur_Abyss_49
+  - first:
+      213: 4259893650611712226
+    second: 02_TempleMinotaur_Abyss_50
+  - first:
+      213: -9159584284127653206
+    second: 02_TempleMinotaur_Abyss_51
+  - first:
+      213: -360255046792657557
+    second: 02_TempleMinotaur_Abyss_52
+  - first:
+      213: 4673798885939063049
+    second: 02_TempleMinotaur_Abyss_53
+  - first:
+      213: -1288742274199921682
+    second: 02_TempleMinotaur_Abyss_54
+  - first:
+      213: -7144967108607116044
+    second: 02_TempleMinotaur_Abyss_55
+  - first:
+      213: 822000411584951002
+    second: 02_TempleMinotaur_Abyss_56
+  - first:
+      213: -125996732370118617
+    second: 02_TempleMinotaur_Abyss_57
+  - first:
+      213: 9151469671495646698
+    second: 02_TempleMinotaur_Abyss_58
+  - first:
+      213: 5287460598250386664
+    second: 02_TempleMinotaur_Abyss_59
+  - first:
+      213: 7330865541165154947
+    second: 02_TempleMinotaur_Abyss_60
+  - first:
+      213: 439392707301563787
+    second: 02_TempleMinotaur_Abyss_61
+  - first:
+      213: -2082804281978330641
+    second: 02_TempleMinotaur_Abyss_62
+  - first:
+      213: 5179706054831381374
+    second: 02_TempleMinotaur_Abyss_63
+  - first:
+      213: -8352537353487920774
+    second: 02_TempleMinotaur_Abyss_64
+  - first:
+      213: -693175641088715726
+    second: 02_TempleMinotaur_Abyss_65
+  - first:
+      213: -9097987312252740494
+    second: 02_TempleMinotaur_Abyss_66
+  - first:
+      213: -3963311638739581477
+    second: 02_TempleMinotaur_Abyss_67
+  - first:
+      213: -2355554395204170726
+    second: 02_TempleMinotaur_Abyss_68
+  - first:
+      213: -1522502815932329515
+    second: 02_TempleMinotaur_Abyss_69
+  - first:
+      213: 5364499338502082572
+    second: 02_TempleMinotaur_Abyss_70
+  - first:
+      213: -7150143245527761561
+    second: 02_TempleMinotaur_Abyss_71
+  - first:
+      213: 507587144324892781
+    second: 02_TempleMinotaur_Abyss_72
+  - first:
+      213: 1960421646553766094
+    second: 02_TempleMinotaur_Abyss_73
+  - first:
+      213: 8382066246203882688
+    second: 02_TempleMinotaur_Abyss_74
+  - first:
+      213: -3848714184167850544
+    second: 02_TempleMinotaur_Abyss_75
+  - first:
+      213: 4484769928633894614
+    second: 02_TempleMinotaur_Abyss_76
+  - first:
+      213: 399970830406959649
+    second: 02_TempleMinotaur_Abyss_77
+  - first:
+      213: 9102333564825909755
+    second: 02_TempleMinotaur_Abyss_78
+  - first:
+      213: -4689567842683192767
+    second: 02_TempleMinotaur_Abyss_79
+  - first:
+      213: 4465986740419807064
+    second: 02_TempleMinotaur_Abyss_80
+  - first:
+      213: -6168234630875930196
+    second: 02_TempleMinotaur_Abyss_81
+  - first:
+      213: -1004125367254027919
+    second: 02_TempleMinotaur_Abyss_82
+  - first:
+      213: -7517629936024113479
+    second: 02_TempleMinotaur_Abyss_83
+  - first:
+      213: 1853801772789464015
+    second: 02_TempleMinotaur_Abyss_84
+  - first:
+      213: -7512714263952663019
+    second: 02_TempleMinotaur_Abyss_85
+  - first:
+      213: -6123734179752902972
+    second: 02_TempleMinotaur_Abyss_86
+  - first:
+      213: -1012064177208149960
+    second: 02_TempleMinotaur_Abyss_87
+  - first:
+      213: 6723515610435250869
+    second: 02_TempleMinotaur_Abyss_88
+  - first:
+      213: -5195239631759194490
+    second: 02_TempleMinotaur_Abyss_89
+  - first:
+      213: -3961035800387863001
+    second: 02_TempleMinotaur_Abyss_90
+  - first:
+      213: 8386063335303831745
+    second: 02_TempleMinotaur_Abyss_91
+  - first:
+      213: 3916883966415939574
+    second: 02_TempleMinotaur_Abyss_92
+  - first:
+      213: 5332350540909961107
+    second: 02_TempleMinotaur_Abyss_93
+  - first:
+      213: 5269427948439863973
+    second: 02_TempleMinotaur_Abyss_94
+  - first:
+      213: 9118404038495074454
+    second: 02_TempleMinotaur_Abyss_95
+  - first:
+      213: -6636963206517099333
+    second: 02_TempleMinotaur_Abyss_96
+  - first:
+      213: 7390632643394166259
+    second: 02_TempleMinotaur_Abyss_97
+  - first:
+      213: -3142679672777283069
+    second: 02_TempleMinotaur_Abyss_98
+  - first:
+      213: 1706312491159517983
+    second: 02_TempleMinotaur_Abyss_99
+  - first:
+      213: 1676255499964387433
+    second: 02_TempleMinotaur_Abyss_100
+  - first:
+      213: 4593767937711550791
+    second: 02_TempleMinotaur_Abyss_101
+  - first:
+      213: -2812146542984327742
+    second: 02_TempleMinotaur_Abyss_102
+  - first:
+      213: 2000140401537307645
+    second: 02_TempleMinotaur_Abyss_103
+  - first:
+      213: -2353229945567005485
+    second: 02_TempleMinotaur_Abyss_104
+  - first:
+      213: 2022055631629086650
+    second: 02_TempleMinotaur_Abyss_105
+  - first:
+      213: 623355325325449613
+    second: 02_TempleMinotaur_Abyss_106
+  - first:
+      213: 1730012816620893296
+    second: 02_TempleMinotaur_Abyss_107
+  - first:
+      213: 4038154569168957367
+    second: 02_TempleMinotaur_Abyss_108
+  - first:
+      213: 1862275694916814460
+    second: 02_TempleMinotaur_Abyss_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611bd2af6231c21b0800000000000000
+      internalID: -5680143971894054634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_7
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 320
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb3d41e57b0b8610800000000000000
+      internalID: 1624404691516210150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_8
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 320
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dc91024de67a6a0800000000000000
+      internalID: -6438055284952150779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_9
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 320
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54aab6dd694937850800000000000000
+      internalID: 6373601273340209733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_10
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef909ca0697fa9970800000000000000
+      internalID: 8762588248800823806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_11
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 320
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b75bc83aed7ff050800000000000000
+      internalID: 5836522087024121777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.3, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0d894d004f2ba80800000000000000
+      internalID: -8452425266217037659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 160
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.3, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131622e46c99884e0800000000000000
+      internalID: -1979162959235882703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_20
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 160
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.3, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd8d690bb58e72d0800000000000000
+      internalID: -3279036440315589197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_21
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 160
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.3, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148f17e37e96dd440800000000000000
+      internalID: 4962238806338172993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_22
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 160
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.3, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec57f72e50828040800000000000000
+      internalID: 4648418907285576941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_23
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 160
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.3, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d4a1c37b11c0e80800000000000000
+      internalID: -8211168541918212823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9348e2339b31a5c0800000000000000
+      internalID: -4206015073587018852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_31
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e45b7188427e4d0800000000000000
+      internalID: -3105473251116757345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_32
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583ce1e2a272301f0800000000000000
+      internalID: -1079976423522909307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_33
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6516f2ccdfb4bd0800000000000000
+      internalID: -2644741302739970368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_34
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6063ceaca79de70800000000000000
+      internalID: 9140471930690078375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_TempleMinotaur_Abyss_35
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9398d9a9874af85e0800000000000000
+      internalID: -1905123279457384135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a0c8cd70885761d4483becf9b12f7dc3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":6.0},"gridSpriteSize":{"x":80.0,"y":80.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      02_TempleMinotaur_Abyss_0: 7879621330254938371
+      02_TempleMinotaur_Abyss_1: 7581940314236903893
+      02_TempleMinotaur_Abyss_10: 8762588248800823806
+      02_TempleMinotaur_Abyss_11: 5836522087024121777
+      02_TempleMinotaur_Abyss_12: 823419198346607945
+      02_TempleMinotaur_Abyss_13: 4255458223650104747
+      02_TempleMinotaur_Abyss_14: 904456006140171789
+      02_TempleMinotaur_Abyss_15: -3119235191967681614
+      02_TempleMinotaur_Abyss_16: -7854277575958508299
+      02_TempleMinotaur_Abyss_17: 9061248057340242577
+      02_TempleMinotaur_Abyss_18: -8452425266217037659
+      02_TempleMinotaur_Abyss_19: -1979162959235882703
+      02_TempleMinotaur_Abyss_2: -4884889809762226091
+      02_TempleMinotaur_Abyss_20: -3279036440315589197
+      02_TempleMinotaur_Abyss_21: 4962238806338172993
+      02_TempleMinotaur_Abyss_22: 4648418907285576941
+      02_TempleMinotaur_Abyss_23: -8211168541918212823
+      02_TempleMinotaur_Abyss_24: 3543380356540340735
+      02_TempleMinotaur_Abyss_25: -1649555449869181225
+      02_TempleMinotaur_Abyss_26: 5418172708133139277
+      02_TempleMinotaur_Abyss_27: -2945445456120717819
+      02_TempleMinotaur_Abyss_28: 948962234521382772
+      02_TempleMinotaur_Abyss_29: 6138188686939246760
+      02_TempleMinotaur_Abyss_3: -2722819949953335460
+      02_TempleMinotaur_Abyss_30: -4206015073587018852
+      02_TempleMinotaur_Abyss_31: -3105473251116757345
+      02_TempleMinotaur_Abyss_32: -1079976423522909307
+      02_TempleMinotaur_Abyss_33: -2644741302739970368
+      02_TempleMinotaur_Abyss_34: 9140471930690078375
+      02_TempleMinotaur_Abyss_35: -1905123279457384135
+      02_TempleMinotaur_Abyss_4: 4620737747064870564
+      02_TempleMinotaur_Abyss_5: -8183219166096966785
+      02_TempleMinotaur_Abyss_6: -5680143971894054634
+      02_TempleMinotaur_Abyss_7: 1624404691516210150
+      02_TempleMinotaur_Abyss_8: -6438055284952150779
+      02_TempleMinotaur_Abyss_9: 6373601273340209733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

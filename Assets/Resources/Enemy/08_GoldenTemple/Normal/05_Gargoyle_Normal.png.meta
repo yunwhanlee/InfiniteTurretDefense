@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: 53f9c9d5a95f57541b27ca244eeab886
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2414884847595190925
+    second: 05_Gargoyle_Normal_0
+  - first:
+      213: -888705893856610366
+    second: 05_Gargoyle_Normal_1
+  - first:
+      213: -449732788013311831
+    second: 05_Gargoyle_Normal_2
+  - first:
+      213: 5302602701845897358
+    second: 05_Gargoyle_Normal_3
+  - first:
+      213: 7697468050026332702
+    second: 05_Gargoyle_Normal_4
+  - first:
+      213: 6047521882516383414
+    second: 05_Gargoyle_Normal_5
+  - first:
+      213: 7337913365389684770
+    second: 05_Gargoyle_Normal_6
+  - first:
+      213: -5527770622852631046
+    second: 05_Gargoyle_Normal_7
+  - first:
+      213: 9066144145187344699
+    second: 05_Gargoyle_Normal_8
+  - first:
+      213: 4401118576215984843
+    second: 05_Gargoyle_Normal_9
+  - first:
+      213: -2862412977704766776
+    second: 05_Gargoyle_Normal_10
+  - first:
+      213: 1090542203032508283
+    second: 05_Gargoyle_Normal_11
+  - first:
+      213: -704763805010404117
+    second: 05_Gargoyle_Normal_12
+  - first:
+      213: -6840279565115032673
+    second: 05_Gargoyle_Normal_13
+  - first:
+      213: 6921847907688839199
+    second: 05_Gargoyle_Normal_14
+  - first:
+      213: 5560394302493902275
+    second: 05_Gargoyle_Normal_15
+  - first:
+      213: -444701702045660969
+    second: 05_Gargoyle_Normal_16
+  - first:
+      213: 2692840832300703238
+    second: 05_Gargoyle_Normal_17
+  - first:
+      213: 5335162096704415203
+    second: 05_Gargoyle_Normal_18
+  - first:
+      213: -139118182955673688
+    second: 05_Gargoyle_Normal_19
+  - first:
+      213: 1942322629175577437
+    second: 05_Gargoyle_Normal_20
+  - first:
+      213: 1010251775109148997
+    second: 05_Gargoyle_Normal_21
+  - first:
+      213: 8702914627737871049
+    second: 05_Gargoyle_Normal_22
+  - first:
+      213: -1432632607790126755
+    second: 05_Gargoyle_Normal_23
+  - first:
+      213: -4020384932008793623
+    second: 05_Gargoyle_Normal_24
+  - first:
+      213: 5643082282038434701
+    second: 05_Gargoyle_Normal_25
+  - first:
+      213: 5756626483832973781
+    second: 05_Gargoyle_Normal_26
+  - first:
+      213: -8938963701391115974
+    second: 05_Gargoyle_Normal_27
+  - first:
+      213: -1608204068853958271
+    second: 05_Gargoyle_Normal_28
+  - first:
+      213: 4822660644909822610
+    second: 05_Gargoyle_Normal_29
+  - first:
+      213: 4687207433028231219
+    second: 05_Gargoyle_Normal_30
+  - first:
+      213: -1032201471533279574
+    second: 05_Gargoyle_Normal_31
+  - first:
+      213: -815173478844598986
+    second: 05_Gargoyle_Normal_32
+  - first:
+      213: 8321796488966489770
+    second: 05_Gargoyle_Normal_33
+  - first:
+      213: 5719126985305527364
+    second: 05_Gargoyle_Normal_34
+  - first:
+      213: -747898554644901628
+    second: 05_Gargoyle_Normal_35
+  - first:
+      213: -669720615441949224
+    second: 05_Gargoyle_Normal_36
+  - first:
+      213: -1434468463769098372
+    second: 05_Gargoyle_Normal_37
+  - first:
+      213: 3779978883701875275
+    second: 05_Gargoyle_Normal_38
+  - first:
+      213: -6087507352428064514
+    second: 05_Gargoyle_Normal_39
+  - first:
+      213: -1565227553329856474
+    second: 05_Gargoyle_Normal_40
+  - first:
+      213: 2559063045217949409
+    second: 05_Gargoyle_Normal_41
+  - first:
+      213: -2744304811346365844
+    second: 05_Gargoyle_Normal_42
+  - first:
+      213: 6503793004759074160
+    second: 05_Gargoyle_Normal_43
+  - first:
+      213: 4908369454314448957
+    second: 05_Gargoyle_Normal_44
+  - first:
+      213: -3013005086209011259
+    second: 05_Gargoyle_Normal_45
+  - first:
+      213: -2152059865077228782
+    second: 05_Gargoyle_Normal_46
+  - first:
+      213: -5593239643263331502
+    second: 05_Gargoyle_Normal_47
+  - first:
+      213: 2080028441247998164
+    second: 05_Gargoyle_Normal_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 26
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220b4a0f35185d560800000000000000
+      internalID: 7337913365389684770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_7
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 240
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af57709e7e96943b0800000000000000
+      internalID: -5527770622852631046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 240
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b311168c01a61dd70800000000000000
+      internalID: 9066144145187344699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 240
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca0ab5e60ae31d30800000000000000
+      internalID: 4401118576215984843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 240
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2707fff8aa648d0800000000000000
+      internalID: -2862412977704766776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 240
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7713501b52622f00800000000000000
+      internalID: 1090542203032508283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e9684b8439b438c0800000000000000
+      internalID: -4020384932008793623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b933bef61405e40800000000000000
+      internalID: 5643082282038434701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_26
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d968718945a3ef40800000000000000
+      internalID: 5756626483832973781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_27
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39b87ecfdb62f380800000000000000
+      internalID: -8938963701391115974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_28
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1893f958be28ea9e0800000000000000
+      internalID: -1608204068853958271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_29
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2923b141e488de240800000000000000
+      internalID: 4822660644909822610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd93d906aca4b6f0800000000000000
+      internalID: -669720615441949224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_37
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77ea87488eb71ce0800000000000000
+      internalID: -1434468463769098372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42278d74ce257430800000000000000
+      internalID: 3779978883701875275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_39
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef052f2e054d48ba0800000000000000
+      internalID: -6087507352428064514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_40
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620ce1b45d1374ae0800000000000000
+      internalID: -1565227553329856474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_Gargoyle_Normal_41
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e69b08f74e938320800000000000000
+      internalID: 2559063045217949409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: acf0e267c5a0fce4e9685e55b5ea32a8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":7.0},"gridSpriteSize":{"x":48.0,"y":48.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      05_Gargoyle_Normal_0: -2414884847595190925
+      05_Gargoyle_Normal_1: -888705893856610366
+      05_Gargoyle_Normal_10: -2862412977704766776
+      05_Gargoyle_Normal_11: 1090542203032508283
+      05_Gargoyle_Normal_12: -704763805010404117
+      05_Gargoyle_Normal_13: -6840279565115032673
+      05_Gargoyle_Normal_14: 6921847907688839199
+      05_Gargoyle_Normal_15: 5560394302493902275
+      05_Gargoyle_Normal_16: -444701702045660969
+      05_Gargoyle_Normal_17: 2692840832300703238
+      05_Gargoyle_Normal_18: 5335162096704415203
+      05_Gargoyle_Normal_19: -139118182955673688
+      05_Gargoyle_Normal_2: -449732788013311831
+      05_Gargoyle_Normal_20: 1942322629175577437
+      05_Gargoyle_Normal_21: 1010251775109148997
+      05_Gargoyle_Normal_22: 8702914627737871049
+      05_Gargoyle_Normal_23: -1432632607790126755
+      05_Gargoyle_Normal_24: -4020384932008793623
+      05_Gargoyle_Normal_25: 5643082282038434701
+      05_Gargoyle_Normal_26: 5756626483832973781
+      05_Gargoyle_Normal_27: -8938963701391115974
+      05_Gargoyle_Normal_28: -1608204068853958271
+      05_Gargoyle_Normal_29: 4822660644909822610
+      05_Gargoyle_Normal_3: 5302602701845897358
+      05_Gargoyle_Normal_30: 4687207433028231219
+      05_Gargoyle_Normal_31: -1032201471533279574
+      05_Gargoyle_Normal_32: -815173478844598986
+      05_Gargoyle_Normal_33: 8321796488966489770
+      05_Gargoyle_Normal_34: 5719126985305527364
+      05_Gargoyle_Normal_35: -747898554644901628
+      05_Gargoyle_Normal_36: -669720615441949224
+      05_Gargoyle_Normal_37: -1434468463769098372
+      05_Gargoyle_Normal_38: 3779978883701875275
+      05_Gargoyle_Normal_39: -6087507352428064514
+      05_Gargoyle_Normal_4: 7697468050026332702
+      05_Gargoyle_Normal_40: -1565227553329856474
+      05_Gargoyle_Normal_41: 2559063045217949409
+      05_Gargoyle_Normal_5: 6047521882516383414
+      05_Gargoyle_Normal_6: 7337913365389684770
+      05_Gargoyle_Normal_7: -5527770622852631046
+      05_Gargoyle_Normal_8: 9066144145187344699
+      05_Gargoyle_Normal_9: 4401118576215984843
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

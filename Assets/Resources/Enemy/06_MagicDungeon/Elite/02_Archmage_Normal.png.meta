@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_0
+      name: 02_Archmage_Normal_0
       rect:
         serializedVersion: 2
-        x: 6
-        y: 63
-        width: 21
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 732c276b1a34a2a30800000000000000
-      internalID: 4191236765051437623
+      spriteID: ce8e8c3375e19a14397a19626179d300
+      internalID: 1645126042
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_1
+      name: 02_Archmage_Normal_1
       rect:
         serializedVersion: 2
-        x: 37
-        y: 63
-        width: 22
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 48fda632ef6152170800000000000000
-      internalID: 8152947981195861892
+      spriteID: 68ee8914b40de5f45af9bd809b9ab196
+      internalID: -536877011
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_2
+      name: 02_Archmage_Normal_2
       rect:
         serializedVersion: 2
-        x: 67
-        y: 63
-        width: 24
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c8aa3a3527d87b930800000000000000
-      internalID: 4158948303068965516
+      spriteID: 7a86ac78a886ff044b661a5a4bb3a889
+      internalID: -12374847
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_3
+      name: 02_Archmage_Normal_3
       rect:
         serializedVersion: 2
-        x: 73
-        y: 31
-        width: 18
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 37e07951b61d95680800000000000000
-      internalID: -8765744941846032781
+      spriteID: fbd2fc39e77215e4a9e3076a02301432
+      internalID: 910845175
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_4
+      name: 02_Archmage_Normal_4
       rect:
         serializedVersion: 2
-        x: 101
-        y: 63
-        width: 22
-        height: 27
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fcec4396155ea6940800000000000000
-      internalID: 5290292850120249039
+      spriteID: c204be5397667aa46b624fe62e982b12
+      internalID: -31716567
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_5
+      name: 02_Archmage_Normal_5
       rect:
         serializedVersion: 2
-        x: 102
-        y: 18
-        width: 21
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5c93e204ac7a4f130800000000000000
-      internalID: 3599686489277872581
+      spriteID: a684c61b82d1a584799987d545b72c2b
+      internalID: 1293900421
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_6
+      name: 02_Archmage_Normal_6
       rect:
         serializedVersion: 2
-        x: 131
-        y: 60
-        width: 24
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fb4f9db4735db7e60800000000000000
-      internalID: 7961191199779976383
+      spriteID: dc6fcb4cc2c8738408e81681ebae4ff1
+      internalID: -78012109
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_7
+      name: 02_Archmage_Normal_7
       rect:
         serializedVersion: 2
-        x: 163
-        y: 63
-        width: 24
-        height: 28
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d73bec62f0de74920800000000000000
-      internalID: 2974606728232874877
+      spriteID: 3025fc9b479f32f478ffddc46001a398
+      internalID: -346265098
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_8
+      name: 02_Archmage_Normal_8
       rect:
         serializedVersion: 2
-        x: 6
-        y: 31
-        width: 21
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 22bf69c94c789b710800000000000000
-      internalID: 1709546812074294050
+      spriteID: 238ba1fbb7fb5514fae07ea7d1e6cea4
+      internalID: 1475329783
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_9
+      name: 02_Archmage_Normal_9
       rect:
         serializedVersion: 2
-        x: 38
-        y: 31
-        width: 21
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 36d63de975e2088c0800000000000000
-      internalID: -3999145515243311773
+      spriteID: 3a59f5141f160b1439ef20b3fdd841c5
+      internalID: 1810157334
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_10
+      name: 02_Archmage_Normal_10
       rect:
         serializedVersion: 2
-        x: 132
-        y: 31
-        width: 23
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 81c71e006f53deac0800000000000000
-      internalID: -3824341177874678760
+      spriteID: f811370d7ff1a774198946b9a4208f29
+      internalID: 490268027
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_11
+      name: 02_Archmage_Normal_11
       rect:
         serializedVersion: 2
-        x: 164
-        y: 31
-        width: 23
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 82acfab9cf42419e0800000000000000
-      internalID: -1651654495975781848
+      spriteID: 5c13f0fde34816a4eb2ec559cb6d1e57
+      internalID: -513657835
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_12
+      name: 02_Archmage_Normal_12
       rect:
         serializedVersion: 2
-        x: 6
+        x: 0
         y: 0
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b39f03e8d9b9b3b30800000000000000
-      internalID: 4268176172861421883
+      spriteID: c0456375dcc1e46458d1fd78bac2baa4
+      internalID: -1021709421
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_13
+      name: 02_Archmage_Normal_13
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 0
-        width: 22
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5505d8882a14543f0800000000000000
-      internalID: -917254782768557995
+      spriteID: a8e4b5a79fd333a498d0904128c93764
+      internalID: -189988420
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_14
+      name: 02_Archmage_Normal_14
       rect:
         serializedVersion: 2
-        x: 69
+        x: 64
         y: 0
-        width: 22
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c502b19f87a2f9580800000000000000
-      internalID: -8818282846304395172
+      spriteID: a476ff202cea115478be8b4dbdcd728c
+      internalID: 525463936
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_15
+      name: 02_Archmage_Normal_15
       rect:
         serializedVersion: 2
-        x: 101
+        x: 96
         y: 0
-        width: 23
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e8969279827184320800000000000000
-      internalID: 2542307452752849294
+      spriteID: 65bc097387fa9514b891364ef1ffba92
+      internalID: -153451586
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_16
+      name: 02_Archmage_Normal_16
       rect:
         serializedVersion: 2
-        x: 134
+        x: 128
         y: 0
-        width: 21
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: df158a079b739e0b0800000000000000
-      internalID: -5698962583862095363
+      spriteID: 0ca0e1348f81d904eaada1191330383a
+      internalID: -1979776305
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Archmage_Normal-sheet_17
+      name: 02_Archmage_Normal_17
       rect:
         serializedVersion: 2
-        x: 166
+        x: 160
         y: 0
-        width: 21
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f70151b684dcfb8e0800000000000000
-      internalID: -1675394825440653185
+      spriteID: 00afa517af0ce7348ace0137e459eed6
+      internalID: 915947548
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ad025a1be274dcb4ab7972bcd04aab17
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      02_Archmage_Normal-sheet_0: 4191236765051437623
-      02_Archmage_Normal-sheet_1: 8152947981195861892
-      02_Archmage_Normal-sheet_10: -3824341177874678760
-      02_Archmage_Normal-sheet_11: -1651654495975781848
-      02_Archmage_Normal-sheet_12: 4268176172861421883
-      02_Archmage_Normal-sheet_13: -917254782768557995
-      02_Archmage_Normal-sheet_14: -8818282846304395172
-      02_Archmage_Normal-sheet_15: 2542307452752849294
-      02_Archmage_Normal-sheet_16: -5698962583862095363
-      02_Archmage_Normal-sheet_17: -1675394825440653185
-      02_Archmage_Normal-sheet_2: 4158948303068965516
-      02_Archmage_Normal-sheet_3: -8765744941846032781
-      02_Archmage_Normal-sheet_4: 5290292850120249039
-      02_Archmage_Normal-sheet_5: 3599686489277872581
-      02_Archmage_Normal-sheet_6: 7961191199779976383
-      02_Archmage_Normal-sheet_7: 2974606728232874877
-      02_Archmage_Normal-sheet_8: 1709546812074294050
-      02_Archmage_Normal-sheet_9: -3999145515243311773
+      02_Archmage_Normal_0: 1645126042
+      02_Archmage_Normal_1: -536877011
+      02_Archmage_Normal_10: 490268027
+      02_Archmage_Normal_11: -513657835
+      02_Archmage_Normal_12: -1021709421
+      02_Archmage_Normal_13: -189988420
+      02_Archmage_Normal_14: 525463936
+      02_Archmage_Normal_15: -153451586
+      02_Archmage_Normal_16: -1979776305
+      02_Archmage_Normal_17: 915947548
+      02_Archmage_Normal_2: -12374847
+      02_Archmage_Normal_3: 910845175
+      02_Archmage_Normal_4: -31716567
+      02_Archmage_Normal_5: 1293900421
+      02_Archmage_Normal_6: -78012109
+      02_Archmage_Normal_7: -346265098
+      02_Archmage_Normal_8: 1475329783
+      02_Archmage_Normal_9: 1810157334
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

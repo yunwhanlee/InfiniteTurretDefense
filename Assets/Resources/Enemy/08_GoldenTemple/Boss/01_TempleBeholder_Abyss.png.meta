@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_0
+      name: 01_TempleBeholder_Abyss_0
       rect:
         serializedVersion: 2
-        x: 2
-        y: 100
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c323d67371185cc20800000000000000
-      internalID: 3226126644794962492
+      spriteID: 3ddf806937ddf2e4aa8aa1fe8ba9494e
+      internalID: -893214466
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_1
+      name: 01_TempleBeholder_Abyss_1
       rect:
         serializedVersion: 2
-        x: 50
-        y: 101
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e8eed9ce4e7d6b4f0800000000000000
-      internalID: -813225304471507314
+      spriteID: cfcc9ab5b7095b4498a26d0b827e39a9
+      internalID: 1906347634
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_2
+      name: 01_TempleBeholder_Abyss_2
       rect:
         serializedVersion: 2
-        x: 98
-        y: 101
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6d0dc637b55a375c0800000000000000
-      internalID: -4218846613718904618
+      spriteID: ef0e8b6439b7701409143a46f9c6bf20
+      internalID: -1830597006
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_3
+      name: 01_TempleBeholder_Abyss_3
       rect:
         serializedVersion: 2
-        x: 146
-        y: 103
-        width: 43
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d9103441f6275b5f0800000000000000
-      internalID: -741560742225706595
+      spriteID: 4b2c47cfca76b9d4abfccb262daf7b96
+      internalID: -240891656
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_4
+      name: 01_TempleBeholder_Abyss_4
       rect:
         serializedVersion: 2
-        x: 194
-        y: 101
-        width: 43
-        height: 40
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bbd1278149bcd4c00800000000000000
-      internalID: 886588538587585979
+      spriteID: 98deeea6567fb1947a1b748e826cb0b0
+      internalID: 2124874147
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_5
+      name: 01_TempleBeholder_Abyss_5
       rect:
         serializedVersion: 2
-        x: 242
-        y: 101
-        width: 43
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 96
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1c1b1cb022b5a9c30800000000000000
-      internalID: 4366902990473376193
+      spriteID: 7188235912e434c43807dc3ca5b03142
+      internalID: -1474508713
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_6
+      name: 01_TempleBeholder_Abyss_6
       rect:
         serializedVersion: 2
-        x: 2
-        y: 53
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 088519ba1e4613a70800000000000000
-      internalID: 8804929666894878848
+      spriteID: 0a0d4d7b51344e44eab96b5809d1c47f
+      internalID: -842435325
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_7
+      name: 01_TempleBeholder_Abyss_7
       rect:
         serializedVersion: 2
-        x: 50
-        y: 54
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ecd05bbe7e8918ec0800000000000000
-      internalID: -3566401308041343538
+      spriteID: 36cd06a42b92c914bbbf4c4b61464992
+      internalID: -1365187820
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_8
+      name: 01_TempleBeholder_Abyss_8
       rect:
         serializedVersion: 2
-        x: 98
-        y: 54
-        width: 43
-        height: 40
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 82a980a41b0357350800000000000000
-      internalID: 6013766415432587816
+      spriteID: e37b01ff241d0494d9b5cb7cd3f448e1
+      internalID: 1449835848
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_9
+      name: 01_TempleBeholder_Abyss_9
       rect:
         serializedVersion: 2
-        x: 146
-        y: 54
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 686733e8f66111d30800000000000000
-      internalID: 4400322979300603526
+      spriteID: 7eae0c0575af69144a7ef5675268eeee
+      internalID: 1558522589
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_10
+      name: 01_TempleBeholder_Abyss_10
       rect:
         serializedVersion: 2
-        x: 194
-        y: 54
-        width: 44
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 00ac0925fe77f32e0800000000000000
-      internalID: -2143863027838957056
+      spriteID: ccb4028b3da0b1c4294adda86d56333d
+      internalID: 7542347
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_11
+      name: 01_TempleBeholder_Abyss_11
       rect:
         serializedVersion: 2
-        x: 242
-        y: 54
-        width: 43
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 48
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a9b280a8b5c8693c0800000000000000
-      internalID: -4353137665021301862
+      spriteID: e60bef149a0b04747bce40a9e4c09e50
+      internalID: 251471226
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_12
+      name: 01_TempleBeholder_Abyss_12
       rect:
         serializedVersion: 2
-        x: 2
-        y: 5
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 921b7559c5a8aa530800000000000000
-      internalID: 3867055360298168617
+      spriteID: 680e9be625523b84d86bd50a07fd1ace
+      internalID: -1985165283
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_13
+      name: 01_TempleBeholder_Abyss_13
       rect:
         serializedVersion: 2
-        x: 50
-        y: 5
-        width: 43
-        height: 40
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0976b43a80fa556f0800000000000000
-      internalID: -696458115724646512
+      spriteID: c78aecdefffbe3f478fc40c5f06a8d0e
+      internalID: 493559263
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_14
+      name: 01_TempleBeholder_Abyss_14
       rect:
         serializedVersion: 2
-        x: 98
-        y: 4
-        width: 43
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 05272528f82a8a390800000000000000
-      internalID: -7806811216796290480
+      spriteID: ec1e236cd4f31624585e79b6455a130c
+      internalID: -987337754
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_15
+      name: 01_TempleBeholder_Abyss_15
       rect:
         serializedVersion: 2
-        x: 146
-        y: 5
-        width: 43
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 144
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8248ad1c9c6b8f220800000000000000
-      internalID: 2519964969170797608
+      spriteID: 98068106c8551284daf35d449844b2a1
+      internalID: -803953055
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_16
+      name: 01_TempleBeholder_Abyss_16
       rect:
         serializedVersion: 2
-        x: 194
-        y: 5
-        width: 43
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 192
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4ecfeb395536b71b0800000000000000
-      internalID: -5657819287658758940
+      spriteID: fc366ed946f98854c94d37849c84a64a
+      internalID: 979126962
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 01_TempleBeholder_Abyss-sheet_17
+      name: 01_TempleBeholder_Abyss_17
       rect:
         serializedVersion: 2
-        x: 242
-        y: 4
-        width: 43
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 240
+        y: 0
+        width: 48
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 97a64fcd56a6d9f40800000000000000
-      internalID: 5736858486071126649
+      spriteID: 16a29805c820f4649a6b5110ce0b7869
+      internalID: -1678364264
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 1bed13c962b4f4f46a86d13d4b4cc382
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":48.0,"y":48.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      01_TempleBeholder_Abyss-sheet_0: 3226126644794962492
-      01_TempleBeholder_Abyss-sheet_1: -813225304471507314
-      01_TempleBeholder_Abyss-sheet_10: -2143863027838957056
-      01_TempleBeholder_Abyss-sheet_11: -4353137665021301862
-      01_TempleBeholder_Abyss-sheet_12: 3867055360298168617
-      01_TempleBeholder_Abyss-sheet_13: -696458115724646512
-      01_TempleBeholder_Abyss-sheet_14: -7806811216796290480
-      01_TempleBeholder_Abyss-sheet_15: 2519964969170797608
-      01_TempleBeholder_Abyss-sheet_16: -5657819287658758940
-      01_TempleBeholder_Abyss-sheet_17: 5736858486071126649
-      01_TempleBeholder_Abyss-sheet_2: -4218846613718904618
-      01_TempleBeholder_Abyss-sheet_3: -741560742225706595
-      01_TempleBeholder_Abyss-sheet_4: 886588538587585979
-      01_TempleBeholder_Abyss-sheet_5: 4366902990473376193
-      01_TempleBeholder_Abyss-sheet_6: 8804929666894878848
-      01_TempleBeholder_Abyss-sheet_7: -3566401308041343538
-      01_TempleBeholder_Abyss-sheet_8: 6013766415432587816
-      01_TempleBeholder_Abyss-sheet_9: 4400322979300603526
+      01_TempleBeholder_Abyss_0: -893214466
+      01_TempleBeholder_Abyss_1: 1906347634
+      01_TempleBeholder_Abyss_10: 7542347
+      01_TempleBeholder_Abyss_11: 251471226
+      01_TempleBeholder_Abyss_12: -1985165283
+      01_TempleBeholder_Abyss_13: 493559263
+      01_TempleBeholder_Abyss_14: -987337754
+      01_TempleBeholder_Abyss_15: -803953055
+      01_TempleBeholder_Abyss_16: 979126962
+      01_TempleBeholder_Abyss_17: -1678364264
+      01_TempleBeholder_Abyss_2: -1830597006
+      01_TempleBeholder_Abyss_3: -240891656
+      01_TempleBeholder_Abyss_4: 2124874147
+      01_TempleBeholder_Abyss_5: -1474508713
+      01_TempleBeholder_Abyss_6: -842435325
+      01_TempleBeholder_Abyss_7: -1365187820
+      01_TempleBeholder_Abyss_8: 1449835848
+      01_TempleBeholder_Abyss_9: 1558522589
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_0
+      name: 04_ClayEye_Abyss_0
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 64
-        width: 21
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ee14516e9492d6ab0800000000000000
-      internalID: -5013305412823989778
+      spriteID: 28ea371654cd66f4fbfd237c09726f5f
+      internalID: 759635436
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_1
+      name: 04_ClayEye_Abyss_1
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 64
-        width: 21
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e019e496a1bfdb070800000000000000
-      internalID: 8123925393700720910
+      spriteID: ae2f5a724290e3c40a2a411491c1b6d9
+      internalID: -2029502513
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_2
+      name: 04_ClayEye_Abyss_2
       rect:
         serializedVersion: 2
-        x: 69
+        x: 64
         y: 64
-        width: 21
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5d06c949a5dfa5b90800000000000000
-      internalID: -7252205684444602155
+      spriteID: 05c3b451e8b9a6241b0e284ec90472a1
+      internalID: -1432914089
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_3
+      name: 04_ClayEye_Abyss_3
       rect:
         serializedVersion: 2
-        x: 101
+        x: 96
         y: 64
-        width: 21
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1d5433e6dd51515c0800000000000000
-      internalID: -4245463032946014767
+      spriteID: 3d2f18bbd2b2ddf4c853d66c57c442ba
+      internalID: -1675233485
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_4
+      name: 04_ClayEye_Abyss_4
       rect:
         serializedVersion: 2
-        x: 133
+        x: 128
         y: 64
-        width: 21
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4f2d31394aa696f80800000000000000
-      internalID: -8112835998656507148
+      spriteID: 7bcd2236cd3f8be40990ac9d482982f1
+      internalID: 1516422139
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_5
+      name: 04_ClayEye_Abyss_5
       rect:
         serializedVersion: 2
-        x: 165
+        x: 160
         y: 64
-        width: 21
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f7c3b34f564dff210800000000000000
-      internalID: 1369046346098228351
+      spriteID: 7c064a0c859938e4baf378c122eab567
+      internalID: 804235902
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_6
+      name: 04_ClayEye_Abyss_6
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 32
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e44d2086f4eeccf10800000000000000
-      internalID: 2291468335239582798
+      spriteID: 6acdef0f03a37d642934c8e394e16105
+      internalID: 1070492429
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_7
+      name: 04_ClayEye_Abyss_7
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 32
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7d77684e601ee6450800000000000000
-      internalID: 6084047566344189911
+      spriteID: fd0ed3fa27b54e745b66940bac0c27ab
+      internalID: -1033668878
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_8
+      name: 04_ClayEye_Abyss_8
       rect:
         serializedVersion: 2
-        x: 69
+        x: 64
         y: 32
-        width: 22
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d55d0c79bb4525e90800000000000000
-      internalID: -7038470102945049251
+      spriteID: 50361cd7d6253ea46b0af7419e71797f
+      internalID: -425215381
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_9
+      name: 04_ClayEye_Abyss_9
       rect:
         serializedVersion: 2
-        x: 101
+        x: 96
         y: 32
-        width: 20
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: decdc50ca1e379090800000000000000
-      internalID: -8027879526147236627
+      spriteID: 6b4070daf7d44044a94c250d412e0acb
+      internalID: -1920046081
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_10
+      name: 04_ClayEye_Abyss_10
       rect:
         serializedVersion: 2
-        x: 133
+        x: 128
         y: 32
-        width: 21
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3d00262ec121cd550800000000000000
-      internalID: 6186839903366676691
+      spriteID: 574aa3a644afab341b13273cfcbaaf39
+      internalID: 1550669135
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_11
+      name: 04_ClayEye_Abyss_11
       rect:
         serializedVersion: 2
-        x: 165
+        x: 160
         y: 32
-        width: 21
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 69c693fc8019649f0800000000000000
-      internalID: -484540442873336682
+      spriteID: 040f2bb8e17243247b614791dd5537fd
+      internalID: 976561120
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_12
+      name: 04_ClayEye_Abyss_12
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 0
-        width: 21
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c3712a9ca36dd9170800000000000000
-      internalID: 8186935245608720188
+      spriteID: 3c94c985d78605f44aa51172a39b30e1
+      internalID: -141869244
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_13
+      name: 04_ClayEye_Abyss_13
       rect:
         serializedVersion: 2
-        x: 37
+        x: 32
         y: 0
-        width: 21
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 880c0fd8579fec8c0800000000000000
-      internalID: -3976967137633714040
+      spriteID: 4a7303c8995a58f409192d928775996a
+      internalID: -1642064675
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_14
+      name: 04_ClayEye_Abyss_14
       rect:
         serializedVersion: 2
-        x: 69
+        x: 64
         y: 0
-        width: 21
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 779fd7a60686c5ab0800000000000000
-      internalID: -5018021121484785289
+      spriteID: 1668d0971fadc8549828f84c7cc87d87
+      internalID: -920936090
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_15
+      name: 04_ClayEye_Abyss_15
       rect:
         serializedVersion: 2
-        x: 101
+        x: 96
         y: 0
-        width: 22
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 672992813469a08e0800000000000000
-      internalID: -1726402292230811018
+      spriteID: d00d933f47d5b4c4d9aeec47bc111ba7
+      internalID: 1848983711
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_16
+      name: 04_ClayEye_Abyss_16
       rect:
         serializedVersion: 2
-        x: 133
+        x: 128
         y: 0
-        width: 21
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c0db1403c05112b0800000000000000
-      internalID: -5615618461836521276
+      spriteID: 229859586b28d5947aeed34f6215cf5f
+      internalID: -1665634471
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 04_ClayEye_Abyss-sheet_17
+      name: 04_ClayEye_Abyss_17
       rect:
         serializedVersion: 2
-        x: 165
+        x: 160
         y: 0
-        width: 21
-        height: 13
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 788188ccd8e4d57e0800000000000000
-      internalID: -1775176307185280889
+      spriteID: 2e9d0a072369fd24fa96f1f84eec4e0d
+      internalID: -524504769
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 47e184bcbc2008b429ec414dd7a0fb20
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      04_ClayEye_Abyss-sheet_0: -5013305412823989778
-      04_ClayEye_Abyss-sheet_1: 8123925393700720910
-      04_ClayEye_Abyss-sheet_10: 6186839903366676691
-      04_ClayEye_Abyss-sheet_11: -484540442873336682
-      04_ClayEye_Abyss-sheet_12: 8186935245608720188
-      04_ClayEye_Abyss-sheet_13: -3976967137633714040
-      04_ClayEye_Abyss-sheet_14: -5018021121484785289
-      04_ClayEye_Abyss-sheet_15: -1726402292230811018
-      04_ClayEye_Abyss-sheet_16: -5615618461836521276
-      04_ClayEye_Abyss-sheet_17: -1775176307185280889
-      04_ClayEye_Abyss-sheet_2: -7252205684444602155
-      04_ClayEye_Abyss-sheet_3: -4245463032946014767
-      04_ClayEye_Abyss-sheet_4: -8112835998656507148
-      04_ClayEye_Abyss-sheet_5: 1369046346098228351
-      04_ClayEye_Abyss-sheet_6: 2291468335239582798
-      04_ClayEye_Abyss-sheet_7: 6084047566344189911
-      04_ClayEye_Abyss-sheet_8: -7038470102945049251
-      04_ClayEye_Abyss-sheet_9: -8027879526147236627
+      04_ClayEye_Abyss_0: 759635436
+      04_ClayEye_Abyss_1: -2029502513
+      04_ClayEye_Abyss_10: 1550669135
+      04_ClayEye_Abyss_11: 976561120
+      04_ClayEye_Abyss_12: -141869244
+      04_ClayEye_Abyss_13: -1642064675
+      04_ClayEye_Abyss_14: -920936090
+      04_ClayEye_Abyss_15: 1848983711
+      04_ClayEye_Abyss_16: -1665634471
+      04_ClayEye_Abyss_17: -524504769
+      04_ClayEye_Abyss_2: -1432914089
+      04_ClayEye_Abyss_3: -1675233485
+      04_ClayEye_Abyss_4: 1516422139
+      04_ClayEye_Abyss_5: 804235902
+      04_ClayEye_Abyss_6: 1070492429
+      04_ClayEye_Abyss_7: -1033668878
+      04_ClayEye_Abyss_8: -425215381
+      04_ClayEye_Abyss_9: -1920046081
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

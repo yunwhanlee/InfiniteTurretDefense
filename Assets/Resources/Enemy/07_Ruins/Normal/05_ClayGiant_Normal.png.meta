@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_0
+      name: 05_ClayGiant_Normal_0
       rect:
         serializedVersion: 2
-        x: 6
+        x: 0
         y: 64
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 57328aae4557be2f0800000000000000
-      internalID: -942530689429396619
+      spriteID: 5d765f86319418d4ea14921c78c1412c
+      internalID: 619593187
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_1
+      name: 05_ClayGiant_Normal_1
       rect:
         serializedVersion: 2
-        x: 6
-        y: 34
-        width: 20
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: de309fb7e0c39ed10800000000000000
-      internalID: 2155319929580618733
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_2
-      rect:
-        serializedVersion: 2
-        x: 38
+        x: 32
         y: 64
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 516b9b7f7826042c0800000000000000
-      internalID: -4449448095725799915
+      spriteID: 9f43dae288c4a664ca5751c54ee26676
+      internalID: -1311740731
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_3
+      name: 05_ClayGiant_Normal_2
       rect:
         serializedVersion: 2
-        x: 71
+        x: 64
         y: 64
-        width: 17
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9b1dd434d1ed30570800000000000000
-      internalID: 8431827144632291769
+      spriteID: 0f35981e997b8be40b345f93147643d5
+      internalID: -5825632
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_4
+      name: 05_ClayGiant_Normal_3
       rect:
         serializedVersion: 2
-        x: 103
+        x: 96
         y: 64
-        width: 17
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0ae377b5d94b19c80800000000000000
-      internalID: -8317668448839188832
+      spriteID: d1deef626f7e8a44ba795ce52ec26cc7
+      internalID: 1568696618
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_5
+      name: 05_ClayGiant_Normal_4
       rect:
         serializedVersion: 2
-        x: 135
-        y: 63
-        width: 16
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fbc8cea15a9d07290800000000000000
-      internalID: -7894570843635938113
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_6
-      rect:
-        serializedVersion: 2
-        x: 166
+        x: 128
         y: 64
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0d06e8459f2ac68e0800000000000000
-      internalID: -1698803767676346160
+      spriteID: 81498e045500f5e4ab90e9563a34feb9
+      internalID: -1132616908
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_7
+      name: 05_ClayGiant_Normal_5
       rect:
         serializedVersion: 2
-        x: 39
-        y: 34
-        width: 20
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e2e39b71a576010e0800000000000000
-      internalID: -2301225772943589842
+      spriteID: fa7a147d4067c044bbe335e2aefa617c
+      internalID: -193265942
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_8
+      name: 05_ClayGiant_Normal_6
       rect:
         serializedVersion: 2
-        x: 72
-        y: 34
-        width: 19
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 92c50d21a6761c490800000000000000
-      internalID: -7727781780311221207
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_9
-      rect:
-        serializedVersion: 2
-        x: 104
+        x: 0
         y: 32
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f897af5edab46d5c0800000000000000
-      internalID: -4191079192961844849
+      spriteID: d73414b5357acf645ba10429215f5847
+      internalID: 1965766617
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_10
+      name: 05_ClayGiant_Normal_7
       rect:
         serializedVersion: 2
-        x: 135
+        x: 32
         y: 32
-        width: 20
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 64f5899236f3f7af0800000000000000
-      internalID: -396528547053150394
+      spriteID: 53bf32e0f2a19204c9f3379d3568fde8
+      internalID: -947436543
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_11
+      name: 05_ClayGiant_Normal_8
       rect:
         serializedVersion: 2
-        x: 167
+        x: 64
         y: 32
-        width: 20
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e4d328cd2afbc2310800000000000000
-      internalID: 1381689891901029710
+      spriteID: 65a310c7563e738499a4fecc1f653369
+      internalID: -2121718945
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_12
+      name: 05_ClayGiant_Normal_9
       rect:
         serializedVersion: 2
-        x: 6
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86594ecb6a23967458d3bbb8ed63a997
+      internalID: -81458903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Normal_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eedca3822e931e24a9de90ebbb6a30b9
+      internalID: 925508445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Normal_11
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 835c27020232d4647ad2e776ff5fcde5
+      internalID: -1139809460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Normal_12
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 0
-        width: 19
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a37a1f359d6c0f380800000000000000
-      internalID: -8939426623611885766
+      spriteID: 3fcf221d7e82943459ee16c59a014559
+      internalID: -201426040
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_13
+      name: 05_ClayGiant_Normal_13
       rect:
         serializedVersion: 2
-        x: 39
-        y: 1
-        width: 17
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 8a29c582e2ab884d0800000000000000
-      internalID: -3132048833427762520
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_14
-      rect:
-        serializedVersion: 2
-        x: 71
-        y: 1
-        width: 19
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 9b61a9abe6b547290800000000000000
-      internalID: -7893583715738446151
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_15
-      rect:
-        serializedVersion: 2
-        x: 101
+        x: 32
         y: 0
-        width: 22
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 144efc888ec1c6b30800000000000000
-      internalID: 4281829130775815233
+      spriteID: f1314f47670e37042b8f31a2711905a4
+      internalID: 1056518496
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_16
+      name: 05_ClayGiant_Normal_14
       rect:
         serializedVersion: 2
-        x: 133
+        x: 64
         y: 0
-        width: 22
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 409f3fe387567cad0800000000000000
-      internalID: -2682063485949183740
+      spriteID: 862efac406a74e949a73251fc39a0e37
+      internalID: -1506784111
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 05_ClayGiant_Normal-sheet_17
+      name: 05_ClayGiant_Normal_15
       rect:
         serializedVersion: 2
-        x: 165
+        x: 96
         y: 0
-        width: 22
-        height: 14
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9107cb53761e63930800000000000000
-      internalID: 4122730342303690777
+      spriteID: 8920ddd17c28a4542bad16b68200a229
+      internalID: 345499109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Normal_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32f1eac038b33a944b2dda5a805cd76f
+      internalID: 1837881160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_ClayGiant_Normal_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe9054b2b3fcc9d4f9fb31d3232e253d
+      internalID: 898923081
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 3314c2f383438cf4c9e3b5996ad35373
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      05_ClayGiant_Normal-sheet_0: -942530689429396619
-      05_ClayGiant_Normal-sheet_1: 2155319929580618733
-      05_ClayGiant_Normal-sheet_10: -396528547053150394
-      05_ClayGiant_Normal-sheet_11: 1381689891901029710
-      05_ClayGiant_Normal-sheet_12: -8939426623611885766
-      05_ClayGiant_Normal-sheet_13: -3132048833427762520
-      05_ClayGiant_Normal-sheet_14: -7893583715738446151
-      05_ClayGiant_Normal-sheet_15: 4281829130775815233
-      05_ClayGiant_Normal-sheet_16: -2682063485949183740
-      05_ClayGiant_Normal-sheet_17: 4122730342303690777
-      05_ClayGiant_Normal-sheet_2: -4449448095725799915
-      05_ClayGiant_Normal-sheet_3: 8431827144632291769
-      05_ClayGiant_Normal-sheet_4: -8317668448839188832
-      05_ClayGiant_Normal-sheet_5: -7894570843635938113
-      05_ClayGiant_Normal-sheet_6: -1698803767676346160
-      05_ClayGiant_Normal-sheet_7: -2301225772943589842
-      05_ClayGiant_Normal-sheet_8: -7727781780311221207
-      05_ClayGiant_Normal-sheet_9: -4191079192961844849
+      05_ClayGiant_Normal_0: 619593187
+      05_ClayGiant_Normal_1: -1311740731
+      05_ClayGiant_Normal_10: 925508445
+      05_ClayGiant_Normal_11: -1139809460
+      05_ClayGiant_Normal_12: -201426040
+      05_ClayGiant_Normal_13: 1056518496
+      05_ClayGiant_Normal_14: -1506784111
+      05_ClayGiant_Normal_15: 345499109
+      05_ClayGiant_Normal_16: 1837881160
+      05_ClayGiant_Normal_17: 898923081
+      05_ClayGiant_Normal_2: -5825632
+      05_ClayGiant_Normal_3: 1568696618
+      05_ClayGiant_Normal_4: -1132616908
+      05_ClayGiant_Normal_5: -193265942
+      05_ClayGiant_Normal_6: 1965766617
+      05_ClayGiant_Normal_7: -947436543
+      05_ClayGiant_Normal_8: -2121718945
+      05_ClayGiant_Normal_9: -81458903
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

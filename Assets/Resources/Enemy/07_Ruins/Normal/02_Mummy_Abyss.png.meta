@@ -88,7 +88,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -102,7 +102,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -125,7 +125,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -164,397 +164,397 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_0
+      name: 02_Mummy_Abyss_0
       rect:
         serializedVersion: 2
-        x: 10
+        x: 0
         y: 64
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 39d78ddc8944e5170800000000000000
-      internalID: 8169042197175893395
+      spriteID: 989e212621352904a84f34392e00ada3
+      internalID: 1190898719
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_1
+      name: 02_Mummy_Abyss_1
       rect:
         serializedVersion: 2
-        x: 42
+        x: 32
         y: 64
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 04a65ba2dd3c369c0800000000000000
-      internalID: -3935086294719960512
+      spriteID: 56fdbf14aab52bf41b0ce0cbf955811e
+      internalID: -2123644359
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_2
+      name: 02_Mummy_Abyss_2
       rect:
         serializedVersion: 2
-        x: 74
+        x: 64
         y: 64
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9f0566ceafec76ea0800000000000000
-      internalID: -5879503211405618951
+      spriteID: 74bbb37d0ef084f4facb72b31744b579
+      internalID: 230621729
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_3
+      name: 02_Mummy_Abyss_3
       rect:
         serializedVersion: 2
-        x: 106
+        x: 96
         y: 64
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fc2fedcb94b96a110800000000000000
-      internalID: 1271874685782389455
+      spriteID: 0b4f8596aca044741a9f1611c29e86ae
+      internalID: 1232660379
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_4
+      name: 02_Mummy_Abyss_4
       rect:
         serializedVersion: 2
-        x: 138
+        x: 128
         y: 64
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2752a4636aa5d47c0800000000000000
-      internalID: -4085509617033271950
+      spriteID: d2a11dcc0b0d2474ebb6b693c30c62ec
+      internalID: -419855645
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_5
+      name: 02_Mummy_Abyss_5
       rect:
         serializedVersion: 2
-        x: 170
+        x: 160
         y: 64
-        width: 12
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 86994bd1c0897bec0800000000000000
-      internalID: -3551202603352942232
+      spriteID: 58ad3ba78ac04cb469b38ccd4d12479f
+      internalID: 129422771
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_6
+      name: 02_Mummy_Abyss_6
       rect:
         serializedVersion: 2
-        x: 9
+        x: 0
         y: 32
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 163ec4fad1ee9b3a0800000000000000
-      internalID: -6649021563573312671
+      spriteID: b8355b9ed15abea4880a4f9542667e51
+      internalID: 599670110
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_7
+      name: 02_Mummy_Abyss_7
       rect:
         serializedVersion: 2
-        x: 41
+        x: 32
         y: 32
-        width: 13
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 418c949eb34fcea00800000000000000
-      internalID: 787272573037168660
+      spriteID: 4cedc7412f7cbeb4894c88cdac42605f
+      internalID: -1276210668
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_8
+      name: 02_Mummy_Abyss_8
       rect:
         serializedVersion: 2
-        x: 72
+        x: 64
         y: 32
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3af9ff413436e3140800000000000000
-      internalID: 4701304200787632035
+      spriteID: 681856aa54c89bd4bbf21baf16a8e671
+      internalID: 639759045
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_9
+      name: 02_Mummy_Abyss_9
       rect:
         serializedVersion: 2
-        x: 103
+        x: 96
         y: 32
-        width: 15
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2ce7863ce19a9cc90800000000000000
-      internalID: -7148996983881433406
+      spriteID: a412842d2a39732439d6471a22e2781a
+      internalID: 1523107189
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_10
+      name: 02_Mummy_Abyss_10
       rect:
         serializedVersion: 2
-        x: 136
+        x: 128
         y: 32
-        width: 14
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6bf12ab8112b12cb0800000000000000
-      internalID: -4890431931920801866
+      spriteID: 0a9f646b60147134c94ff5a4dc3133c8
+      internalID: -177174265
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_11
+      name: 02_Mummy_Abyss_11
       rect:
         serializedVersion: 2
-        x: 168
+        x: 160
         y: 32
-        width: 14
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d05056778f2b587a0800000000000000
-      internalID: -6375492917248326387
+      spriteID: b2afb4f80f298834c97a0c3595c8fa4b
+      internalID: 409002842
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_12
+      name: 02_Mummy_Abyss_12
       rect:
         serializedVersion: 2
-        x: 9
+        x: 0
         y: 0
-        width: 14
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6502bf44d8232fe60800000000000000
-      internalID: 7994507870865137750
+      spriteID: 3a4a180374011be41b7da8a46706638f
+      internalID: -898037621
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_13
+      name: 02_Mummy_Abyss_13
       rect:
         serializedVersion: 2
-        x: 41
+        x: 32
         y: 0
-        width: 13
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 829c157273ac0b8f0800000000000000
-      internalID: -526698818170664664
+      spriteID: a09e3c27584999647988f31175bb5692
+      internalID: 618120331
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_14
+      name: 02_Mummy_Abyss_14
       rect:
         serializedVersion: 2
-        x: 71
-        y: 1
-        width: 16
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d5bd8b91822521480800000000000000
-      internalID: -8929984778938557603
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_15
-      rect:
-        serializedVersion: 2
-        x: 102
+        x: 64
         y: 0
-        width: 19
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 621059700e3af6ff0800000000000000
-      internalID: -40633689027837658
+      spriteID: 24441e2f06d80364f8ab2d350f0af853
+      internalID: -1396046039
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_16
+      name: 02_Mummy_Abyss_15
       rect:
         serializedVersion: 2
-        x: 133
+        x: 96
         y: 0
-        width: 19
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8768ec64584019740800000000000000
-      internalID: 5156908018781030008
+      spriteID: a1db89f7cd2bde2459be6c87e4f95f14
+      internalID: -1801852023
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: 02_Mummy_Abyss-sheet_17
+      name: 02_Mummy_Abyss_16
       rect:
         serializedVersion: 2
-        x: 165
+        x: 128
         y: 0
-        width: 19
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 26e6f0fe265eff700800000000000000
-      internalID: 576431490407034466
+      spriteID: ffa63e7722809f14ab12e8d745623692
+      internalID: -1694938833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_Mummy_Abyss_17
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4095a8ba9782c3a4da662590a9424c9b
+      internalID: -1745878162
       vertices: []
       indices: 
       edges: []
@@ -563,7 +563,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 76b7018d173b1be4584f42c29e813989
     internalID: 0
     vertices: []
     indices: 
@@ -571,26 +571,28 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      02_Mummy_Abyss-sheet_0: 8169042197175893395
-      02_Mummy_Abyss-sheet_1: -3935086294719960512
-      02_Mummy_Abyss-sheet_10: -4890431931920801866
-      02_Mummy_Abyss-sheet_11: -6375492917248326387
-      02_Mummy_Abyss-sheet_12: 7994507870865137750
-      02_Mummy_Abyss-sheet_13: -526698818170664664
-      02_Mummy_Abyss-sheet_14: -8929984778938557603
-      02_Mummy_Abyss-sheet_15: -40633689027837658
-      02_Mummy_Abyss-sheet_16: 5156908018781030008
-      02_Mummy_Abyss-sheet_17: 576431490407034466
-      02_Mummy_Abyss-sheet_2: -5879503211405618951
-      02_Mummy_Abyss-sheet_3: 1271874685782389455
-      02_Mummy_Abyss-sheet_4: -4085509617033271950
-      02_Mummy_Abyss-sheet_5: -3551202603352942232
-      02_Mummy_Abyss-sheet_6: -6649021563573312671
-      02_Mummy_Abyss-sheet_7: 787272573037168660
-      02_Mummy_Abyss-sheet_8: 4701304200787632035
-      02_Mummy_Abyss-sheet_9: -7148996983881433406
+      02_Mummy_Abyss_0: 1190898719
+      02_Mummy_Abyss_1: -2123644359
+      02_Mummy_Abyss_10: -177174265
+      02_Mummy_Abyss_11: 409002842
+      02_Mummy_Abyss_12: -898037621
+      02_Mummy_Abyss_13: 618120331
+      02_Mummy_Abyss_14: -1396046039
+      02_Mummy_Abyss_15: -1801852023
+      02_Mummy_Abyss_16: -1694938833
+      02_Mummy_Abyss_17: -1745878162
+      02_Mummy_Abyss_2: 230621729
+      02_Mummy_Abyss_3: 1232660379
+      02_Mummy_Abyss_4: -419855645
+      02_Mummy_Abyss_5: 129422771
+      02_Mummy_Abyss_6: 599670110
+      02_Mummy_Abyss_7: -1276210668
+      02_Mummy_Abyss_8: 639759045
+      02_Mummy_Abyss_9: 1523107189
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
