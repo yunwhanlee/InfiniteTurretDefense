@@ -22091,7 +22091,7 @@ MonoBehaviour:
   enemyGroupTf: {fileID: 858433424}
   span: 1
   time: 0
-  spawnRadius: 6
+  spawnMargin: 0.5
   enemyPref: {fileID: 6987808597734571069, guid: d94db3498a2e39d45836919f969c0996, type: 3}
   killCnt: 0
   enemyCnt: 0

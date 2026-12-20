@@ -200,7 +200,6 @@ public class Enemy : MonoBehaviour
         hp = maxHp;
         hpSlider.value = (float)hp / maxHp;
 
-
         // 방향
         towerTf = GM._.tower.transform;
         curTarget = towerTf;
@@ -428,8 +427,7 @@ public class Enemy : MonoBehaviour
 
     public void SetSprLibAst(SpriteLibraryAsset[] sprLibAstArr)
     {
-        int len = sprLibAstArr.Length;
-        int randIdx = Random.Range(0, len);
+        int randIdx = Random.Range(0, sprLibAstArr.Length);
         sprLib.spriteLibraryAsset = sprLibAstArr[randIdx];
     }
 #endregion

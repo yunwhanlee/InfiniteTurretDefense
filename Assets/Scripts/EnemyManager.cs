@@ -9,12 +9,12 @@ public class EnemyManager : MonoBehaviour
     public Transform enemyGroupTf;
     IObjectPool<Enemy> pool;    public IObjectPool<Enemy> Pool { get => pool; }
 
-    const int MAX_ENEMY_CNT = 99;           // 필드 최대 몬스터 수 (초과 시 게임오버)
+    const int MAX_ENEMY_CNT = 99;            // 필드 최대 몬스터 수 (초과 시 게임오버)
 
-    [SerializeField] float span = 1f;       // 일반 몬스터 소환주기
+    [SerializeField] float span = 1f;        // 일반 몬스터 소환주기
     [SerializeField] float time;
-    [SerializeField] float spawnRadius;     // 몬스터 생성 원 크기
-    [SerializeField] Enemy enemyPref;       // 몬스터 프리팹
+    [SerializeField] float spawnMargin = 1f; // 카메라 화면 경계 기준 스폰 여백 (양수: 화면 밖)
+    [SerializeField] Enemy enemyPref;        // 몬스터 프리팹
 
     [SerializeField] int killCnt;   public int KillCnt
     {
@@ -94,14 +94,16 @@ public class EnemyManager : MonoBehaviour
         if (enemy != null)
             Destroy(enemy.gameObject);
     }
+#endregion
 
+#region SPAWN
     /// <summary>
     /// 공통 적 생성 (moveSpeed는 Init 전에 적용해 originMoveSpeed가 정상 저장되도록 함)
     /// </summary>
-    public Enemy SpawnEnemy(int maxHp, int dmg, int coin, float moveSpeed, float scale, SpriteLibraryAsset[] sprLibAstArr)
+    private Enemy SpawnEnemy(int maxHp, int dmg, int coin, float moveSpeed, float scale, SpriteLibraryAsset[] sprLibAstArr)
     {
         Enemy enemy = pool.Get();
-        enemy.transform.position = GetRandomCirclePosition(spawnRadius);
+        enemy.transform.position = GetRandomRectPosition();
         enemy.transform.localScale = Vector3.one * scale;
         enemy.moveSpeed = moveSpeed;
         enemy.SetSprLibAst(sprLibAstArr);
@@ -110,18 +112,20 @@ public class EnemyManager : MonoBehaviour
         EnemyCnt++;
         return enemy;
     }
-#endregion
 
-#region SPAWN
-    /// <summary> 일반 몬스터 소환 </summary>
-    void SpawnNormal()
+    /// <summary>
+    /// 일반 몬스터 소환
+    /// </summary>
+    private void SpawnNormal()
     {
         EnemyStat normal = GM._.stm.Normal;
         Enemy enemy = SpawnEnemy(normal.hp, normal.dmg, normal.coin, moveSpeed: 1f, scale: 1f, GM._.stm.stage1_MonsterSprLibAstArr);
         enemy.OnDeadEvent = (e) => pool.Release(e);
     }
 
-    /// <summary> 엘리트 몬스터 소환 (StageManager 2, 4, 6, 8웨이브 진입 시 호출) </summary>
+    /// <summary>
+    /// 엘리트 몬스터 소환 (StageManager 2, 4, 6, 8웨이브 진입 시 호출)
+    /// </summary>
     public void SpawnElite()
     {
         Debug.Log("엘리트 몬스터 소환");
@@ -130,7 +134,9 @@ public class EnemyManager : MonoBehaviour
         enemy.OnDeadEvent = (e) => pool.Release(e);
     }
 
-    /// <summary> 보스 몬스터 소환 (StageManager 보스전 시작 시 호출) </summary>
+    /// <summary>
+    /// 보스 몬스터 소환 (StageManager 보스전 시작 시 호출)
+    /// </summary>
     public void SpawnBoss()
     {
         Debug.Log("보스 몬스터 소환");
@@ -146,7 +152,9 @@ public class EnemyManager : MonoBehaviour
         };
     }
 
-    /// <summary> 보스전 시간 초과 시 보스 오브젝트 정리 </summary>
+    /// <summary>
+    /// 보스전 시간 초과 시 보스 오브젝트 정리
+    /// </summary>
     public void ClearBoss()
     {
         if (curBoss == null)
@@ -211,42 +219,85 @@ public class EnemyManager : MonoBehaviour
         EnemyCnt = 0;
         time = span;
     }
-    
-    Vector3 GetRandomCirclePosition(float radius)
+
+    /// <summary>
+    /// 카메라 참조 변수 세팅
+    /// </summary>
+    private bool TryGetSpawnRect(out Vector3 center, out float halfW, out float halfH)
     {
-        float angle = Random.Range(0f, 360f);
-        float rad = angle * Mathf.Deg2Rad;
+        // 카메라 컴포넌트 확인 예외처리
+        Camera cam = Camera.main;
+        if (cam == null || !cam.orthographic)
+        {
+            center = Vector3.zero;
+            halfW = 0f;
+            halfH = 0f;
+            return false;
+        }
 
-        Vector3 dir = new Vector3(
-            Mathf.Cos(rad),
-            Mathf.Sin(rad),
-            0
-        );
+        halfH = Mathf.Max(0f, cam.orthographicSize + spawnMargin);
+        halfW = Mathf.Max(0f, cam.orthographicSize * cam.aspect + spawnMargin);
+        center = new Vector3(cam.transform.position.x, cam.transform.position.y, 0f);
+        return true;
+    }
 
-        return Vector3.zero + dir * radius;
+    /// <summary>
+    /// 현재 카메라 화면 기준 스폰 영역의 랜덤 좌표 반환
+    /// </summary>
+    private Vector3 GetRandomRectPosition()
+    {
+        Vector3 center;
+        float halfW, halfH;
+
+        if (!TryGetSpawnRect(out center, out halfW, out halfH))
+            return Vector3.zero;
+
+        float width = halfW * 2f;
+        float height = halfH * 2f;
+        float rectOutline = (width + height) * 2f; // 사각형 둘레 길이 (네 변을 쭉 펼쳐서 직선으로 만든다는 개념)
+        float t = Random.Range(0f, rectOutline);
+
+        float x, y;
+        if (t < width)
+        {
+            // 상단 변 (좌 -> 우)
+            x = -halfW + t;
+            y = halfH;
+        }
+        else if (t < width + height)
+        {
+            // 우측 변 (상 -> 하)
+            x = halfW;
+            y = halfH - (t - width);
+        }
+        else if (t < width * 2f + height)
+        {
+            // 하단 변 (우 -> 좌)
+            x = halfW - (t - width - height);
+            y = -halfH;
+        }
+        else
+        {
+            // 좌측 변 (하 -> 상)
+            x = -halfW;
+            y = -halfH + (t - width * 2f - height);
+        }
+
+        return center + new Vector3(x, y, 0f);
     }
 #endregion
 
 #region GIZMOS
-    void OnDrawGizmosSelected()
+    private void OnDrawGizmosSelected()
     {
-        const int SEGMENTS = 64;
+        Vector3 center;
+        float halfW, halfH;
+
+        if (!TryGetSpawnRect(out center, out halfW, out halfH))
+            return;
+
         Gizmos.color = Color.green;
-        Vector2 prev = new Vector2(spawnRadius, 0f);
-
-        for (int i = 1; i <= SEGMENTS; i++)
-        {
-            float angle = (360f / SEGMENTS) * i;
-            float rad = angle * Mathf.Deg2Rad;
-
-            Vector2 next = new Vector2(
-                Mathf.Cos(rad) * spawnRadius,
-                Mathf.Sin(rad) * spawnRadius
-            );
-
-            Gizmos.DrawLine(prev, next);
-            prev = next;
-        }
+        Gizmos.DrawWireCube(center, new Vector3(halfW * 2f, halfH * 2f, 0f));
     }
 #endregion
 }
