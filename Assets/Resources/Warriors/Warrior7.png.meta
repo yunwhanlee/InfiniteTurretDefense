@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,7 +95,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -134,177 +134,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: warrior_tier7_192x192_0
+      name: Warrior7_0
       rect:
         serializedVersion: 2
-        x: 22
-        y: 135
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 70002e5c2fbc87300800000000000000
-      internalID: 250174022881509383
+      spriteID: 0b76a6ba0774ae243883af32b58c7687
+      internalID: -1760108804
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: warrior_tier7_192x192_1
+      name: Warrior7_1
       rect:
         serializedVersion: 2
-        x: 87
-        y: 135
-        width: 19
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5fad8c1a1403dc350800000000000000
-      internalID: 6038535733819005685
+      spriteID: 14d41dc30a4df6a4b98f7e5a3de30e8a
+      internalID: 974569145
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: warrior_tier7_192x192_2
+      name: Warrior7_2
       rect:
         serializedVersion: 2
-        x: 21
-        y: 71
-        width: 23
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2bcd14fb6f6ddf6c0800000000000000
-      internalID: -4107890929832960846
+      spriteID: 2112c872f43297b458c1a3453c947b45
+      internalID: -24466217
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: warrior_tier7_192x192_3
+      name: Warrior7_3
       rect:
         serializedVersion: 2
-        x: 84
-        y: 71
-        width: 24
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 640c28ddea7875d00800000000000000
-      internalID: 961386230577283142
+      spriteID: 5dba4e5e3b1b1554b9375a9318b576f9
+      internalID: 1383536236
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: warrior_tier7_192x192_4
+      name: Warrior7_4
       rect:
         serializedVersion: 2
-        x: 148
-        y: 71
-        width: 24
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2680cfc859b4f5f70800000000000000
-      internalID: 9178137671291897954
+      spriteID: de75c9157bca8a143a0ce3f096da6811
+      internalID: 1088223528
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: warrior_tier7_192x192_5
+      name: Warrior7_5
       rect:
         serializedVersion: 2
-        x: 22
-        y: 7
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8a52c375d161ed370800000000000000
-      internalID: 8349135074464900520
+      spriteID: 6b41e5f87e44b674ebd1ea70dd513f47
+      internalID: -1239819358
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: warrior_tier7_192x192_6
+      name: Warrior7_6
       rect:
         serializedVersion: 2
-        x: 88
-        y: 7
-        width: 28
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e7747b2313a40d3c0800000000000000
-      internalID: -4336884865993062530
+      spriteID: 9f4fd5fee6ab1ca4bb96495fb19ff197
+      internalID: 1139365503
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: warrior_tier7_192x192_7
+      name: Warrior7_7
       rect:
         serializedVersion: 2
-        x: 152
-        y: 7
-        width: 27
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e631d9f9f87fb23a0800000000000000
-      internalID: -6688980625298484370
+      spriteID: 7e48aac633f7c5a4da9a653c83e17e7c
+      internalID: 1188723641
       vertices: []
       indices: 
       edges: []
@@ -313,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c33be8b1ebaded84f8fdba719ddf92f3
     internalID: 0
     vertices: []
     indices: 
@@ -321,16 +321,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      warrior_tier7_192x192_0: 250174022881509383
-      warrior_tier7_192x192_1: 6038535733819005685
-      warrior_tier7_192x192_2: -4107890929832960846
-      warrior_tier7_192x192_3: 961386230577283142
-      warrior_tier7_192x192_4: 9178137671291897954
-      warrior_tier7_192x192_5: 8349135074464900520
-      warrior_tier7_192x192_6: -4336884865993062530
-      warrior_tier7_192x192_7: -6688980625298484370
+      Warrior7_0: -1760108804
+      Warrior7_1: 974569145
+      Warrior7_2: -24466217
+      Warrior7_3: 1383536236
+      Warrior7_4: 1088223528
+      Warrior7_5: -1239819358
+      Warrior7_6: 1139365503
+      Warrior7_7: 1188723641
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

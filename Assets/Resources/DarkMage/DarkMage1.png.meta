@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,7 +95,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -134,177 +134,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: darkmage_tier1_192x192_0
+      name: DarkMage1_0
       rect:
         serializedVersion: 2
-        x: 25
-        y: 135
-        width: 15
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1a2321b54154555c0800000000000000
-      internalID: -4227396721487760735
+      spriteID: d1d370edec151954984dae6d3e711772
+      internalID: -2097069511
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: darkmage_tier1_192x192_1
+      name: DarkMage1_1
       rect:
         serializedVersion: 2
-        x: 89
-        y: 135
-        width: 15
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a6339050a5aa50650800000000000000
-      internalID: 6198547765753623402
+      spriteID: 7523270710e15094c8b0bd33cc93f78c
+      internalID: 1097687130
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: darkmage_tier1_192x192_2
+      name: DarkMage1_2
       rect:
         serializedVersion: 2
-        x: 24
-        y: 70
-        width: 16
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 767c0d63927e06870800000000000000
-      internalID: 8674187046514902887
+      spriteID: 790fc1744c0fc704db2b4f24c005dbd2
+      internalID: -377713526
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: darkmage_tier1_192x192_3
+      name: DarkMage1_3
       rect:
         serializedVersion: 2
-        x: 87
-        y: 71
-        width: 18
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 70efeeb24e1f016a0800000000000000
-      internalID: -6480413901494223353
+      spriteID: f64dd02f2291716408895790b91b1821
+      internalID: 1370930098
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: darkmage_tier1_192x192_4
+      name: DarkMage1_4
       rect:
         serializedVersion: 2
-        x: 151
-        y: 71
-        width: 18
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d26b556d17333f010800000000000000
-      internalID: 1221376487967798829
+      spriteID: 69115a99bd598c34aa903b8995fefda4
+      internalID: -476660618
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: darkmage_tier1_192x192_5
+      name: DarkMage1_5
       rect:
         serializedVersion: 2
-        x: 25
-        y: 7
-        width: 15
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1c5c39aaeb0c99210800000000000000
-      internalID: 1340314289257563585
+      spriteID: 3ddbf7e919323d24f91ae81110c12416
+      internalID: -16468292
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: darkmage_tier1_192x192_6
+      name: DarkMage1_6
       rect:
         serializedVersion: 2
-        x: 89
-        y: 7
-        width: 23
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 00b992194dba461a0800000000000000
-      internalID: -6817135006475248896
+      spriteID: 8a57af426fd919c4db5b788862a537f0
+      internalID: 1569727417
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: darkmage_tier1_192x192_7
+      name: DarkMage1_7
       rect:
         serializedVersion: 2
-        x: 153
-        y: 7
-        width: 22
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 13d6a52f6e3c02da0800000000000000
-      internalID: -5971557709217370831
+      spriteID: 56522d6acff10fc4484b3aae7d407dc0
+      internalID: 2035273678
       vertices: []
       indices: 
       edges: []
@@ -313,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: ef32ed32effe1ed4189670a949e7d2d7
     internalID: 0
     vertices: []
     indices: 
@@ -321,16 +321,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      darkmage_tier1_192x192_0: -4227396721487760735
-      darkmage_tier1_192x192_1: 6198547765753623402
-      darkmage_tier1_192x192_2: 8674187046514902887
-      darkmage_tier1_192x192_3: -6480413901494223353
-      darkmage_tier1_192x192_4: 1221376487967798829
-      darkmage_tier1_192x192_5: 1340314289257563585
-      darkmage_tier1_192x192_6: -6817135006475248896
-      darkmage_tier1_192x192_7: -5971557709217370831
+      DarkMage1_0: -2097069511
+      DarkMage1_1: 1097687130
+      DarkMage1_2: -377713526
+      DarkMage1_3: 1370930098
+      DarkMage1_4: -476660618
+      DarkMage1_5: -16468292
+      DarkMage1_6: 1569727417
+      DarkMage1_7: 2035273678
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

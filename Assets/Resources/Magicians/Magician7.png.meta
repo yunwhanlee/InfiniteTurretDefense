@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,7 +95,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -134,177 +134,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: mage_tier7_192x192 copy_0
+      name: Magician7_0
       rect:
         serializedVersion: 2
-        x: 20
-        y: 135
-        width: 24
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c03398fb989b692b0800000000000000
-      internalID: -5578067087176682740
+      spriteID: 0039c19ff5a2bc044a28c9a11e78e504
+      internalID: -1472892182
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mage_tier7_192x192 copy_1
+      name: Magician7_1
       rect:
         serializedVersion: 2
-        x: 85
-        y: 135
-        width: 23
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e8abfb88e6e8088c0800000000000000
-      internalID: -3999039863713187186
+      spriteID: 363409e190d5a3b48a09287a7eae8cf6
+      internalID: 1654086881
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mage_tier7_192x192 copy_2
+      name: Magician7_2
       rect:
         serializedVersion: 2
-        x: 149
-        y: 135
-        width: 23
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 67613d9d970d63fe0800000000000000
-      internalID: -1209550228138289546
+      spriteID: dfac4979e6e14fe4ebefb675916a845d
+      internalID: 856625384
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mage_tier7_192x192 copy_3
+      name: Magician7_3
       rect:
         serializedVersion: 2
-        x: 21
-        y: 72
-        width: 24
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7423a8fddd843cf20800000000000000
-      internalID: 3441674658016539207
+      spriteID: 63e293f739e368c47b5cb85dbd897fba
+      internalID: 1367600317
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mage_tier7_192x192 copy_4
+      name: Magician7_4
       rect:
         serializedVersion: 2
-        x: 85
-        y: 71
-        width: 24
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 172a41c17ee2532f0800000000000000
-      internalID: -993836572621888911
+      spriteID: 3cce4b3a8de8b1d47bb499617b065f40
+      internalID: 1984526083
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mage_tier7_192x192 copy_5
+      name: Magician7_5
       rect:
         serializedVersion: 2
-        x: 149
-        y: 71
-        width: 28
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 04fa57501913f5760800000000000000
-      internalID: 7448726807625707328
+      spriteID: 36c43ee90509759499eafaefda660bf0
+      internalID: -797945369
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mage_tier7_192x192 copy_6
+      name: Magician7_6
       rect:
         serializedVersion: 2
-        x: 20
-        y: 7
-        width: 30
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0c4c57e06a48b5280800000000000000
-      internalID: -9053496777156213568
+      spriteID: c988f1b020c4ff647aedf0040043db44
+      internalID: 1400146557
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mage_tier7_192x192 copy_7
+      name: Magician7_7
       rect:
         serializedVersion: 2
-        x: 85
-        y: 7
-        width: 30
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 815f778a603a1a3c0800000000000000
-      internalID: -4350016516071623400
+      spriteID: 062c1e403cea75c42b9c4ef1576987b6
+      internalID: 253343876
       vertices: []
       indices: 
       edges: []
@@ -313,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 389e96bcfdbc4fe41a6ab97f9ee43128
     internalID: 0
     vertices: []
     indices: 
@@ -321,16 +321,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      mage_tier7_192x192 copy_0: -5578067087176682740
-      mage_tier7_192x192 copy_1: -3999039863713187186
-      mage_tier7_192x192 copy_2: -1209550228138289546
-      mage_tier7_192x192 copy_3: 3441674658016539207
-      mage_tier7_192x192 copy_4: -993836572621888911
-      mage_tier7_192x192 copy_5: 7448726807625707328
-      mage_tier7_192x192 copy_6: -9053496777156213568
-      mage_tier7_192x192 copy_7: -4350016516071623400
+      Magician7_0: -1472892182
+      Magician7_1: 1654086881
+      Magician7_2: 856625384
+      Magician7_3: 1367600317
+      Magician7_4: 1984526083
+      Magician7_5: -797945369
+      Magician7_6: 1400146557
+      Magician7_7: 253343876
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

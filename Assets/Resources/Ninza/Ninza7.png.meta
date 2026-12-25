@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -134,177 +134,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ninja_tier7_hokage_192x192_0
+      name: Ninza7_0
       rect:
         serializedVersion: 2
-        x: 20
-        y: 135
-        width: 23
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bab298dff56735340800000000000000
-      internalID: 4851351378255752107
+      spriteID: 154f6b28a03190d4295df8b425e1df28
+      internalID: -1670572617
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ninja_tier7_hokage_192x192_1
+      name: Ninza7_1
       rect:
         serializedVersion: 2
-        x: 83
-        y: 135
-        width: 25
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9f52dedb6748b7f90800000000000000
-      internalID: -6954819554016156167
+      spriteID: d4d10ea09217ad04da42e266f2e09357
+      internalID: 102579622
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ninja_tier7_hokage_192x192_2
+      name: Ninza7_2
       rect:
         serializedVersion: 2
-        x: 20
-        y: 71
-        width: 23
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: beeb4456a5f7c1810800000000000000
-      internalID: 1737403582480957163
+      spriteID: 1435387834ac1a449845fc2cbc675287
+      internalID: 900597752
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ninja_tier7_hokage_192x192_3
+      name: Ninza7_3
       rect:
         serializedVersion: 2
-        x: 83
-        y: 71
-        width: 24
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 013ab18e99a21c490800000000000000
-      internalID: -7727848645078572272
+      spriteID: 338c88bd98a7d4a4e86a103d1d2382ef
+      internalID: 53418041
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ninja_tier7_hokage_192x192_4
+      name: Ninza7_4
       rect:
         serializedVersion: 2
-        x: 147
-        y: 71
-        width: 24
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2924eb4c695ddae00800000000000000
-      internalID: 1057736331024548498
+      spriteID: ca63921f89d7bb1448f8bb2a62addb7f
+      internalID: -159847114
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ninja_tier7_hokage_192x192_5
+      name: Ninza7_5
       rect:
         serializedVersion: 2
-        x: 20
-        y: 7
-        width: 23
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 75a8ffd99c7bbe620800000000000000
-      internalID: 2804537269535345239
+      spriteID: f849da84d3d6510429873d7d43167977
+      internalID: 1098288592
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ninja_tier7_hokage_192x192_6
+      name: Ninza7_6
       rect:
         serializedVersion: 2
-        x: 84
-        y: 7
-        width: 23
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 26b921afe7e349200800000000000000
-      internalID: 185842199711357794
+      spriteID: 0842db1a8f5c27f42944c919aa736ccc
+      internalID: 1481325736
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ninja_tier7_hokage_192x192_7
+      name: Ninza7_7
       rect:
         serializedVersion: 2
-        x: 148
-        y: 7
-        width: 23
-        height: 21
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 12a417fb59e6aa790800000000000000
-      internalID: -7518075038500566495
+      spriteID: 0906140f2111f8b48a63e195d85af80a
+      internalID: -687186745
       vertices: []
       indices: 
       edges: []
@@ -313,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fb2bb3b91589b204e8fb2dd57bef68b9
     internalID: 0
     vertices: []
     indices: 
@@ -321,16 +321,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      ninja_tier7_hokage_192x192_0: 4851351378255752107
-      ninja_tier7_hokage_192x192_1: -6954819554016156167
-      ninja_tier7_hokage_192x192_2: 1737403582480957163
-      ninja_tier7_hokage_192x192_3: -7727848645078572272
-      ninja_tier7_hokage_192x192_4: 1057736331024548498
-      ninja_tier7_hokage_192x192_5: 2804537269535345239
-      ninja_tier7_hokage_192x192_6: 185842199711357794
-      ninja_tier7_hokage_192x192_7: -7518075038500566495
+      Ninza7_0: -1670572617
+      Ninza7_1: 102579622
+      Ninza7_2: 900597752
+      Ninza7_3: 53418041
+      Ninza7_4: -159847114
+      Ninza7_5: 1098288592
+      Ninza7_6: 1481325736
+      Ninza7_7: -687186745
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

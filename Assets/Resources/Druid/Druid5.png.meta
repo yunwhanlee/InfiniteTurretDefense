@@ -58,7 +58,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 26
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,7 +95,7 @@ TextureImporter:
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: -1
+    textureFormat: 4
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -134,177 +134,177 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: tier5_192x192_0
+      name: Druid5_0
       rect:
         serializedVersion: 2
-        x: 21
-        y: 135
-        width: 22
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 25064f7385ae54ee0800000000000000
-      internalID: -1277357254672883630
+      spriteID: 42a7780d9b4b3bb49beed9d1ebf1f4ec
+      internalID: 183907150
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tier5_192x192_1
+      name: Druid5_1
       rect:
         serializedVersion: 2
-        x: 84
-        y: 135
-        width: 22
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 8edc9db06f447a020800000000000000
-      internalID: 2352925153875840488
+      spriteID: 6b66c9e7a9f944e46aff6104b7e6ddbe
+      internalID: -455574735
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tier5_192x192_2
+      name: Druid5_2
       rect:
         serializedVersion: 2
-        x: 150
-        y: 134
-        width: 21
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 286c5748958d06e80800000000000000
-      internalID: -8187306243573561726
+      spriteID: 820fc0314e31e3c4b979c5318a8ce242
+      internalID: -1200917485
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tier5_192x192_3
+      name: Druid5_3
       rect:
         serializedVersion: 2
-        x: 22
-        y: 71
-        width: 21
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bb23f01284ec69080800000000000000
-      internalID: -9180923981160566085
+      spriteID: c31230e6cd4923b4694e9c0b3a803a51
+      internalID: 298405357
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tier5_192x192_4
+      name: Druid5_4
       rect:
         serializedVersion: 2
-        x: 86
-        y: 71
-        width: 21
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2b9c3eff014f9d260800000000000000
-      internalID: 7122992639512922546
+      spriteID: 7cbf7b7228ea3464f8572d5505cdb1a2
+      internalID: -1956001646
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tier5_192x192_5
+      name: Druid5_5
       rect:
         serializedVersion: 2
-        x: 150
-        y: 71
-        width: 21
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 540cffc5530822680800000000000000
-      internalID: -8781315356737159099
+      spriteID: 8d2c875b4d8219144b49634b2c430940
+      internalID: -806595030
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tier5_192x192_6
+      name: Druid5_6
       rect:
         serializedVersion: 2
-        x: 22
-        y: 7
-        width: 26
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bce51d6a0d499ea80800000000000000
-      internalID: -8437048803029066037
+      spriteID: 0fa22eb047911b141844a0f755cfa137
+      internalID: 433143716
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tier5_192x192_7
+      name: Druid5_7
       rect:
         serializedVersion: 2
-        x: 86
-        y: 6
-        width: 25
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3cf117dda5d29ef10800000000000000
-      internalID: 2299418953034833859
+      spriteID: c1b04579b6df7ce469c714edf922bd2f
+      internalID: 234413814
       vertices: []
       indices: 
       edges: []
@@ -313,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: d5473b9f5546f8a419bb0f4cc042e760
     internalID: 0
     vertices: []
     indices: 
@@ -321,16 +321,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      tier5_192x192_0: -1277357254672883630
-      tier5_192x192_1: 2352925153875840488
-      tier5_192x192_2: -8187306243573561726
-      tier5_192x192_3: -9180923981160566085
-      tier5_192x192_4: 7122992639512922546
-      tier5_192x192_5: -8781315356737159099
-      tier5_192x192_6: -8437048803029066037
-      tier5_192x192_7: 2299418953034833859
+      Druid5_0: 183907150
+      Druid5_1: -455574735
+      Druid5_2: -1200917485
+      Druid5_3: 298405357
+      Druid5_4: -1956001646
+      Druid5_5: -806595030
+      Druid5_6: 433143716
+      Druid5_7: 234413814
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
