@@ -83,7 +83,7 @@ public class EnemyManager : MonoBehaviour
     {
         enemy.gameObject.SetActive(true);
     }
-
+ㅣ
     void OnRelease(Enemy enemy)
     {
         enemy.gameObject.SetActive(false);
