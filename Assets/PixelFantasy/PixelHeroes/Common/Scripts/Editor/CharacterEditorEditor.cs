@@ -1,8 +1,8 @@
-﻿using Assets.PixelFantasy.Common.Scripts.EditorScripts;
+﻿using PixelFantasy.Common.Scripts.EditorScripts;
 using UnityEditor;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.Editor
+namespace PixelFantasy.Common.Scripts.Editor
 {
     /// <summary>
     /// Adds "Refresh" button to CharacterEditor script.

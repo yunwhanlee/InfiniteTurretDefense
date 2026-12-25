@@ -1,8 +1,8 @@
-using Assets.PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts;
+using PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts;
 using UnityEditor;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.Editor
+namespace PixelFantasy.PixelHeroes.Common.Scripts.Editor
 {
     /// <summary>
     /// Adds "Rebuild" button to CharacterBuilder script.

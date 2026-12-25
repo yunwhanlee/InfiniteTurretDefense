@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts
+namespace PixelFantasy.Common.Scripts
 {
     public class AnimationLoop : MonoBehaviour
     {

@@ -5,13 +5,13 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.Networking;
 
-namespace Assets.PixelFantasy.PixelHeroes.FantasyHeroes.Scripts.Editor
+namespace PixelFantasy.Publishing.Package250116
 {
     [InitializeOnLoad]
     internal static class PackageUpdater
     {
         private const string PackageId = "250116";
-        private const string CurrentVersion = "3.7";
+        private const string CurrentVersion = "4.1";
 
         private static readonly string PrefsKeyTime = $"PackageUpdater.Time.{PackageId}";
         private static readonly string PrefsKeySkip = $"PackageUpdater.Skip.{PackageId}";

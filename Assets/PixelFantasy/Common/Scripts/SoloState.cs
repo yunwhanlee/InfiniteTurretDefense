@@ -1,7 +1,7 @@
 ﻿using System;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts
+namespace PixelFantasy.Common.Scripts
 {
     /// <summary>
     /// Used to block animation transitions.

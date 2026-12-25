@@ -1,4 +1,4 @@
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts
+namespace PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts
 {
     /// <summary>
     /// Animation state. The same parameter controls animation transitions.

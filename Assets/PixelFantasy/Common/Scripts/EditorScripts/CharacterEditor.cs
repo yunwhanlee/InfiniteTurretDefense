@@ -1,15 +1,18 @@
-﻿using System;
+using PixelFantasy.Common.Scripts.CharacterScripts;
+using PixelFantasy.Common.Scripts.CollectionScripts;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Text.RegularExpressions;
-using Assets.PixelFantasy.Common.Scripts.CharacterScripts;
-using Assets.PixelFantasy.Common.Scripts.CollectionScripts;
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
+
+namespace PixelFantasy.Common.Scripts.EditorScripts
 {
     public class CharacterEditor : MonoBehaviour
     {
@@ -20,6 +23,10 @@ namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
         public Sprite EmptyIcon;
         public AudioSource AudioSource;
         public AudioClip EquipSound;
+        [Min(0)] public float EquipSoundInterval = 0.2f;
+        public Inventory Inventory;
+
+        private float _nextEquipSoundTime = float.NegativeInfinity;
 
         public static event Action<string> SliceTextureRequest = _ => {};
         public static event Action<string> CreateSpriteLibraryRequest = _ => { };
@@ -60,7 +67,45 @@ namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
                 }
             }
 
+            SelectLayer("Body");
             Rebuild();
+        }
+
+        public void SelectLayer(string layerName)
+        {
+            var layer = Layers.Single(i => i.Name == layerName);
+
+            if (!Inventory) return;
+            
+            var items = new List<InventoryItem>();
+
+            if (layer.CanBeEmpty)
+            {
+                var item = new InventoryItem
+                {
+                    Name = "Empty",
+                    Icon = null,
+                    OnSelect = () => { SetIndex(layer, 0); }
+                };
+
+                items.Add(item);
+            }
+
+            for (var i = 0; i < layer.Content.Textures.Count; i++)
+            {
+                var texture = layer.Content.Textures[i];
+                var index = i;
+                var item = new InventoryItem
+                {
+                    Name = GetDisplayName(texture.name),
+                    Icon = layer.Content.GetIcon(SpriteCollection.Type, texture),
+                    OnSelect = () => { SetIndex(layer, index + (layer.CanBeEmpty ? 1 : 0)); }
+                };
+
+                items.Add(item);
+            }
+
+            Inventory.Initialize(items, layer.Index + (layer.CanBeEmpty ? 1 : 0));
         }
 
         private void Rebuild()
@@ -76,17 +121,23 @@ namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
             CharacterBuilder.Armor = layers["Armor"];
             CharacterBuilder.Helmet = layers["Helmet"];
             CharacterBuilder.Weapon = layers["Weapon"];
+            CharacterBuilder.WeaponSecondary = layers.GetValueOrDefault("WeaponSecondary");
             CharacterBuilder.Firearm = layers["Firearm"];
             CharacterBuilder.Shield = layers["Shield"];
             CharacterBuilder.Cape = layers["Cape"];
             CharacterBuilder.Back = layers["Back"];
             CharacterBuilder.Mask = layers["Mask"];
             CharacterBuilder.Horns = layers["Horns"];
+            CharacterBuilder.Arms = layers.ContainsKey("Arm") ? layers["Arm"] : "";
+            CharacterBuilder.Legs = layers.ContainsKey("Leg") ? layers["Leg"] : "";
             CharacterBuilder.Rebuild();
 
-            if (AudioSource && EquipSound)
+            var now = Time.unscaledTime;
+
+            if (AudioSource && EquipSound && now >= _nextEquipSoundTime)
             {
                 AudioSource.PlayOneShot(EquipSound, 0.5f);
+                _nextEquipSoundTime = now + EquipSoundInterval;
             }
 
             //Debug.Log("Rebuild");
@@ -207,6 +258,7 @@ namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
         public void Reset()
         {
             CharacterBuilder.Reset();
+            CharacterBuilder.Rebuild();
 
             foreach (var layer in Layers)
             {
@@ -285,11 +337,13 @@ namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
 
         public void Randomize()
         {
-            CharacterBuilder.Randomize(
+            CharacterBuilder.RandomizeEquipment(
                 armor: !Layers.Single(i => i.Name == "Armor").Lock,
                 helmet: !Layers.Single(i => i.Name == "Helmet").Lock,
                 weapon: !Layers.Single(i => i.Name == "Weapon").Lock,
                 shield: !Layers.Single(i => i.Name == "Shield").Lock);
+
+            CharacterBuilder.Rebuild();
 
             InitDropdowns();
         }

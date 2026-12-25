@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts.Utils
+namespace PixelFantasy.Common.Scripts.Utils
 {
     public class ColorDistinctor
     {

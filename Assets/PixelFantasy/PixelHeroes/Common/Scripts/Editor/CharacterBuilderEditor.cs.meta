@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 4c4d7d43333f483f82c426514c8e010d
+guid: eb11f26e2cd42854baac4acdba42b33f
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
@@ -13,6 +13,6 @@ AssetOrigin:
   serializedVersion: 1
   productId: 250116
   packageName: Pixel Hero Maker
-  packageVersion: 3.4
+  packageVersion: 4.1
   assetPath: Assets/PixelFantasy/PixelHeroes/Common/Scripts/Editor/CharacterBuilderEditor.cs
-  uploadId: 815010
+  uploadId: 1083438

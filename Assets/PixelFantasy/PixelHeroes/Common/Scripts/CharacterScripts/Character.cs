@@ -1,8 +1,8 @@
-using Assets.PixelFantasy.Common.Scripts;
-using Assets.PixelFantasy.Common.Scripts.CharacterScripts;
+using PixelFantasy.Common.Scripts;
+using PixelFantasy.Common.Scripts.CharacterScripts;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts
+namespace PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts
 {
     /// <summary>
     /// The main character script.

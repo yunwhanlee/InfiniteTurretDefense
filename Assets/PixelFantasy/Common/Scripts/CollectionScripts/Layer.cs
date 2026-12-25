@@ -4,11 +4,11 @@ using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Text.RegularExpressions;
-using Assets.PixelFantasy.Common.Scripts.Utils;
+using PixelFantasy.Common.Scripts.Utils;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace Assets.PixelFantasy.Common.Scripts.CollectionScripts
+namespace PixelFantasy.Common.Scripts.CollectionScripts
 {
     [Serializable]
     public class Layer
@@ -32,7 +32,15 @@ namespace Assets.PixelFantasy.Common.Scripts.CollectionScripts
                     size = 64;
                     break;
                 case "PixelHeroes2":
-                    return Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), Vector2.one / 2, 100);
+                {
+                    //var i = new Texture2D(40, 40) { filterMode = FilterMode.Point };
+
+                    //i.SetPixels32(new Color32[i.width * i.height]);
+                    //i.SetPixels32((i.width - texture.width) / 2, (i.height - texture.height) / 2, texture.width, texture.height, texture.GetPixels32());
+                    //i.Apply();
+
+                    return Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), Vector2.one / 2, 16);
+                }
             }
 
             var icon = new Texture2D(size, size) { filterMode = FilterMode.Point };

@@ -2,10 +2,10 @@
 using System.Collections;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts
+namespace PixelFantasy.Common.Scripts
 {
     [CreateAssetMenu(fileName = "EffectManager", menuName = "Pixel Heroes/EffectManager")]
-    public class PixelEffectManager : ScriptableObject
+    public class EffectManager : ScriptableObject
     {
         public SpriteEffect SpriteEffectPrefab;
         public AudioClip FireAudioClip;
@@ -13,12 +13,12 @@ namespace Assets.PixelFantasy.Common.Scripts
         private static Material _baseMaterial;
         private static Material _blinkMaterial;
 
-        public static PixelEffectManager Instance;
+        public static EffectManager Instance;
 
         [RuntimeInitializeOnLoadMethod]
         static void Initialize()
         {
-            Instance = Resources.Load<PixelEffectManager>("EffectManager");
+            Instance = Resources.Load<EffectManager>("EffectManager");
         }
 
         public void Blink(Creature creature)

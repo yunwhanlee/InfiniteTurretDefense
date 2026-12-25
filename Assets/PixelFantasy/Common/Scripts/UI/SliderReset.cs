@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.UI;
 
-namespace Assets.PixelFantasy.Common.Scripts.UI
+namespace PixelFantasy.Common.Scripts.UI
 {
     /// <summary>
     /// Used to set Slider zero value.

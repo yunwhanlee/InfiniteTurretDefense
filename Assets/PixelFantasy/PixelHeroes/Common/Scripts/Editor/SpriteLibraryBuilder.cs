@@ -1,5 +1,5 @@
 ﻿using System.Linq;
-using Assets.PixelFantasy.Common.Scripts.EditorScripts;
+using PixelFantasy.Common.Scripts.EditorScripts;
 using UnityEditor;
 using UnityEngine;
 
@@ -15,7 +15,7 @@ using UnityEngine.Experimental.U2D.Animation;
 
 #endif
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.Editor
+namespace Assets.PixelFantasy.Common.Scripts.Editor
 {
     public class SpriteLibraryBuilder : EditorWindow
     {

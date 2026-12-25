@@ -1,8 +1,8 @@
-using Assets.PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts;
+using PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts;
 using System.Linq;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
+namespace PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
 {
     [RequireComponent(typeof(Collider2D))]
     [RequireComponent(typeof(Rigidbody2D))]
@@ -24,7 +24,7 @@ namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
         private bool _jump;
         private bool _crouch;
 
-        public void Start()
+        public void Awake()
         {
             _collider = GetComponent<Collider2D>();
             _rigidbody = GetComponent<Rigidbody2D>();

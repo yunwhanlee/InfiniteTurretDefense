@@ -3,7 +3,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Assets.PixelFantasy.Common.Scripts.UI
+namespace PixelFantasy.Common.Scripts.UI
 {
     public class Dialog : MonoBehaviour
     {

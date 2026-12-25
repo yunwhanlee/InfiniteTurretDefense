@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.Events;
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts
+namespace PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts
 {
     public class StateHandler : StateMachineBehaviour
     {

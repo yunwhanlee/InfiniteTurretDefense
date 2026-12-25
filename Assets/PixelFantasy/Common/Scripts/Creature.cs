@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts
+namespace PixelFantasy.Common.Scripts
 {
     public class Creature : MonoBehaviour
     {

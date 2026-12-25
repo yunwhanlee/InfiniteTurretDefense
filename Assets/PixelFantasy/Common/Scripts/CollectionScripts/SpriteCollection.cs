@@ -1,11 +1,11 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using Assets.PixelFantasy.Common.Scripts.Utils;
+using PixelFantasy.Common.Scripts.Utils;
 using UnityEditor;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts.CollectionScripts
+namespace PixelFantasy.Common.Scripts.CollectionScripts
 {
     /// <summary>
     /// Scriptable object that automatically grabs all required images.

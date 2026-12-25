@@ -3,7 +3,7 @@ using System.Linq;
 using UnityEngine;
 using UnityEngine.U2D.Animation;
 
-namespace Assets.PixelFantasy.Common.Scripts.CharacterScripts
+namespace PixelFantasy.Common.Scripts.CharacterScripts
 {
     public class SpriteLibraryAssetDumper : MonoBehaviour
     {

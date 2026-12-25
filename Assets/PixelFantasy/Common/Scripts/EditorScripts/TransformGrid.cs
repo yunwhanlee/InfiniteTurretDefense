@@ -1,12 +1,17 @@
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
+namespace PixelFantasy.Common.Scripts.EditorScripts
 {
     public class TransformGrid : MonoBehaviour
     {
         public float CellSize;
 
         public void OnValidate()
+        {
+            Arrange();
+        }
+
+        public void Arrange()
         {
             for (var i = 0; i < transform.childCount; i++)
             {

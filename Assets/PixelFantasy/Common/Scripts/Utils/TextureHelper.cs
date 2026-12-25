@@ -4,7 +4,7 @@ using System.IO;
 using System.Linq;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts.Utils
+namespace PixelFantasy.Common.Scripts.Utils
 {
     /// <summary>
     /// Used to prepare textures for saving.

@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts.Utils
+namespace PixelFantasy.Common.Scripts.Utils
 {
     public static class ColorDiff
     {

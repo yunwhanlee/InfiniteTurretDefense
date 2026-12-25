@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c8a75e1636a74ee5bb3d3062723bcee0
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 250116
+  packageName: Pixel Hero Maker
+  packageVersion: 4.1
+  assetPath: Assets/PixelFantasy/Common/InputSystem/PixelFantasy.Common.InputSystem.asmdef
+  uploadId: 1083438

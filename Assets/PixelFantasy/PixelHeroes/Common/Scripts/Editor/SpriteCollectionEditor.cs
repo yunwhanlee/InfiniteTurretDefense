@@ -1,8 +1,8 @@
-﻿using Assets.PixelFantasy.Common.Scripts.CollectionScripts;
+﻿using PixelFantasy.Common.Scripts.CollectionScripts;
 using UnityEditor;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.Editor
+namespace PixelFantasy.Common.Scripts.Editor
 {
     /// <summary>
     /// Adds "Refresh" button to SpriteCollection script.

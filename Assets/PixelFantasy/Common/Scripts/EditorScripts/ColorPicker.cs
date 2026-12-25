@@ -4,7 +4,7 @@ using System;
 using UnityEditor;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
+namespace PixelFantasy.Common.Scripts.EditorScripts
 {
     /// <summary>
     /// Used to pick a color using EditorWindow. Works only inside Unity!

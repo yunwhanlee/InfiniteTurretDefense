@@ -1,7 +1,7 @@
 ﻿using System;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts
+namespace PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts
 {
     [Serializable]
     public class Firearm

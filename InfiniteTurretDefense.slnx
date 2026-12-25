@@ -4,7 +4,11 @@
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="ParticleImage.csproj" />
   <Project Path="Assembly-CSharp-Editor-firstpass.csproj" />
+  <Project Path="PixelFantasy.csproj" />
   <Project Path="Assembly-CSharp-firstpass.csproj" />
   <Project Path="ParticleImage.Editor.csproj" />
+  <Project Path="PixelFantasy.PixelHeroes.Common.Editor.csproj" />
+  <Project Path="PixelFantasy.PixelHeroes.FantasyHeroes.Editor.csproj" />
+  <Project Path="PixelFantasy.Common.InputSystem.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
 </Solution>

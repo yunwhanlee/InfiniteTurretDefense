@@ -1,16 +1,16 @@
 ﻿using System;
-using Assets.PixelFantasy.Common.Scripts;
-using Assets.PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts;
+using PixelFantasy.Common.Scripts;
+using PixelFantasy.PixelHeroes.Common.Scripts.CharacterScripts;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
+namespace PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
 {
     [RequireComponent(typeof(Creature))]
     public class CharacterAnimation : MonoBehaviour
     {
         private Creature _character;
         
-        public void Start()
+        public void Awake()
         {
             _character = GetComponent<Creature>();
             Idle();
@@ -25,7 +25,7 @@ namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
         {
             if (GetState() == CharacterState.Run)
             {
-                PixelEffectManager.Instance.CreateSpriteEffect(_character, "Brake");
+                EffectManager.Instance.CreateSpriteEffect(_character, "Brake");
             }
 
             SetState(CharacterState.Ready);
@@ -35,7 +35,7 @@ namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
         {
             if (GetState() != CharacterState.Run)
             {
-                PixelEffectManager.Instance.CreateSpriteEffect(_character, "Run");
+                EffectManager.Instance.CreateSpriteEffect(_character, "Run");
             }
 
             SetState(CharacterState.Run);
@@ -44,7 +44,7 @@ namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
         public void Jump()
         {
             SetState(CharacterState.Jump);
-            PixelEffectManager.Instance.CreateSpriteEffect(_character, "Jump");
+            EffectManager.Instance.CreateSpriteEffect(_character, "Jump");
         }
 
         public void Fall()
@@ -55,7 +55,7 @@ namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
         public void Land(CharacterState state = CharacterState.Land)
         {
             SetState(state);
-            PixelEffectManager.Instance.CreateSpriteEffect(_character, "Fall");
+            EffectManager.Instance.CreateSpriteEffect(_character, "Fall");
         }
 
         public void Block()
@@ -76,7 +76,7 @@ namespace Assets.PixelFantasy.PixelHeroes.Common.Scripts.ExampleScripts
         public void Roll()
         {
             _character.Animator.SetTrigger("Roll");
-            PixelEffectManager.Instance.CreateSpriteEffect(_character, "Dash");
+            EffectManager.Instance.CreateSpriteEffect(_character, "Dash");
         }
 
         public void Slash()

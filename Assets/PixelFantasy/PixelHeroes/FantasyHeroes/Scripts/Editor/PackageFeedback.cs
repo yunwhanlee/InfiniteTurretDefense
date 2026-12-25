@@ -5,13 +5,13 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.Networking;
 
-namespace Assets.PixelFantasy.PixelHeroes.FantasyHeroes.Scripts.Editor
+namespace PixelFantasy.Publishing.Package250116
 {
     [InitializeOnLoad]
     internal static class PackageFeedback
     {
-        private const string PackageId = "271664";
-        private const string PackageName = "Pixel Hero Maker [Megapack]";
+        private const string PackageId = "250116";
+        private const string PackageName = "Pixel Hero Maker";
         
         private static readonly string PrefsKeyImportTime = $"PackageFeedback.ImportTime.{PackageId}";
         private static readonly string PrefsKeyReviewTime = $"PackageFeedback.ReviewTime.{PackageId}";

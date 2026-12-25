@@ -6,7 +6,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-namespace Assets.PixelFantasy.Common.Scripts.UI
+namespace PixelFantasy.Common.Scripts.UI
 {
     public class LayerControls : MonoBehaviour
     {

@@ -1,9 +1,9 @@
-﻿using System;
-using Assets.PixelFantasy.Common.Scripts.CollectionScripts;
-using Assets.PixelFantasy.Common.Scripts.UI;
+﻿using PixelFantasy.Common.Scripts.CollectionScripts;
+using PixelFantasy.Common.Scripts.UI;
+using System;
 using UnityEngine;
 
-namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
+namespace PixelFantasy.Common.Scripts.EditorScripts
 {
     [Serializable]
     public class LayerEditor
@@ -45,9 +45,14 @@ namespace Assets.PixelFantasy.Common.Scripts.EditorScripts
 
         public void SetValue(string value)
         {
-            var index = Controls.Dropdown.options.FindIndex(i => i.text == value);
+            var index = Content.Textures.FindIndex(i => i.name == value.Replace(" ", ""));
 
-            SetIndex(index);
+            if (Name == "Body")
+            {
+                Debug.Log(value);
+            }
+            
+            SetIndex(index + (CanBeEmpty ? 1 : 0));
         }
 
         public Color32[] GetPixels()
