@@ -1,34 +1,34 @@
 fileFormatVersion: 2
-guid: 5297060c3cdfaf34d88f8cef4f418675
+guid: 280ae89fe2bb15a4cb7b5c045b4c3980
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8876220977850422044
-    second: Archer7 1_0
+      213: 749859078579778710
+    second: archer_tier7_192x192_0
   - first:
-      213: -8273360074538381443
-    second: Archer7 1_1
+      213: -5030734673285709439
+    second: archer_tier7_192x192_1
   - first:
-      213: -2088198877661482561
-    second: Archer7 1_2
+      213: 5222876350016789482
+    second: archer_tier7_192x192_2
   - first:
-      213: 68216410390379564
-    second: Archer7 1_3
+      213: -2306014185007951906
+    second: archer_tier7_192x192_3
   - first:
-      213: 1075100919708309890
-    second: Archer7 1_4
+      213: 6634678470363169289
+    second: archer_tier7_192x192_4
   - first:
-      213: -7436850328080353136
-    second: Archer7 1_5
+      213: -78625287797931156
+    second: archer_tier7_192x192_5
   - first:
-      213: 9164679482891370829
-    second: Archer7 1_6
+      213: 1186252274373274028
+    second: archer_tier7_192x192_6
   - first:
-      213: -2553720736841394921
-    second: Archer7 1_7
+      213: 5157057905414204684
+    second: archer_tier7_192x192_7
   - first:
-      213: -2034211625444211680
-    second: Archer7 1_8
+      213: -6577349050590210916
+    second: archer_tier7_192x192_8
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -61,7 +61,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -75,7 +75,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 26
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -96,9 +96,9 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 256
+    maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 4
+    textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -133,216 +133,203 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 256
-    resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Archer7_0
+      name: archer_tier7_192x192_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 23
+        y: 135
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: bc3cc1ee0bf06c14f8ea7f03e2bac480
-      internalID: 1896730466
+      spriteID: 694795aebd8086a00800000000000000
+      internalID: 749859078579778710
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer7_1
+      name: archer_tier7_192x192_1
       rect:
         serializedVersion: 2
-        x: 64
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 86
+        y: 135
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: edd03647f0ac44c47bb231ac74722c1a
-      internalID: 899817437
+      spriteID: 1818097f77d3f2ab0800000000000000
+      internalID: -5030734673285709439
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer7_2
+      name: archer_tier7_192x192_2
       rect:
         serializedVersion: 2
-        x: 128
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 151
+        y: 134
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8e669f69779c5844a87c8f89e404d3df
-      internalID: 374330795
+      spriteID: aeb1a8c4e526b7840800000000000000
+      internalID: 5222876350016789482
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer7_3
+      name: archer_tier7_192x192_3
       rect:
         serializedVersion: 2
-        x: 0
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 23
+        y: 70
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 559c7440c42ee0b44852113edd0c7a58
-      internalID: -536090492
+      spriteID: edfc69701546fffd0800000000000000
+      internalID: -2306014185007951906
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer7_4
+      name: archer_tier7_192x192_4
       rect:
         serializedVersion: 2
-        x: 64
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 87
+        y: 70
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1dbd89f3ccff6be4283d6254ce7f33f8
-      internalID: -71202177
+      spriteID: 902cde0baec131c50800000000000000
+      internalID: 6634678470363169289
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer7_5
+      name: archer_tier7_192x192_5
       rect:
         serializedVersion: 2
-        x: 128
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 151
+        y: 68
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a31443301a767324f9292b010a215118
-      internalID: -1297480792
+      spriteID: c630172a7baa8eef0800000000000000
+      internalID: -78625287797931156
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer7_6
+      name: archer_tier7_192x192_6
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 23
+        y: 4
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 31b6eb4de46d2ae44a78e17b59a177f5
-      internalID: 320450264
+      spriteID: ca9a404982a667010800000000000000
+      internalID: 1186252274373274028
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer7_7
+      name: archer_tier7_192x192_7
       rect:
         serializedVersion: 2
-        x: 64
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 87
+        y: 4
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ac38e8251ac352b4d81e61ca1de68644
-      internalID: -1694420525
+      spriteID: c0d655a77dc819740800000000000000
+      internalID: 5157057905414204684
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Archer7_8
+      name: archer_tier7_192x192_8
       rect:
         serializedVersion: 2
-        x: 128
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 151
+        y: 4
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 4ffbd70b9f1b73f4882ff0fa0be72861
-      internalID: -340410355
+      spriteID: c9451d303ef88b4a0800000000000000
+      internalID: -6577349050590210916
       vertices: []
       indices: 
       edges: []
@@ -351,7 +338,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 96e779ea83fccbc449733961f4dcf0fa
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -359,19 +346,17 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.125},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Archer7_0: 1896730466
-      Archer7_1: 899817437
-      Archer7_2: 374330795
-      Archer7_3: -536090492
-      Archer7_4: -71202177
-      Archer7_5: -1297480792
-      Archer7_6: 320450264
-      Archer7_7: -1694420525
-      Archer7_8: -340410355
+      archer_tier7_192x192_0: 749859078579778710
+      archer_tier7_192x192_1: -5030734673285709439
+      archer_tier7_192x192_2: 5222876350016789482
+      archer_tier7_192x192_3: -2306014185007951906
+      archer_tier7_192x192_4: 6634678470363169289
+      archer_tier7_192x192_5: -78625287797931156
+      archer_tier7_192x192_6: 1186252274373274028
+      archer_tier7_192x192_7: 5157057905414204684
+      archer_tier7_192x192_8: -6577349050590210916
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,31 +1,28 @@
 fileFormatVersion: 2
-guid: 9ff02ab6328a1f149b6b1fa79d87df20
+guid: 247ffe868ec1a5147abd5bf26237fc3a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3034703824514909139
-    second: Engineer2_sheet_0
+      213: 4977288499916010067
+    second: eng_tier7_192x192_0
   - first:
-      213: -6924329614398297923
-    second: Engineer2_sheet_1
+      213: -3825602299126259852
+    second: eng_tier7_192x192_1
   - first:
-      213: -4720629502109050492
-    second: Engineer2_sheet_2
+      213: 7195468967786287001
+    second: eng_tier7_192x192_2
   - first:
-      213: -2640943847992990249
-    second: Engineer2_sheet_3
+      213: -5815274320576823986
+    second: eng_tier7_192x192_3
   - first:
-      213: 5389663818776557055
-    second: Engineer2_sheet_4
+      213: -8907980707115175756
+    second: eng_tier7_192x192_4
   - first:
-      213: 3100256161398207575
-    second: Engineer2_sheet_5
+      213: -9155839701326742674
+    second: eng_tier7_192x192_5
   - first:
-      213: -3999196734771635701
-    second: Engineer2_sheet_6
-  - first:
-      213: -661437495309306590
-    second: Engineer2_sheet_7
+      213: 897340367698494695
+    second: eng_tier7_192x192_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -58,7 +55,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 26
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,9 +90,9 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 256
+    maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 4
+    textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -130,172 +127,159 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 256
-    resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Engineer7_0
+      name: eng_tier7_192x192_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 21
+        y: 134
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: a92b75569bed56142917d1b9b83504a7
-      internalID: 393177170
+      spriteID: 35271261581e21540800000000000000
+      internalID: 4977288499916010067
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Engineer7_1
+      name: eng_tier7_192x192_1
       rect:
         serializedVersion: 2
-        x: 64
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 85
+        y: 134
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 10d31fc949698e549986932d6968e619
-      internalID: -503925190
+      spriteID: 47f59a45afab8eac0800000000000000
+      internalID: -3825602299126259852
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Engineer7_2
+      name: eng_tier7_192x192_2
       rect:
         serializedVersion: 2
-        x: 0
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 21
+        y: 68
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 23c533ec9c3a7c64288cb4dd05ea1daa
-      internalID: -1827457039
+      spriteID: 99f8f3927e07bd360800000000000000
+      internalID: 7195468967786287001
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Engineer7_3
+      name: eng_tier7_192x192_3
       rect:
         serializedVersion: 2
-        x: 64
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 85
+        y: 71
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8ef76741ceb681a4ba404a298df3cfc0
-      internalID: -645199061
+      spriteID: e4d319ae0defb4fa0800000000000000
+      internalID: -5815274320576823986
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Engineer7_4
+      name: eng_tier7_192x192_4
       rect:
         serializedVersion: 2
-        x: 128
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 149
+        y: 71
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 8dacf39663a75b84b82e9afd85e672f4
-      internalID: 1891598593
+      spriteID: 4b0fd5e4ebe706480800000000000000
+      internalID: -8907980707115175756
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Engineer7_5
+      name: eng_tier7_192x192_5
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 21
+        y: 7
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: c7644886bd07283439d84c820c07c3d0
-      internalID: -926095720
+      spriteID: e6b30062d4cefe080800000000000000
+      internalID: -9155839701326742674
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Engineer7_6
+      name: eng_tier7_192x192_6
       rect:
         serializedVersion: 2
-        x: 64
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 85
+        y: 7
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 27be0764a0b9b3b4292b63689f781bd0
-      internalID: 65283539
+      spriteID: 7e489436f4ef37c00800000000000000
+      internalID: 897340367698494695
       vertices: []
       indices: 
       edges: []
@@ -304,7 +288,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 436b004fbfa2858469536a5c06443bf6
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -312,17 +296,15 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.125},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Engineer7_0: 393177170
-      Engineer7_1: -503925190
-      Engineer7_2: -1827457039
-      Engineer7_3: -645199061
-      Engineer7_4: 1891598593
-      Engineer7_5: -926095720
-      Engineer7_6: 65283539
+      eng_tier7_192x192_0: 4977288499916010067
+      eng_tier7_192x192_1: -3825602299126259852
+      eng_tier7_192x192_2: 7195468967786287001
+      eng_tier7_192x192_3: -5815274320576823986
+      eng_tier7_192x192_4: -8907980707115175756
+      eng_tier7_192x192_5: -9155839701326742674
+      eng_tier7_192x192_6: 897340367698494695
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

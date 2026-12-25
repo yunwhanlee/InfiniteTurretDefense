@@ -1,31 +1,31 @@
 fileFormatVersion: 2
-guid: 4a9638bcb777fad49bef9488d678b0a0
+guid: ecadb35413598a64c82f189ba4b25026
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4687449653314221766
-    second: Ninza7_0
+      213: 4851351378255752107
+    second: ninja_tier7_hokage_192x192_0
   - first:
-      213: -8258574641263094780
-    second: Ninza7_1
+      213: -6954819554016156167
+    second: ninja_tier7_hokage_192x192_1
   - first:
-      213: -5144322411880053680
-    second: Ninza7_2
+      213: 1737403582480957163
+    second: ninja_tier7_hokage_192x192_2
   - first:
-      213: -991375174838695799
-    second: Ninza7_3
+      213: -7727848645078572272
+    second: ninja_tier7_hokage_192x192_3
   - first:
-      213: -7300953643075850987
-    second: Ninza7_4
+      213: 1057736331024548498
+    second: ninja_tier7_hokage_192x192_4
   - first:
-      213: -4044873747744503223
-    second: Ninza7_5
+      213: 2804537269535345239
+    second: ninja_tier7_hokage_192x192_5
   - first:
-      213: -1355547721884903091
-    second: Ninza7_6
+      213: 185842199711357794
+    second: ninja_tier7_hokage_192x192_6
   - first:
-      213: 6222664988272456410
-    second: Ninza7_7
+      213: -7518075038500566495
+    second: ninja_tier7_hokage_192x192_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 26
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,7 +93,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 512
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 4
     textureCompression: 1
@@ -130,194 +130,181 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 512
-    resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Ninza7_0
+      name: ninja_tier7_hokage_192x192_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 20
+        y: 135
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a398daf1065d2feb0800000000000000
-      internalID: -4687449653314221766
+      spriteID: bab298dff56735340800000000000000
+      internalID: 4851351378255752107
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ninza7_1
+      name: ninja_tier7_hokage_192x192_1
       rect:
         serializedVersion: 2
-        x: 64
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 83
+        y: 135
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 404d67c9e16a36d80800000000000000
-      internalID: -8258574641263094780
+      spriteID: 9f52dedb6748b7f90800000000000000
+      internalID: -6954819554016156167
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ninza7_2
+      name: ninja_tier7_hokage_192x192_2
       rect:
         serializedVersion: 2
-        x: 128
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 20
+        y: 71
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0540fcda502bb98b0800000000000000
-      internalID: -5144322411880053680
+      spriteID: beeb4456a5f7c1810800000000000000
+      internalID: 1737403582480957163
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ninza7_3
+      name: ninja_tier7_hokage_192x192_3
       rect:
         serializedVersion: 2
-        x: 0
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 83
+        y: 71
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9884990f78ded32f0800000000000000
-      internalID: -991375174838695799
+      spriteID: 013ab18e99a21c490800000000000000
+      internalID: -7727848645078572272
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ninza7_4
+      name: ninja_tier7_hokage_192x192_4
       rect:
         serializedVersion: 2
-        x: 64
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 147
+        y: 71
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 51daedef75dcdaa90800000000000000
-      internalID: -7300953643075850987
+      spriteID: 2924eb4c695ddae00800000000000000
+      internalID: 1057736331024548498
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ninza7_5
+      name: ninja_tier7_hokage_192x192_5
       rect:
         serializedVersion: 2
-        x: 128
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 20
+        y: 7
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 94ac260d1c8bdd7c0800000000000000
-      internalID: -4044873747744503223
+      spriteID: 75a8ffd99c7bbe620800000000000000
+      internalID: 2804537269535345239
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ninza7_6
+      name: ninja_tier7_hokage_192x192_6
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 84
+        y: 7
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d49d5f86780203de0800000000000000
-      internalID: -1355547721884903091
+      spriteID: 26b921afe7e349200800000000000000
+      internalID: 185842199711357794
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Ninza7_7
+      name: ninja_tier7_hokage_192x192_7
       rect:
         serializedVersion: 2
-        x: 64
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 148
+        y: 7
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ad27d3676d85b5650800000000000000
-      internalID: 6222664988272456410
+      spriteID: 12a417fb59e6aa790800000000000000
+      internalID: -7518075038500566495
       vertices: []
       indices: 
       edges: []
@@ -326,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 31006b6962dbe244b860ea9a84fc4ac9
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -334,18 +321,16 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.125},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Ninza7_0: -4687449653314221766
-      Ninza7_1: -8258574641263094780
-      Ninza7_2: -5144322411880053680
-      Ninza7_3: -991375174838695799
-      Ninza7_4: -7300953643075850987
-      Ninza7_5: -4044873747744503223
-      Ninza7_6: -1355547721884903091
-      Ninza7_7: 6222664988272456410
+      ninja_tier7_hokage_192x192_0: 4851351378255752107
+      ninja_tier7_hokage_192x192_1: -6954819554016156167
+      ninja_tier7_hokage_192x192_2: 1737403582480957163
+      ninja_tier7_hokage_192x192_3: -7727848645078572272
+      ninja_tier7_hokage_192x192_4: 1057736331024548498
+      ninja_tier7_hokage_192x192_5: 2804537269535345239
+      ninja_tier7_hokage_192x192_6: 185842199711357794
+      ninja_tier7_hokage_192x192_7: -7518075038500566495
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

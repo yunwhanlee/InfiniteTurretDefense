@@ -1,31 +1,28 @@
 fileFormatVersion: 2
-guid: de588dbeed7e0d34c88f69fcfc0eb685
+guid: 815888ac0c04b0e4281e78d6cd8e1131
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3034703824514909139
-    second: Engineer2_sheet_0
+      213: 26350938533333866
+    second: eng_tier5_192x192_0
   - first:
-      213: -6924329614398297923
-    second: Engineer2_sheet_1
+      213: -9183299849099671299
+    second: eng_tier5_192x192_1
   - first:
-      213: -4720629502109050492
-    second: Engineer2_sheet_2
+      213: -5564053918825280025
+    second: eng_tier5_192x192_2
   - first:
-      213: -2640943847992990249
-    second: Engineer2_sheet_3
+      213: -6956076044543963914
+    second: eng_tier5_192x192_3
   - first:
-      213: 5389663818776557055
-    second: Engineer2_sheet_4
+      213: 3820051957005293483
+    second: eng_tier5_192x192_4
   - first:
-      213: 3100256161398207575
-    second: Engineer2_sheet_5
+      213: 4383236610208769747
+    second: eng_tier5_192x192_5
   - first:
-      213: -3999196734771635701
-    second: Engineer2_sheet_6
-  - first:
-      213: -661437495309306590
-    second: Engineer2_sheet_7
+      213: -4356585499637376529
+    second: eng_tier5_192x192_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -58,7 +55,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -72,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 26
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,9 +90,9 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 256
+    maxTextureSize: 2048
     resizeAlgorithm: 0
-    textureFormat: 4
+    textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -130,172 +127,159 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 256
-    resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Idle1
+      name: eng_tier5_192x192_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 22
+        y: 135
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d2cf44d33f092e5d0800000000000000
-      internalID: -3034703824514909139
+      spriteID: a6b07caf90e9d5000800000000000000
+      internalID: 26350938533333866
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Idle2
+      name: eng_tier5_192x192_1
       rect:
         serializedVersion: 2
-        x: 64
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 86
+        y: 135
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: db8621207e6d7ef90800000000000000
-      internalID: -6924329614398297923
+      spriteID: df80484417d5e8080800000000000000
+      internalID: -9183299849099671299
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jump1
+      name: eng_tier5_192x192_2
       rect:
         serializedVersion: 2
-        x: 0
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 22
+        y: 71
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4899f829a74fc7eb0800000000000000
-      internalID: -4720629502109050492
+      spriteID: 7ed8c41c07288c2b0800000000000000
+      internalID: -5564053918825280025
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jump2
+      name: eng_tier5_192x192_3
       rect:
         serializedVersion: 2
-        x: 64
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 86
+        y: 71
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7d5ef94009b795bd0800000000000000
-      internalID: -2640943847992990249
+      spriteID: 6fc4a5e31bd077f90800000000000000
+      internalID: -6956076044543963914
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jump3
+      name: eng_tier5_192x192_4
       rect:
         serializedVersion: 2
-        x: 128
-        y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 150
+        y: 71
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ff5b3f000beebca40800000000000000
-      internalID: 5389663818776557055
+      spriteID: ba716d0f30d830530800000000000000
+      internalID: 3820051957005293483
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fire1
+      name: eng_tier5_192x192_5
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 22
+        y: 7
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7543bdc8d82560b20800000000000000
-      internalID: 3100256161398207575
+      spriteID: 3d62bfd397264dc30800000000000000
+      internalID: 4383236610208769747
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fire2
+      name: eng_tier5_192x192_6
       rect:
         serializedVersion: 2
-        x: 64
-        y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+        x: 86
+        y: 7
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b0ad80522cfff78c0800000000000000
-      internalID: -3999196734771635701
+      spriteID: fe91f7cf19c4a83c0800000000000000
+      internalID: -4356585499637376529
       vertices: []
       indices: 
       edges: []
@@ -304,7 +288,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 436b004fbfa2858469536a5c06443bf6
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -312,17 +296,15 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries:
-      - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.125},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+      entries: []
     nameFileIdTable:
-      Fire1: 3100256161398207575
-      Fire2: -3999196734771635701
-      Idle1: -3034703824514909139
-      Idle2: -6924329614398297923
-      Jump1: -4720629502109050492
-      Jump2: -2640943847992990249
-      Jump3: 5389663818776557055
+      eng_tier5_192x192_0: 26350938533333866
+      eng_tier5_192x192_1: -9183299849099671299
+      eng_tier5_192x192_2: -5564053918825280025
+      eng_tier5_192x192_3: -6956076044543963914
+      eng_tier5_192x192_4: 3820051957005293483
+      eng_tier5_192x192_5: 4383236610208769747
+      eng_tier5_192x192_6: -4356585499637376529
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
