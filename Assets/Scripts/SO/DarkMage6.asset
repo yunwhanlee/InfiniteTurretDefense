@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70b42bd1d221c5e4eb17bb3ba1c0b4e7, type: 3}
+  m_Name: DarkMage6
+  m_EditorClassIdentifier: Assembly-CSharp::CharaDataAsset
+  cardIdx: 8
+  grade: 5
+  charaName: "\uB2E4\uD06C\uBA54\uC774\uC9C06"
+  icon: {fileID: 1920334506, guid: ed263609e3933904490aaf0de7c3922e, type: 3}
+  portrait: {fileID: -552159006, guid: adff1e91643cc454289c06f9cf269459, type: 3}
+  charaPrefab: {fileID: 0}
+  baseDmg: 27
+  baseAttackSpeed: 1.6
+  baseRange: 4.5
+  dmgUpgUnit: 7
+  charaSkillAsset: {fileID: 11400000, guid: 67c44b29bc75bf549a71bb49448e7cbf, type: 2}

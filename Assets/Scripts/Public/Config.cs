@@ -31,7 +31,7 @@ public static class Config
 
 #region ENUM
     /// <summary> 캐릭터카드 인덱스 (UI Content에 배치 순서) </summary>
-    public enum CHR_CATE { ARCHER, WARRIOR, MAGICIAN, HOLYKNIGHT, NINZA, ENGINEER }
+    public enum CHR_CATE { ARCHER, WARRIOR, MAGICIAN, HOLYKNIGHT, NINZA, ENGINEER, DRUID, MONK, DARKMAGE }
     /// <summary> 캐릭터 등급 </summary>
     public enum CHR_GRADE { NORMAL, RARE, EPIC, UNIQUE, LEGEND, MYTHIC, PRIME, COUNT }
     /// <summary> 캐릭터 배치 위치 (보통 0~4, 심연 5~6, 악몽 7~8 총 3x3 9슬롯) </summary>
@@ -105,9 +105,11 @@ public static class Config
         {
             case CHR_CATE.WARRIOR:
             case CHR_CATE.HOLYKNIGHT:
+            case CHR_CATE.MONK:
                 return CHR_TAG.STEEL;
             case CHR_CATE.ARCHER:
             case CHR_CATE.NINZA:
+            case CHR_CATE.DRUID:
                 return CHR_TAG.ASSASSIN;
             default:
                 return CHR_TAG.TECH;
@@ -173,6 +175,12 @@ public static class Config
                 return $"지휘관 오라: 백파킷 (처치 골드 +{10 + g * 5}%)";
             case CHR_CATE.ENGINEER:
                 return $"지휘관 오라: 과부하 설계 (포탑·광역 피해 +{10f + g * 2.5f:0.#}%)";
+            case CHR_CATE.DRUID:
+                return $"지휘관 오라: 세계수의 숨결 (아군 공속 +{6 + g * 2}%, 덩굴 둔화 +{5 + g}%)";
+            case CHR_CATE.MONK:
+                return $"지휘관 오라: 금강불괴 (성벽 방어력 +{10 + g * 3}%, 치명피해 +{15 + g * 5}%)";
+            case CHR_CATE.DARKMAGE:
+                return $"지휘관 오라: 심연의 저주 (적 받는 피해 +{8 + g * 2}%)";
             default:
                 return "지휘관 오라: 중앙 배치 시 아군 강화";
         }

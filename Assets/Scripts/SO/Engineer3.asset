@@ -15,7 +15,7 @@ MonoBehaviour:
   cardIdx: 5
   grade: 2
   charaName: "\uC5D4\uC9C0\uB2C8\uC5B43"
-  icon: {fileID: 3100256161398207575, guid: cacec7f68715526449de2fe60c1351d9, type: 3}
+  icon: {fileID: 1234002900, guid: 0bf58f2c1ff163c46b55fb4de7654ff3, type: 3}
   portrait: {fileID: -4617906150973051911, guid: 0036ce2f4f578c34390668013d894cab, type: 3}
   charaPrefab: {fileID: 3544792553527042751, guid: e5222b83a2af83c40a3122fa335f3e26, type: 3}
   baseDmg: 45

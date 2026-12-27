@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90362b8be2b4765429f85156e66b67ad, type: 3}
+  m_Name: MonkSkills
+  m_EditorClassIdentifier: Assembly-CSharp::CharaSkillAsset
+  skillAssetArr:
+  - Name: "\uAE30\uACF5 \uC7A5\uD48D"
+    Grade: 0
+    Img: {fileID: 7055541223338350245, guid: c31d17708ac1da240937a18aeef20a49, type: 3}
+    Desc: "{0}\uC758 \uD53C\uD574\uB85C \uAE30\uACF5 \uC7A5\uD48D\uC744 \uB0A0\uB9BD\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 6
+      unit: 2
+    MaxLv: 1000
+    PriceUnit: 1000
+  - Name: "\uC5F0\uD658 \uD0C0\uACA9"
+    Grade: 1
+    Img: {fileID: 1513500475, guid: c31d17708ac1da240937a18aeef20a49, type: 3}
+    Desc: "{0}% \uD655\uB960\uB85C \uC5F0\uC18D 2\uD68C \uD0C0\uACA9\uD569\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 15
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 2000
+  - Name: "\uAE08\uAC15 \uD638\uC2E0"
+    Grade: 2
+    Img: {fileID: 77836099, guid: c31d17708ac1da240937a18aeef20a49, type: 3}
+    Desc: "\uC131\uBCBD \uBC29\uC5B4\uB825\uC774 {0}% \uC99D\uAC00\uD569\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 20
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 3000
+  - Name: "\uCCAD\uC625 \uD30C\uB3D9"
+    Grade: 3
+    Img: {fileID: 666396269, guid: c31d17708ac1da240937a18aeef20a49, type: 3}
+    Desc: "\uAD00\uD1B5\uD558\uB294 \uCCAD\uC625 \uAE30\uACF5\uD30C\uB85C {0}\uC758
+      \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 25
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 4000
+  - Name: "\uCC9C\uC218 \uAD00\uC74C"
+    Grade: 4
+    Img: {fileID: 1475885336, guid: c31d17708ac1da240937a18aeef20a49, type: 3}
+    Desc: "\uACF5\uACA9 \uC2DC {0}% \uD655\uB960\uB85C \uAD11\uC5ED \uCDA9\uACA9\uD30C\uB97C
+      \uBC29\uCD9C\uD569\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 30
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 5000
+  - Name: "\uBC95\uB95C \uAC1C\uBC29"
+    Grade: 5
+    Img: {fileID: -470984091, guid: c31d17708ac1da240937a18aeef20a49, type: 3}
+    Desc: "\uD669\uAE08 \uBC95\uB95C\uC774 \uD68C\uC804\uD558\uBA70 \uC8FC\uBCC0
+      \uC801\uC5D0\uAC8C {0}\uC758 \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 35
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 6000
+  - Name: "\uD64D\uB828 \uC5EC\uB798\uC2E0\uC7A5"
+    Grade: 6
+    Img: {fileID: -543861057, guid: c31d17708ac1da240937a18aeef20a49, type: 3}
+    Desc: "\uD64D\uB828\uC758 \uBD88\uAF43 \uC7A5\uD48D\uC73C\uB85C \uC804\uBC29\uC5D0
+      {0}\uC758 \uADF9\uB300 \uD53C\uD574\uB97C \uC785\uD799\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 40
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 7000

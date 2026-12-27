@@ -15,72 +15,79 @@ MonoBehaviour:
   skillAssetArr:
   - Name: "\uD45C\uCC3D"
     Grade: 0
-    Img: {fileID: 0}
+    Img: {fileID: -3277717915115322047, guid: 849397b47d50e3446a8b5a25ae8d3afc, type: 3}
     Desc: "{0}\uC758 \uB370\uBBF8\uC9C0\uB85C \uC801\uC744 \uACF5\uACA9"
     ValueList:
-    - type: 0
+    - name: 
+      type: 0
       def: 0
       unit: 0
     MaxLv: 1000
     PriceUnit: 1000
   - Name: "\uB354\uBE14\uC4F0\uB85C\uC6B0"
     Grade: 1
-    Img: {fileID: 0}
+    Img: {fileID: -1400922190, guid: 849397b47d50e3446a8b5a25ae8d3afc, type: 3}
     Desc: "{0}%\uB85C \uCD94\uAC00 \uACF5\uACA9"
     ValueList:
-    - type: 0
+    - name: 
+      type: 0
       def: 10
       unit: 0.2
     MaxLv: 250
     PriceUnit: 2500
   - Name: "\uD06C\uB9AC\uD2F0\uCEEC"
     Grade: 2
-    Img: {fileID: 0}
+    Img: {fileID: -1352819712, guid: 849397b47d50e3446a8b5a25ae8d3afc, type: 3}
     Desc: "\uCE58\uBA85\uD0C0 +{0}% \uC99D\uAC00"
     ValueList:
-    - type: 0
+    - name: 
+      type: 0
       def: 2
       unit: 1
     MaxLv: 48
     PriceUnit: 4000
   - Name: "\uD48D\uCC28\uC218\uB9AC\uAC80"
     Grade: 3
-    Img: {fileID: 0}
+    Img: {fileID: -352514454, guid: 849397b47d50e3446a8b5a25ae8d3afc, type: 3}
     Desc: "21\uCD08\uB9C8\uB2E4 {0}% \uACF5\uACA9\uB825\uB85C \uC804\uBC29 \uAD00\uD1B5\uD53C\uD574"
     ValueList:
-    - type: 0
+    - name: 
+      type: 0
       def: 80
       unit: 2
     MaxLv: 200
     PriceUnit: 6000
   - Name: "\uD06C\uB9AC\uD2F0\uCEEC \uB370\uBBF8\uC9C0"
     Grade: 4
-    Img: {fileID: 0}
+    Img: {fileID: 1574019290, guid: 849397b47d50e3446a8b5a25ae8d3afc, type: 3}
     Desc: "\uCE58\uBA85\uD0C0 \uB370\uBBF8\uC9C0 +{0}% \uC99D\uAC00"
     ValueList:
-    - type: 0
+    - name: 
+      type: 0
       def: 10
       unit: 2
     MaxLv: 75
     PriceUnit: 8500
   - Name: "\uC250\uB3C4\uC6B0 \uD30C\uD2B8\uB108"
     Grade: 5
-    Img: {fileID: 0}
+    Img: {fileID: 1940211459, guid: 849397b47d50e3446a8b5a25ae8d3afc, type: 3}
     Desc: "57\uCD08\uB9C8\uB2E4 {0}\uCD08\uAC04 \uB370\uBBF8\uC9C0 60%\uB85C \uD589\uB3D9\uC744
       \uB530\uB77C\uD558\uB294 \uADF8\uB9BC\uC790 \uBD84\uC2E0 \uC18C\uD658"
     ValueList:
-    - type: 0
+    - name: 
+      type: 0
       def: 7
       unit: 0.2
     MaxLv: 150
     PriceUnit: 12000
   - Name: "\uCE7C\uCDA4"
     Grade: 6
-    Img: {fileID: 0}
+    Img: {fileID: 1923392872, guid: 849397b47d50e3446a8b5a25ae8d3afc, type: 3}
     Desc: "63\uCD08\uB9C8\uB2E4 360\uB3C4 \uD68C\uC804\uD558\uB294 \uD45C\uCC3D\uACFC
       \uB370\uBBF8\uC9C0 {0}%\uD48D\uCC28\uC218\uB9AC\uAC80\uC744 \uB09C\uC0AC\uD55C\uB2E4."
     ValueList:
-    - type: 0
+    - name: 
+      type: 0
       def: 150
       unit: 1
     MaxLv: 500

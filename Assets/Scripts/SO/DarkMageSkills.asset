@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90362b8be2b4765429f85156e66b67ad, type: 3}
+  m_Name: DarkMageSkills
+  m_EditorClassIdentifier: Assembly-CSharp::CharaSkillAsset
+  skillAssetArr:
+  - Name: "\uC5B4\uB460\uC758 \uD654\uC0B4"
+    Grade: 0
+    Img: {fileID: 6039628238240772193, guid: 20b928449886e50418b5f2d5c4da5a2f, type: 3}
+    Desc: "{0}\uC758 \uD53C\uD574\uB85C \uC5B4\uB460 \uB9C8\uBC95\uD0C4\uC744 \uBC1C\uC0AC\uD569\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 7
+      unit: 2
+    MaxLv: 1000
+    PriceUnit: 1000
+  - Name: "\uC5ED\uBCD1 \uC548\uAC1C"
+    Grade: 1
+    Img: {fileID: 807863079, guid: 20b928449886e50418b5f2d5c4da5a2f, type: 3}
+    Desc: "\uC801\uC911 \uB300\uC0C1 \uC8FC\uBCC0\uC5D0 {0}\uC758 \uC5ED\uBCD1 \uC9C0\uC18D
+      \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 15
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 2000
+  - Name: "\uC0AC\uC2E0\uC758 \uB0AB"
+    Grade: 2
+    Img: {fileID: 1371694632, guid: 20b928449886e50418b5f2d5c4da5a2f, type: 3}
+    Desc: "\uC0AC\uC2E0\uC758 \uB0AB\uC73C\uB85C \uC801 \uCCB4\uB825 \uBE44\uB840
+      {0}% \uCD94\uAC00 \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 20
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 3000
+  - Name: "\uC800\uC8FC\uC758 \uB099\uC778"
+    Grade: 3
+    Img: {fileID: 537224761, guid: 20b928449886e50418b5f2d5c4da5a2f, type: 3}
+    Desc: "\uC800\uC8FC\uBC1B\uC740 \uC801\uC758 \uBC1B\uB294 \uD53C\uD574\uAC00
+      {0}% \uC99D\uAC00\uD569\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 25
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 4000
+  - Name: "\uC601\uD63C \uC218\uD655"
+    Grade: 4
+    Img: {fileID: 318936800, guid: 20b928449886e50418b5f2d5c4da5a2f, type: 3}
+    Desc: "\uC801 \uCC98\uCE58 \uC2DC \uACF5\uACA9\uB825\uC774 {0}% \uC911\uCCA9
+      \uAC15\uD654\uB429\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 30
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 5000
+  - Name: "\uB9DD\uC790\uC758 \uAD70\uB300"
+    Grade: 5
+    Img: {fileID: -1336799359, guid: 20b928449886e50418b5f2d5c4da5a2f, type: 3}
+    Desc: "\uB9AC\uCE58\uC758 \uD798\uC73C\uB85C {0}\uC758 \uC554\uD751 \uAD11\uC5ED
+      \uD53C\uD574\uB97C \uC785\uD799\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 35
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 6000
+  - Name: "\uC2EC\uC5F0\uC758 \uC77C\uC2DD"
+    Grade: 6
+    Img: {fileID: 1657836069, guid: 20b928449886e50418b5f2d5c4da5a2f, type: 3}
+    Desc: "\uC2EC\uC5F0\uC758 \uD608\uC625 \uB0AB\uC73C\uB85C \uC804\uC7A5\uC5D0
+      {0}\uC758 \uD30C\uBA78 \uD53C\uD574\uB97C \uC90D\uB2C8\uB2E4."
+    ValueList:
+    - name: "\uAE30\uBCF8\uAC12"
+      type: 0
+      def: 40
+      unit: 1.5
+    MaxLv: 100
+    PriceUnit: 7000

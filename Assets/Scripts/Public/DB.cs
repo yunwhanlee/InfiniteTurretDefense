@@ -107,6 +107,9 @@ public class DB : MonoBehaviour
             new (CHR_CATE.HOLYKNIGHT, CHR_GRADE.NORMAL, 999, CHR_PLACE.NONE, new int[SKILL_CNT] {1,0,0,0,0,0,0}),
             new (CHR_CATE.NINZA, CHR_GRADE.NORMAL, 999, CHR_PLACE.NONE, new int[SKILL_CNT] {1,0,0,0,0,0,0}),
             new (CHR_CATE.ENGINEER, CHR_GRADE.NORMAL, 999, CHR_PLACE.NONE, new int[SKILL_CNT] {1,0,0,0,0,0,0}),
+            new (CHR_CATE.DRUID, CHR_GRADE.NORMAL, 0, CHR_PLACE.NONE, new int[SKILL_CNT] {1,0,0,0,0,0,0}),
+            new (CHR_CATE.MONK, CHR_GRADE.NORMAL, 0, CHR_PLACE.NONE, new int[SKILL_CNT] {1,0,0,0,0,0,0}),
+            new (CHR_CATE.DARKMAGE, CHR_GRADE.NORMAL, 0, CHR_PLACE.NONE, new int[SKILL_CNT] {1,0,0,0,0,0,0}),
             // 여기에 추가
         };
     }
