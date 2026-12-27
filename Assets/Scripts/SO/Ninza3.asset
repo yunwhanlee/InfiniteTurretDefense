@@ -16,6 +16,7 @@ MonoBehaviour:
   grade: 2
   charaName: "\uB2CC\uC7903"
   icon: {fileID: -7171188406754763337, guid: 2f46b8bedce012f42a9f51d8a497a116, type: 3}
+  portrait: {fileID: -8067395219877643069, guid: c79e8884a28bbbc49b72db94aab64181, type: 3}
   charaPrefab: {fileID: 3544792553527042751, guid: bf1bacf8f9fbf194fb4dc47d6ff1989b, type: 3}
   baseDmg: 19
   baseAttackSpeed: 2.75

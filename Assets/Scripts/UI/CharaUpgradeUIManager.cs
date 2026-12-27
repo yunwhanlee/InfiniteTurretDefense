@@ -140,6 +140,11 @@ public class CharaUpgradeUIManager : MonoBehaviour
         if (isSuccess)
         {
             Util._.ShowUnderBarMessage("캐릭터 등급업 완료!");
+
+            // 도감(인벤토리) 및 타워 배치 UI에도 변경된 등급 초상화·아이콘 실시간 반영
+            UI._.charaCltUI.UpdateUI();
+            UI._.towerUpgUI.UpdatePlaceUI();
+
             Chara deployed = FindDeployedChara(curViewingCate);
             if (deployed != null)
                 UpdateUI(deployed);
@@ -225,7 +230,7 @@ public class CharaUpgradeUIManager : MonoBehaviour
     {
         curViewingCate = cate;
 
-        // 1. 상단 점프바 선택 테두리 강조
+        // 1. 상단 점프바 선택 테두리 강조 & 현재 등급 미니 픽셀 아이콘 실시간 동기화
         if (jumpSlotBtnArr != null)
         {
             for (int i = 0; i < jumpSlotBtnArr.Length; i++)
@@ -234,6 +239,19 @@ public class CharaUpgradeUIManager : MonoBehaviour
                 Image slotImg = jumpSlotBtnArr[i].GetComponent<Image>();
                 if (slotImg != null && jumpSlotActiveSpr != null && jumpSlotNormalSpr != null)
                     slotImg.sprite = (i == (int)cate) ? jumpSlotActiveSpr : jumpSlotNormalSpr;
+
+                // 미니 픽셀 아이콘을 현재 등급 스프라이트로 갱신
+                if (i < UI._.charaCltUI.charaCardArr.Length && UI._.charaCltUI.charaCardArr[i] != null)
+                {
+                    Transform heroTr = jumpSlotBtnArr[i].transform.Find("InnerBg/HeroImg");
+                    if (heroTr != null)
+                    {
+                        Image heroImg = heroTr.GetComponent<Image>();
+                        Sprite iconSpr = UI._.charaCltUI.charaCardArr[i].GetIconSprite();
+                        if (heroImg != null && iconSpr != null)
+                            heroImg.sprite = iconSpr;
+                    }
+                }
             }
         }
 
@@ -293,7 +311,8 @@ public class CharaUpgradeUIManager : MonoBehaviour
         if (chara == null) return;
 
         placedNoticeIcon.SetActive(true);
-        charaImg.sprite = chara.defaultSpr;
+        CharaCard curCard = UI._.charaCltUI.charaCardArr[(int)chara.Cate];
+        charaImg.sprite = (curCard != null && curCard.GetPortraitSprite() != null) ? curCard.GetPortraitSprite() : chara.defaultSpr;
 
         gradeTxt.text = $"{chara.Grade}";
         dmgTxt.text = $"{chara.Dmg}";
@@ -302,7 +321,6 @@ public class CharaUpgradeUIManager : MonoBehaviour
         critPerTxt.text = $"{chara.CritPer}%";
         critDmgPerTxt.text = $"{chara.CritDmgPer * 100f:0}%";
 
-        CharaCard curCard = UI._.charaCltUI.charaCardArr[(int)chara.Cate];
         gradeUpTxt.text = (chara.Grade == CHR_GRADE.PRIME)
             ? "등급 MAX"
             : $"등급업 ({curCard.GetUserData().cardCnt} / {curCard.GetNextGradeCardCnt()})";
@@ -337,7 +355,7 @@ public class CharaUpgradeUIManager : MonoBehaviour
         bool isPlaced = card.GetPlace() != CHR_PLACE.NONE;
         placedNoticeIcon.SetActive(isPlaced);
 
-        charaImg.sprite = card.GetIconSprite();
+        charaImg.sprite = card.GetPortraitSprite();
 
         gradeTxt.text = $"{card.GetGrade()}";
         dmgTxt.text = $"{data.baseDmg}";

@@ -16,6 +16,7 @@ MonoBehaviour:
   grade: 0
   charaName: "\uC5D4\uC9C0\uB2C8\uC5B41"
   icon: {fileID: -1054879549792967020, guid: 8f98d822a2d87214abd12ef523923e56, type: 3}
+  portrait: {fileID: -5917266433931338642, guid: 0036ce2f4f578c34390668013d894cab, type: 3}
   charaPrefab: {fileID: 3544792553527042751, guid: cb21db4a021a17846bfe9d8a4752a53c, type: 3}
   baseDmg: 5
   baseAttackSpeed: 1.05

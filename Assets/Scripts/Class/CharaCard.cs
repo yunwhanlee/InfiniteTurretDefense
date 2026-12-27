@@ -123,10 +123,10 @@ public class CharaCard : MonoBehaviour
                 cardFrameImg.sprite = frameNormalSpr;
         }
 
-        // 미니 픽셀 아이콘 & 초상화 이미지 갱신
+        // 미니 픽셀 아이콘 & 초상화 이미지 갱신 (등급별 실시간 반영)
         iconImg.sprite = charaDataAsset.icon;
-        if (portraitImg != null && charaDataAsset.portrait != null)
-            portraitImg.sprite = charaDataAsset.portrait;
+        if (portraitImg != null)
+            portraitImg.sprite = GetPortraitSprite();
     }
 
     /// <summary>
@@ -170,7 +170,11 @@ public class CharaCard : MonoBehaviour
     public CHR_PLACE GetPlace() => userData.place;
     public CHR_PLACE SetPlace(CHR_PLACE place) => userData.place = place;
     public GameObject GetCharaPref() => charaDataAsset.charaPrefab;
-    public Sprite GetIconSprite() => charaDataAsset.icon;
+    public Sprite GetIconSprite() => charaDataAsset != null ? charaDataAsset.icon : null;
+    /// <summary>
+    /// 현재 등급의 256x256 초상화 스프라이트 반환 (미지정 시 미니 아이콘으로 대체)
+    /// </summary>
+    public Sprite GetPortraitSprite() => (charaDataAsset != null && charaDataAsset.portrait != null) ? charaDataAsset.portrait : GetIconSprite();
     public int GetCardCnt() => userData.cardCnt;
     public int GetSkillLv(int idx) => userData.skillLvArr[idx];
     public bool IsLocked() => userData.IsLocked;
