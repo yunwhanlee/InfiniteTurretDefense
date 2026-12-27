@@ -22,7 +22,8 @@ public class CharaDataAsset : ScriptableObject
     public CHR_CATE cardIdx;
     public CHR_GRADE grade;
     public string charaName;
-    public Sprite icon;
+    public Sprite icon;       // 미니 픽셀 캐릭터 스프라이트
+    public Sprite portrait;   // 도감 카드용 영웅 초상화 스프라이트
     public GameObject charaPrefab; // 인게임 생성될 프리팹
 
     [Header("스탯 정보")]

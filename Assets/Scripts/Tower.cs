@@ -20,6 +20,12 @@ public class Tower : MonoBehaviour
 
     public SpriteRenderer towerUpSideSprRdr; // 성벽 위쪽 스프라이트 랜더러
 
+    [Header("성벽 10티어 진화 스프라이트 (자동 로드)")]
+    [SerializeField] private int wallTier = 0; // 현재 성벽 진화 티어 (0~9)
+    public int WallTier => wallTier;
+    private Sprite[] wallBodySprites; // T1~T10 성벽 본체 스프라이트
+    private Sprite[] wallHeadSprites; // T1~T10 성벽 상단 덮개 스프라이트
+
     [SerializeField] float blinkTime = 0f; // 현재 색이 흰색인지 체크하는 변수
     [SerializeField] bool isBlink = false;
 
@@ -30,7 +36,8 @@ public class Tower : MonoBehaviour
         get => healVal;
         set => healVal = value;
     }
-    // 방어력
+    // 방어력 (기본 방어력에 성벽 티어 보너스 곱연산 적용)
+    [SerializeField] int baseArmor;
     [SerializeField] int armor; public int Armor
     {
         get => armor;
@@ -93,7 +100,9 @@ public class Tower : MonoBehaviour
         // (이벤트 등록) 쉴드 변경시 UI 업데이트
         OnSheildChanged += (_sheild, _maxSheild) => UI._.SetSheildHpSlider(_sheild, _maxSheild);
 
+        LoadWallSprites();
         InitData();
+        ApplyWallTier(DB._ != null ? DB._.userTowerUpgData.wallTier : 0);
     }
     
     void Update(){
@@ -123,9 +132,79 @@ public class Tower : MonoBehaviour
         healTime = 0f;
         healVal = 1; // 회복력
         Sheild = 0; // 쉴드 (UI 및 보호막 이펙트 동기화)
-        Armor = 0; // 방어력
+        baseArmor = 0;
+        RefreshEffectiveArmor(); // 방어력 (성벽 티어 보너스 반영)
         maxHp = DEF_HP;
         Hp = maxHp; // 체력
+    }
+
+    /// <summary>
+    /// Resources의 성벽 10티어 본체·덮개 시트를 좌상단→우하단(T1~T10) 순서로 정렬 로드
+    /// </summary>
+    private void LoadWallSprites()
+    {
+        wallBodySprites = SortSheetTopToBottom(Resources.LoadAll<Sprite>("towerSpriteSheet"));
+        wallHeadSprites = SortSheetTopToBottom(Resources.LoadAll<Sprite>("towerHeadSpriteSheet"));
+    }
+
+    /// <summary>
+    /// 스프라이트 시트를 위쪽 행(Y 내림차순) -> 왼쪽 열(X 오름차순) 순으로 정렬
+    /// </summary>
+    private Sprite[] SortSheetTopToBottom(Sprite[] sprites)
+    {
+        if (sprites == null || sprites.Length == 0)
+            return sprites;
+
+        Array.Sort(sprites, (a, b) =>
+        {
+            int yCmp = b.rect.y.CompareTo(a.rect.y);
+            return yCmp != 0 ? yCmp : a.rect.x.CompareTo(b.rect.x);
+        });
+        return sprites;
+    }
+
+    /// <summary>
+    /// 지정한 성벽 티어(0~9)의 본체 스프라이트 반환 (UI 진화 바 아이콘 표시용)
+    /// </summary>
+    public Sprite GetWallBodySprite(int tier)
+    {
+        if (wallBodySprites == null || wallBodySprites.Length == 0)
+            LoadWallSprites();
+
+        if (wallBodySprites == null || wallBodySprites.Length == 0)
+            return null;
+
+        int safeIdx = Mathf.Clamp(tier, 0, wallBodySprites.Length - 1);
+        return wallBodySprites[safeIdx];
+    }
+
+    /// <summary>
+    /// 성벽 진화 티어 적용 (외형 교체 + 방어력 +5%/티어 보너스 재계산)
+    /// </summary>
+    public void ApplyWallTier(int tier)
+    {
+        int maxTier = WALL_TIER_NAMES.Length - 1;
+        wallTier = Mathf.Clamp(tier, 0, maxTier);
+
+        if (wallBodySprites == null || wallBodySprites.Length == 0)
+            LoadWallSprites();
+
+        if (sprRdr != null && wallBodySprites != null && wallTier < wallBodySprites.Length)
+            sprRdr.sprite = wallBodySprites[wallTier];
+
+        if (towerUpSideSprRdr != null && wallHeadSprites != null && wallTier < wallHeadSprites.Length)
+            towerUpSideSprRdr.sprite = wallHeadSprites[wallTier];
+
+        RefreshEffectiveArmor();
+    }
+
+    /// <summary>
+    /// 기본 방어력에 성벽 진화 보너스(티어당 +5% 곱연산)를 반영해 최종 방어력 갱신
+    /// </summary>
+    private void RefreshEffectiveArmor()
+    {
+        float multiplier = 1f + (wallTier * WALL_TIER_ARMOR_BONUS);
+        Armor = Mathf.RoundToInt(baseArmor * multiplier);
     }
 
     /// <summary>
@@ -218,11 +297,12 @@ public class Tower : MonoBehaviour
     }
 
     /// <summary>
-    /// 최대방어력 증가
+    /// 최대방어력 증가 (기본 방어력 증가 후 티어 보너스 반영)
     /// </summary>
     public void AddArmor(int val)
     {
-        Armor += val;
+        baseArmor += val;
+        RefreshEffectiveArmor();
     }
 
     /// <summary>

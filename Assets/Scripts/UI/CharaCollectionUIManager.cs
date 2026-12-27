@@ -1,13 +1,27 @@
 using System;
 using UnityEngine;
+using UnityEngine.UI;
 using static Config;
 
+/// <summary>
+/// 도감(COLLECTION) 팝업 UI 매니저 (영웅 카드 / 캐릭터 링크 / 유물 도감 3탭 관리)
+/// </summary>
 public class CharaCollectionUIManager : MonoBehaviour
 {
+    public enum TAB_IDX { HERO_CARD, CHARA_LINK, RELIC }
+
     public GameObject panelObj;
+
+    [Header("좌측 3탭 버튼 (0:영웅 카드, 1:캐릭터 링크, 2:유물 도감)")]
+    public Button[] tabBtnArr;
+    public Sprite tabActiveSpr;
+    public Sprite tabInactiveSpr;
+    public GameObject heroCardScrollObj; // 0번 탭 콘텐츠 (영웅 카드 목록)
 
     [Header("캐릭터 카드 배열 ※캐릭터 추가시 여기에 카드도 추가")]
     public CharaCard[] charaCardArr;
+
+    private TAB_IDX curTab = TAB_IDX.HERO_CARD;
 
     void Awake()
     {
@@ -23,10 +37,28 @@ public class CharaCollectionUIManager : MonoBehaviour
         panelObj.SetActive(false);
 
         // 캐릭터 콜렉션 카드 UI 업데이트
+        SelectTab(TAB_IDX.HERO_CARD);
         UpdateUI();
     }
 
     #region EVENT
+    /// <summary>
+    /// 좌측 도감 카테고리 탭 클릭 (0:영웅 카드, 1:캐릭터 링크, 2:유물 도감)
+    /// </summary>
+    public void OnClickTabBtn(int tabIdx)
+    {
+        TAB_IDX next = (TAB_IDX)Mathf.Clamp(tabIdx, 0, (int)TAB_IDX.RELIC);
+        SelectTab(next);
+
+        if (next == TAB_IDX.CHARA_LINK)
+            Util._.ShowUnderBarMessage("캐릭터 링크 시너지 화면 준비 중입니다.");
+        else if (next == TAB_IDX.RELIC)
+            Util._.ShowUnderBarMessage("유물 도감(0/40)은 유물 리소스 완성 후 연동됩니다.");
+    }
+
+    /// <summary>
+    /// 영웅 카드 프레임 클릭 (배치 변경 모드면 배치 실행, 일반 모드면 영웅 상세창 표시)
+    /// </summary>
     public void OnClickCharaCardFrameBtn(int cardIdx)
     {
         if(charaCardArr[cardIdx].IsLocked())
@@ -82,11 +114,38 @@ public class CharaCollectionUIManager : MonoBehaviour
         }
     }
     #endregion
+
     #region FUNC
+    /// <summary>
+    /// 도감 패널 열기 (항상 영웅 카드 탭으로 초기화)
+    /// </summary>
     public void ShowPanel()
     {
         panelObj.SetActive(true);
+        SelectTab(TAB_IDX.HERO_CARD);
         UpdateUI();
+    }
+
+    /// <summary>
+    /// 좌측 카테고리 탭 선택 및 버튼 비주얼·콘텐츠 전환
+    /// </summary>
+    public void SelectTab(TAB_IDX tab)
+    {
+        curTab = tab;
+
+        if (tabBtnArr != null)
+        {
+            for (int i = 0; i < tabBtnArr.Length; i++)
+            {
+                if (tabBtnArr[i] == null) continue;
+                Image img = tabBtnArr[i].GetComponent<Image>();
+                if (img != null && tabActiveSpr != null && tabInactiveSpr != null)
+                    img.sprite = (i == (int)curTab) ? tabActiveSpr : tabInactiveSpr;
+            }
+        }
+
+        if (heroCardScrollObj != null)
+            heroCardScrollObj.SetActive(curTab == TAB_IDX.HERO_CARD);
     }
 
     /// <summary>
@@ -110,15 +169,9 @@ public class CharaCollectionUIManager : MonoBehaviour
         var findCard = Array.Find(charaCardArr, card => place == card.GetPlace());
 
         if(findCard != null)
-        {
-            Debug.Log($"FindCharaCard({place}):: findCard = {findCard.name}");
             return findCard;
-        }
         else
-        {
-            Debug.Log($"FindCharaCard({place}):: 못 찾음 (Null)");
             return null;
-        }
     }
-#endregion
+    #endregion
 }

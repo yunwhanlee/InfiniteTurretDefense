@@ -11,6 +11,9 @@ using static Config;
 public class SkillCard : MonoBehaviour
 {
     // UI
+    public Image cardBgImg;
+    public Sprite unlockedCardSpr;
+    public Sprite lockedCardSpr;
     public GameObject lockFrame;
     public TextMeshProUGUI lockedTxt;
     public TextMeshProUGUI titleTxt;
@@ -36,22 +39,12 @@ public class SkillCard : MonoBehaviour
     }
 
     /// <summary>
-    /// 스킬 내용 수치 채우기
-    /// </summary>
-    /// 
-    private void SetDescribe(string msg, float val1, float val2 = -9999)
-    {
-        if(val2 == -9999)
-            string.Format(msg, val1);
-        else
-            string.Format(msg, val1, val2);
-    }
-    
-    /// <summary>
     /// 스킬 업그레이드 카드(프레임) UI 최신화
     /// </summary>
     /// <param name="idx">스킬카드 프리팹 인덱스</param>
-    /// <param name="chara">현재 선택한 캐릭터</param>
+    /// <param name="charaSkill">캐릭터 스킬 에셋</param>
+    /// <param name="skillLv">현재 스킬 레벨</param>
+    /// <param name="curGrade">현재 캐릭터 등급</param>
     public void UpdateUI(int idx, CharaSkillAsset charaSkill, int skillLv, CHR_GRADE curGrade)
     {
         SkillAsset skillAsset = charaSkill.skillAssetArr[idx];
@@ -60,11 +53,20 @@ public class SkillCard : MonoBehaviour
         // 잠김상태 여부
         bool isOverGrade = idx > (int)curGrade;
         lockFrame.SetActive(isOverGrade);
-        // UI 업데이트
-        lockedTxt.text = $"{(CHR_GRADE)idx}등급 잠금해제";
+
+        // 카드 배경 & 텍스트 색상 전환 (잠금해제: 흰 카드 / 잠김: 다크 카드)
+        if (cardBgImg != null && unlockedCardSpr != null && lockedCardSpr != null)
+            cardBgImg.sprite = isOverGrade ? lockedCardSpr : unlockedCardSpr;
+
+        titleTxt.color = isOverGrade ? new Color(0.47f, 0.53f, 0.66f, 1f) : new Color(0.086f, 0.114f, 0.18f, 1f);
+        descTxt.color  = isOverGrade ? new Color(0.30f, 0.35f, 0.50f, 0.25f) : new Color(0.149f, 0.200f, 0.306f, 1f);
+
+        // UI 업데이트 (<sprite name=coin> 인라인 가격 표기)
+        lockedTxt.text = $"{(CHR_GRADE)idx} 등급 해금";
         titleTxt.text = skillAsset.Name;
-        priceTxt.text = isLvMax? "MAX" : $"{CalcPrice(skillAsset.PriceUnit, skillLv)}";
-        lvTxt.text = isLvMax? "LV. MAX" : $"LV.{skillLv}/{skillAsset.MaxLv}";
+        priceTxt.gameObject.SetActive(!isOverGrade);
+        priceTxt.text = isLvMax ? "MAX" : FormatCoin(CalcPrice(skillAsset.PriceUnit, skillLv));
+        lvTxt.text = isOverGrade ? "" : (isLvMax ? "Lv.MAX" : $"Lv.{skillLv}/{skillAsset.MaxLv}");
         iconImg.sprite = skillAsset.Img;
     }
 

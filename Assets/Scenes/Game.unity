@@ -258,9 +258,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 667, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &3726458
@@ -1011,6 +1011,18 @@ PrefabInstance:
       propertyPath: titleTxt
       value: 
       objectReference: {fileID: 20535730}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: cardBgImg
+      value: 
+      objectReference: {fileID: 832870290}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: lockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: 2bb5e884b33031940977c91392221065, type: 3}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: unlockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: d673c841b0770b14cbd92d9584f7dabc, type: 3}
     - target: {fileID: 2123015105037778888, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_Name
       value: SkillCard (3)
@@ -3195,8 +3207,8 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 1
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 7
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -3960,7 +3972,7 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName: 
           m_IntArgument: 3
           m_FloatArgument: 0
           m_StringArgument: 
@@ -6432,6 +6444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &131684459
 MonoBehaviour:
@@ -7004,9 +7017,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 507, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &150756619
@@ -7757,6 +7770,18 @@ PrefabInstance:
       propertyPath: titleTxt
       value: 
       objectReference: {fileID: 175885332}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: cardBgImg
+      value: 
+      objectReference: {fileID: 746877669}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: lockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: 2bb5e884b33031940977c91392221065, type: 3}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: unlockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: d673c841b0770b14cbd92d9584f7dabc, type: 3}
     - target: {fileID: 2123015105037778888, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_Name
       value: SkillCard (1)
@@ -9066,8 +9091,8 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 1
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 8
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -11393,7 +11418,7 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName: 
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -14208,7 +14233,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 296183817}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 736835895}
+        m_TargetAssemblyTypeName: CharaUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickJumpSlotBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 2
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &296183817
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14735,7 +14772,7 @@ RectTransform:
   m_Father: {fileID: 918606922}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -15169,7 +15206,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 339602611}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 736835895}
+        m_TargetAssemblyTypeName: CharaUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickJumpSlotBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 3
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &339602611
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15330,11 +15379,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DB
   stage: 0
+  maxReachedStage: 0
+  rebirthStone: 0
+  fastLightning: 0
+  bossToken: 0
+  omniShard: 0
   userTowerUpgData:
     isPlaceLockedArr: 
     upgradeHpLv: 0
     upgradeArmorLv: 0
     upgradeHealLv: 0
+    wallTier: 0
   userCharaDataArr: []
 --- !u!1 &341203557
 GameObject:
@@ -15624,7 +15679,7 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName: 
           m_IntArgument: 2
           m_FloatArgument: 0
           m_StringArgument: 
@@ -16187,9 +16242,9 @@ RectTransform:
   - {fileID: 1415815879}
   m_Father: {fileID: 2868826027640539207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 189, y: -206}
   m_SizeDelta: {x: 368, y: 134}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &371470469
@@ -16235,7 +16290,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 371470470}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2088129494}
+        m_TargetAssemblyTypeName: CharaCollectionUIManager, Assembly-CSharp
+        m_MethodName: OnClickTabBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &371470470
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19764,9 +19831,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 347, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &457954507
@@ -20267,6 +20334,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &468824356
 MonoBehaviour:
@@ -21923,6 +21991,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &521165874
 MonoBehaviour:
@@ -23595,9 +23664,9 @@ RectTransform:
   - {fileID: 328004389}
   m_Father: {fileID: 2868826027640539207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 189, y: -340}
   m_SizeDelta: {x: 368, y: 134}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &563414005
@@ -23643,7 +23712,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 563414006}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2088129494}
+        m_TargetAssemblyTypeName: CharaCollectionUIManager, Assembly-CSharp
+        m_MethodName: OnClickTabBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 2
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &563414006
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25819,8 +25900,8 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 1
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 6
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -26330,7 +26411,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 656460962}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 736835895}
+        m_TargetAssemblyTypeName: CharaUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickJumpSlotBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 5
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &656460962
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27146,7 +27239,7 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName: 
           m_IntArgument: 1
           m_FloatArgument: 0
           m_StringArgument: 
@@ -28436,6 +28529,21 @@ MonoBehaviour:
   placedNoticeIcon: {fileID: 8663106078594476516}
   arrowBtnGroup: {fileID: 184261357}
   charaImg: {fileID: 1322368895}
+  jumpSlotBtnArr:
+  - {fileID: 1377155384}
+  - {fileID: 838051642}
+  - {fileID: 296183816}
+  - {fileID: 339602610}
+  - {fileID: 1906474413}
+  - {fileID: 656460961}
+  jumpSlotActiveSpr: {fileID: 21300000, guid: d6459825ece5b754997454d2483ef841, type: 3}
+  jumpSlotNormalSpr: {fileID: 21300000, guid: 4cf68b8fd3ffe9e48a218c42694085fa, type: 3}
+  tagBadgeImg: {fileID: 2039365256}
+  tagBadgeTxt: {fileID: 1833600653}
+  targetModeBtn: {fileID: 1609251247}
+  targetModeTxt: {fileID: 625530049}
+  commanderAuraTxt: {fileID: 140435071}
+  gradeUpRedDot: {fileID: 842198650}
   gradeTxt: {fileID: 1563338990}
   dmgTxt: {fileID: 742895122}
   atkSpdTxt: {fileID: 97275870}
@@ -29104,6 +29212,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 746179468}
   m_CullTransparentMesh: 1
+--- !u!114 &746877669 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8353737451237568019, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+  m_PrefabInstance: {fileID: 175885330}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &747292780
 GameObject:
   m_ObjectHideFlags: 0
@@ -29529,6 +29648,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &755886206
 MonoBehaviour:
@@ -29930,7 +30050,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 767345859}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1070823235}
+        m_TargetAssemblyTypeName: TowerUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickMultiModeBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 2
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &767345859
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -30209,6 +30341,18 @@ PrefabInstance:
       propertyPath: titleTxt
       value: 
       objectReference: {fileID: 777503099}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: cardBgImg
+      value: 
+      objectReference: {fileID: 1262321839}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: lockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: 2bb5e884b33031940977c91392221065, type: 3}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: unlockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: d673c841b0770b14cbd92d9584f7dabc, type: 3}
     - target: {fileID: 2123015105037778888, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_Name
       value: SkillCard (2)
@@ -32275,6 +32419,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 832141339}
   m_CullTransparentMesh: 1
+--- !u!114 &832870290 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8353737451237568019, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+  m_PrefabInstance: {fileID: 20535728}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &837718350
 GameObject:
   m_ObjectHideFlags: 0
@@ -32493,7 +32648,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 838051643}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 736835895}
+        m_TargetAssemblyTypeName: CharaUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickJumpSlotBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &838051643
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -34324,6 +34491,18 @@ PrefabInstance:
       propertyPath: titleTxt
       value: 
       objectReference: {fileID: 893500469}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: cardBgImg
+      value: 
+      objectReference: {fileID: 1263214449}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: lockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: 2bb5e884b33031940977c91392221065, type: 3}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: unlockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: d673c841b0770b14cbd92d9584f7dabc, type: 3}
     - target: {fileID: 2123015105037778888, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_Name
       value: SkillCard (4)
@@ -35508,6 +35687,10 @@ MonoBehaviour:
   - {fileID: 1387319169}
   - {fileID: 3181962}
   - {fileID: 231894467}
+  - {fileID: 348461251}
+  - {fileID: 1509177310}
+  - {fileID: 1699121913}
+  - {fileID: 1096147683}
   curSelectedChara: {fileID: 0}
 --- !u!1 &929953800
 GameObject:
@@ -37385,9 +37568,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 187, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &984162867
@@ -38278,9 +38461,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 587, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1025427760
@@ -39426,26 +39609,46 @@ MonoBehaviour:
     charaImg: {fileID: 639142456}
     lockedFrameObj: {fileID: 1921901091}
     priceTxt: {fileID: 526340980}
-  - isLocked: 0
+  - isLocked: 1
     seatBtn: {fileID: 685272711}
     charaImg: {fileID: 1871133401}
     lockedFrameObj: {fileID: 353896879}
     priceTxt: {fileID: 643715590}
-  - isLocked: 0
-    seatBtn: {fileID: 1985484772}
-    charaImg: {fileID: 498709084}
-    lockedFrameObj: {fileID: 1427653563}
-    priceTxt: {fileID: 2029912607}
-  - isLocked: 0
+  - isLocked: 1
     seatBtn: {fileID: 351358475}
     charaImg: {fileID: 1612295588}
     lockedFrameObj: {fileID: 1832439298}
     priceTxt: {fileID: 1399874614}
-  - isLocked: 0
+  - isLocked: 1
     seatBtn: {fileID: 110392313}
     charaImg: {fileID: 2079160137}
     lockedFrameObj: {fileID: 1370060589}
     priceTxt: {fileID: 1818838141}
+  - isLocked: 1
+    seatBtn: {fileID: 1985484772}
+    charaImg: {fileID: 498709084}
+    lockedFrameObj: {fileID: 1427653563}
+    priceTxt: {fileID: 2029912607}
+  - isLocked: 1
+    seatBtn: {fileID: 1685960300}
+    charaImg: {fileID: 1415047564}
+    lockedFrameObj: {fileID: 618623919}
+    priceTxt: {fileID: 1229473784}
+  - isLocked: 1
+    seatBtn: {fileID: 642120507}
+    charaImg: {fileID: 411969661}
+    lockedFrameObj: {fileID: 611178456}
+    priceTxt: {fileID: 1159855002}
+  - isLocked: 1
+    seatBtn: {fileID: 91607451}
+    charaImg: {fileID: 830105702}
+    lockedFrameObj: {fileID: 816908075}
+    priceTxt: {fileID: 1839470637}
+  - isLocked: 1
+    seatBtn: {fileID: 199820162}
+    charaImg: {fileID: 535489461}
+    lockedFrameObj: {fileID: 1907288482}
+    priceTxt: {fileID: 1713508614}
   isPlaceLockedArr: 
   upgradeBtnArr:
   - btnObj: {fileID: 3314327152859172393}
@@ -39460,6 +39663,17 @@ MonoBehaviour:
     levelTxt: {fileID: 323656617}
     valTxt: {fileID: 667035659}
     priceTxt: {fileID: 786159232}
+  evoTowerIconImg: {fileID: 8176609}
+  evoTierTitleTxt: {fileID: 1663162355}
+  evoBonusTxt: {fileID: 517758401}
+  evoSlider: {fileID: 764004078}
+  evoProgressTxt: {fileID: 1678852061}
+  multiModeBtnArr:
+  - {fileID: 1660005423}
+  - {fileID: 2061320173}
+  - {fileID: 767345858}
+  btnActiveGoldSpr: {fileID: 21300000, guid: 7771a26853070c746a9e0ef2552e2c1b, type: 3}
+  btnInactiveDarkSpr: {fileID: 21300000, guid: e8f4b83c4cf822a4193e0cc27f2bbb15, type: 3}
   isChangeCharaMode: 0
   changePlaceIdx: 0
 --- !u!1 &1071430184
@@ -39736,7 +39950,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1081716417
 RectTransform:
   m_ObjectHideFlags: 0
@@ -41406,9 +41620,9 @@ RectTransform:
   - {fileID: 8538610452973920987}
   m_Father: {fileID: 1785797398}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 50, y: -50}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1131712510
@@ -41772,6 +41986,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &1135678400
 MonoBehaviour:
@@ -46263,6 +46478,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &1198734527
 MonoBehaviour:
@@ -46585,6 +46801,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &1203818229
 MonoBehaviour:
@@ -47229,6 +47446,18 @@ PrefabInstance:
       propertyPath: titleTxt
       value: 
       objectReference: {fileID: 1221433523}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: cardBgImg
+      value: 
+      objectReference: {fileID: 1975993059}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: lockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: 2bb5e884b33031940977c91392221065, type: 3}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: unlockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: d673c841b0770b14cbd92d9584f7dabc, type: 3}
     - target: {fileID: 2123015105037778888, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_Name
       value: SkillCard (5)
@@ -48440,6 +48669,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1262186051}
   m_CullTransparentMesh: 1
+--- !u!114 &1262321839 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8353737451237568019, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+  m_PrefabInstance: {fileID: 777503097}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &1263214449 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8353737451237568019, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+  m_PrefabInstance: {fileID: 893500467}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &1263291935
 GameObject:
   m_ObjectHideFlags: 0
@@ -49793,10 +50044,10 @@ RectTransform:
   - {fileID: 596428851}
   m_Father: {fileID: 2868826028344440180}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 539.5, y: -635}
+  m_SizeDelta: {x: 325, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1301505794
 MonoBehaviour:
@@ -49817,12 +50068,23 @@ MonoBehaviour:
   cardCntTxt: {fileID: 1448438394}
   cardCntGaugeSlider: {fileID: 918606923}
   iconImg: {fileID: 189733908}
+  portraitImg: {fileID: 1958808040}
+  cardFrameImg: {fileID: 1045386075}
+  frameNormalSpr: {fileID: 21300000, guid: 039abdea1cd95754ebadf553ec02f9f2, type: 3}
+  frameRareSpr: {fileID: 21300000, guid: 4f31ff5728168ed4ca9830bc2c3bff32, type: 3}
+  frameEpicSpr: {fileID: 21300000, guid: 1618dd32d17c5d74192e39a2c2674ad9, type: 3}
+  sliderFillImg: {fileID: 324924890}
+  barGreenSpr: {fileID: 21300000, guid: e7348060c09dd384c8c3ae3b099574bb, type: 3}
+  barGraySpr: {fileID: 21300000, guid: db0d0ef2b76aeac4a8c2663b80bed702, type: 3}
+  upgradeUpIcon: {fileID: 676325923}
+  upgradeRedDot: {fileID: 1017631336}
   userData:
     cate: 3
     grade: 0
     cardCnt: 0
     place: 0
     skillLvArr: 
+    targetMode: 0
   charaDataAsset: {fileID: 0}
 --- !u!1 &1309049179
 GameObject:
@@ -51031,9 +51293,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 267, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1356282169
@@ -52109,7 +52371,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1377155385}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 736835895}
+        m_TargetAssemblyTypeName: CharaUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickJumpSlotBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1377155385
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -53135,9 +53409,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 427, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1417068532
@@ -54566,10 +54840,10 @@ RectTransform:
   - {fileID: 1367381146}
   m_Father: {fileID: 8538610452973920987}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 50, y: -165}
+  m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1456985113
 GameObject:
@@ -55594,10 +55868,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   state: 0
   towerUpSideSprRdr: {fileID: 620768212}
+  wallTier: 0
   blinkTime: 0
   isBlink: 0
   healTime: 0
   healVal: 0
+  baseArmor: 0
   armor: 0
   maxHp: 10000
   hp: 0
@@ -56580,9 +56856,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 107, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1539412923
@@ -57735,6 +58011,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &1581462288
 MonoBehaviour:
@@ -58519,7 +58796,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1609251248}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 736835895}
+        m_TargetAssemblyTypeName: CharaUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickTargetingModeBtn
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1609251248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59496,7 +59785,7 @@ RectTransform:
   m_Father: {fileID: 341203558}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -61732,7 +62021,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1660005424}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1070823235}
+        m_TargetAssemblyTypeName: TowerUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickMultiModeBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1660005424
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -62640,8 +62941,8 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 1
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 5
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
@@ -64384,6 +64685,18 @@ PrefabInstance:
       propertyPath: titleTxt
       value: 
       objectReference: {fileID: 1757999401}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: cardBgImg
+      value: 
+      objectReference: {fileID: 1757999406}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: lockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: 2bb5e884b33031940977c91392221065, type: 3}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: unlockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: d673c841b0770b14cbd92d9584f7dabc, type: 3}
     - target: {fileID: 2123015105037778888, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_Name
       value: SkillCard (6)
@@ -64878,6 +65191,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c80d3b6870ab0846be486b5739aa772, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkillCard
+--- !u!114 &1757999406 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8353737451237568019, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+  m_PrefabInstance: {fileID: 1757999399}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &1760135510
 GameObject:
   m_ObjectHideFlags: 0
@@ -69492,7 +69816,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1906474414}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 736835895}
+        m_TargetAssemblyTypeName: CharaUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickJumpSlotBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 4
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1906474414
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74799,6 +75135,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1974005711}
   m_CullTransparentMesh: 1
+--- !u!114 &1975993059 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8353737451237568019, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+  m_PrefabInstance: {fileID: 1221433521}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &1980268293
 GameObject:
   m_ObjectHideFlags: 0
@@ -75039,7 +75386,7 @@ MonoBehaviour:
         m_Mode: 3
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName: 
           m_IntArgument: 4
           m_FloatArgument: 0
           m_StringArgument: 
@@ -76289,6 +76636,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetFinder
   radius: 4
+  targetMode: 0
   CurrentTarget: {fileID: 0}
 --- !u!114 &2023743137
 MonoBehaviour:
@@ -77229,7 +77577,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2061320174}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1070823235}
+        m_TargetAssemblyTypeName: TowerUpgradeUIManager, Assembly-CSharp
+        m_MethodName: OnClickMultiModeBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2061320174
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -77937,6 +78297,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharaCollectionUIManager
   panelObj: {fileID: 2868826028224906512}
+  tabBtnArr:
+  - {fileID: 2868826028202966636}
+  - {fileID: 371470469}
+  - {fileID: 563414005}
+  tabActiveSpr: {fileID: 21300000, guid: dd1f4e5486b5a394794351034e66f6c0, type: 3}
+  tabInactiveSpr: {fileID: 21300000, guid: e8f4b83c4cf822a4193e0cc27f2bbb15, type: 3}
+  heroCardScrollObj: {fileID: 2868826028756454364}
   charaCardArr:
   - {fileID: 6005833453989861201}
   - {fileID: 6523020879031220893}
@@ -77983,10 +78350,10 @@ RectTransform:
   - {fileID: 545222798}
   m_Father: {fileID: 2868826028344440180}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 192.5, y: -635}
+  m_SizeDelta: {x: 325, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2090304819
 MonoBehaviour:
@@ -78007,12 +78374,23 @@ MonoBehaviour:
   cardCntTxt: {fileID: 977436684}
   cardCntGaugeSlider: {fileID: 341203559}
   iconImg: {fileID: 1383981994}
+  portraitImg: {fileID: 584459316}
+  cardFrameImg: {fileID: 1095392791}
+  frameNormalSpr: {fileID: 21300000, guid: 039abdea1cd95754ebadf553ec02f9f2, type: 3}
+  frameRareSpr: {fileID: 21300000, guid: 4f31ff5728168ed4ca9830bc2c3bff32, type: 3}
+  frameEpicSpr: {fileID: 21300000, guid: 1618dd32d17c5d74192e39a2c2674ad9, type: 3}
+  sliderFillImg: {fileID: 1642231001}
+  barGreenSpr: {fileID: 21300000, guid: e7348060c09dd384c8c3ae3b099574bb, type: 3}
+  barGraySpr: {fileID: 21300000, guid: db0d0ef2b76aeac4a8c2663b80bed702, type: 3}
+  upgradeUpIcon: {fileID: 191204277}
+  upgradeRedDot: {fileID: 411038955}
   userData:
     cate: 3
     grade: 0
     cardCnt: 0
     place: 0
     skillLvArr: 
+    targetMode: 0
   charaDataAsset: {fileID: 0}
 --- !u!224 &2092644262 stripped
 RectTransform:
@@ -84887,10 +85265,10 @@ RectTransform:
   - {fileID: 3539882279195990648}
   m_Father: {fileID: 2868826028344440180}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 539.5, y: -215}
+  m_SizeDelta: {x: 325, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &2470430454920657927
 RectTransform:
@@ -84914,10 +85292,10 @@ RectTransform:
   - {fileID: 3539882280509256440}
   m_Father: {fileID: 2868826028344440180}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 886.5, y: -215}
+  m_SizeDelta: {x: 325, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &2470430455172208306
 RectTransform:
@@ -84941,10 +85319,10 @@ RectTransform:
   - {fileID: 3539882280257755213}
   m_Father: {fileID: 2868826028344440180}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 1233.5, y: -215}
+  m_SizeDelta: {x: 325, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2562049428927254883
 GameObject:
@@ -87786,9 +88164,9 @@ RectTransform:
   - {fileID: 708446606}
   m_Father: {fileID: 2868826027640539207}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 189, y: -72}
   m_SizeDelta: {x: 368, y: 134}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2868826028202966636
@@ -87834,7 +88212,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2868826028202966637}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2088129494}
+        m_TargetAssemblyTypeName: CharaCollectionUIManager, Assembly-CSharp
+        m_MethodName: OnClickTabBtn
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2868826028202966637
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87888,7 +88278,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2868826028224906513
 RectTransform:
   m_ObjectHideFlags: 0
@@ -87954,7 +88344,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 850}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &2868826028344440181
 MonoBehaviour:
@@ -88637,10 +89027,10 @@ RectTransform:
   - {fileID: 4107104140499941300}
   m_Father: {fileID: 2868826028344440180}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 192.5, y: -215}
+  m_SizeDelta: {x: 325, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &3189975633383197417
 MonoBehaviour:
@@ -92599,12 +92989,23 @@ MonoBehaviour:
   cardCntTxt: {fileID: 10795500909844229}
   cardCntGaugeSlider: {fileID: 2208868746713932975}
   iconImg: {fileID: 2862491621243338660}
+  portraitImg: {fileID: 1794878648}
+  cardFrameImg: {fileID: 4448164130917422336}
+  frameNormalSpr: {fileID: 21300000, guid: 039abdea1cd95754ebadf553ec02f9f2, type: 3}
+  frameRareSpr: {fileID: 21300000, guid: 4f31ff5728168ed4ca9830bc2c3bff32, type: 3}
+  frameEpicSpr: {fileID: 21300000, guid: 1618dd32d17c5d74192e39a2c2674ad9, type: 3}
+  sliderFillImg: {fileID: 6510414345767352182}
+  barGreenSpr: {fileID: 21300000, guid: e7348060c09dd384c8c3ae3b099574bb, type: 3}
+  barGraySpr: {fileID: 21300000, guid: db0d0ef2b76aeac4a8c2663b80bed702, type: 3}
+  upgradeUpIcon: {fileID: 1503778690}
+  upgradeRedDot: {fileID: 306690662}
   userData:
     cate: 0
     grade: 0
     cardCnt: 0
     place: 0
     skillLvArr: 
+    targetMode: 0
   charaDataAsset: {fileID: 0}
 --- !u!114 &6018724466525493946
 MonoBehaviour:
@@ -92879,6 +93280,18 @@ PrefabInstance:
       propertyPath: titleTxt
       value: 
       objectReference: {fileID: 1090176319}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: cardBgImg
+      value: 
+      objectReference: {fileID: 6165713755120486773}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: lockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: 2bb5e884b33031940977c91392221065, type: 3}
+    - target: {fileID: 1592311143870558248, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+      propertyPath: unlockedCardSpr
+      value: 
+      objectReference: {fileID: 21300000, guid: d673c841b0770b14cbd92d9584f7dabc, type: 3}
     - target: {fileID: 2123015105037778888, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_Name
       value: SkillCard
@@ -93281,7 +93694,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6641176861872862952, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -0.0000009536743
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6641176861872862952, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -93341,6 +93754,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c80d3b6870ab0846be486b5739aa772, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkillCard
+--- !u!114 &6165713755120486773 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8353737451237568019, guid: b9133d0599a3398418a9c76e750edae8, type: 3}
+  m_PrefabInstance: {fileID: 6165713755120486770}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!224 &6267125903031669434
 RectTransform:
   m_ObjectHideFlags: 0
@@ -93356,9 +93780,9 @@ RectTransform:
   - {fileID: 2430324313919259889}
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 751, y: -27}
   m_SizeDelta: {x: 62, y: 62}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &6270812741544008400
@@ -93723,12 +94147,23 @@ MonoBehaviour:
   cardCntTxt: {fileID: 718666269852406345}
   cardCntGaugeSlider: {fileID: 1691127177705447907}
   iconImg: {fileID: 3343625511095073512}
+  portraitImg: {fileID: 99440499}
+  cardFrameImg: {fileID: 3775248958390751308}
+  frameNormalSpr: {fileID: 21300000, guid: 039abdea1cd95754ebadf553ec02f9f2, type: 3}
+  frameRareSpr: {fileID: 21300000, guid: 4f31ff5728168ed4ca9830bc2c3bff32, type: 3}
+  frameEpicSpr: {fileID: 21300000, guid: 1618dd32d17c5d74192e39a2c2674ad9, type: 3}
+  sliderFillImg: {fileID: 6018724467904950842}
+  barGreenSpr: {fileID: 21300000, guid: e7348060c09dd384c8c3ae3b099574bb, type: 3}
+  barGraySpr: {fileID: 21300000, guid: db0d0ef2b76aeac4a8c2663b80bed702, type: 3}
+  upgradeUpIcon: {fileID: 507159294}
+  upgradeRedDot: {fileID: 967159388}
   userData:
     cate: 2
     grade: 0
     cardCnt: 0
     place: 0
     skillLvArr: 
+    targetMode: 0
   charaDataAsset: {fileID: 0}
 --- !u!114 &6523020877977057448
 MonoBehaviour:
@@ -93749,12 +94184,23 @@ MonoBehaviour:
   cardCntTxt: {fileID: 718666270137465084}
   cardCntGaugeSlider: {fileID: 1691127177957264214}
   iconImg: {fileID: 3343625511380439133}
+  portraitImg: {fileID: 496144141}
+  cardFrameImg: {fileID: 3775248958642322169}
+  frameNormalSpr: {fileID: 21300000, guid: 039abdea1cd95754ebadf553ec02f9f2, type: 3}
+  frameRareSpr: {fileID: 21300000, guid: 4f31ff5728168ed4ca9830bc2c3bff32, type: 3}
+  frameEpicSpr: {fileID: 21300000, guid: 1618dd32d17c5d74192e39a2c2674ad9, type: 3}
+  sliderFillImg: {fileID: 6018724467653449871}
+  barGreenSpr: {fileID: 21300000, guid: e7348060c09dd384c8c3ae3b099574bb, type: 3}
+  barGraySpr: {fileID: 21300000, guid: db0d0ef2b76aeac4a8c2663b80bed702, type: 3}
+  upgradeUpIcon: {fileID: 1587204552}
+  upgradeRedDot: {fileID: 164838435}
   userData:
     cate: 3
     grade: 0
     cardCnt: 0
     place: 0
     skillLvArr: 
+    targetMode: 0
   charaDataAsset: {fileID: 0}
 --- !u!114 &6523020879031220893
 MonoBehaviour:
@@ -93775,12 +94221,23 @@ MonoBehaviour:
   cardCntTxt: {fileID: 718666271163611849}
   cardCntGaugeSlider: {fileID: 1691127176939506019}
   iconImg: {fileID: 3343625510253498984}
+  portraitImg: {fileID: 2032132117}
+  cardFrameImg: {fileID: 3775248957556537548}
+  frameNormalSpr: {fileID: 21300000, guid: 039abdea1cd95754ebadf553ec02f9f2, type: 3}
+  frameRareSpr: {fileID: 21300000, guid: 4f31ff5728168ed4ca9830bc2c3bff32, type: 3}
+  frameEpicSpr: {fileID: 21300000, guid: 1618dd32d17c5d74192e39a2c2674ad9, type: 3}
+  sliderFillImg: {fileID: 6018724466525493946}
+  barGreenSpr: {fileID: 21300000, guid: e7348060c09dd384c8c3ae3b099574bb, type: 3}
+  barGraySpr: {fileID: 21300000, guid: db0d0ef2b76aeac4a8c2663b80bed702, type: 3}
+  upgradeUpIcon: {fileID: 100934580}
+  upgradeRedDot: {fileID: 244889406}
   userData:
     cate: 1
     grade: 0
     cardCnt: 0
     place: 0
     skillLvArr: 
+    targetMode: 0
   charaDataAsset: {fileID: 0}
 --- !u!114 &6602895757063179785
 MonoBehaviour:
@@ -95770,7 +96227,7 @@ RectTransform:
   m_Father: {fileID: 4245135172284680134}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -95789,7 +96246,7 @@ RectTransform:
   m_Father: {fileID: 4245135172536184179}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -95808,7 +96265,7 @@ RectTransform:
   m_Father: {fileID: 4245135173597982534}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -96356,7 +96813,7 @@ RectTransform:
   m_Father: {fileID: 3690368580013474442}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -96798,9 +97255,9 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7914521189520758392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 27, y: -27}
   m_SizeDelta: {x: 54, y: 54}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &7914521190469427636
@@ -97728,10 +98185,10 @@ RectTransform:
   - {fileID: 8538610453619895726}
   m_Father: {fileID: 8538610452973920987}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 50, y: -50}
+  m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!224 &8543601416534503891
 RectTransform:

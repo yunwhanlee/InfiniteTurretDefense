@@ -115,9 +115,19 @@ public abstract class Chara : MonoBehaviour
 
         time = AttackSpeed; // 공속 적용
         targetFinder.radius = Range; // 범위 적용
+        targetFinder.SetTargetMode(userData.targetMode); // 타겟팅 우선순위 적용
         rangeCircle.transform.localScale = Vector3.one * SCALE_UNIT * Range; // 범위 스케일 조정
 
         Debug.Log($"Init():: dmg({dmg}) = charaDataAsset.baseDmg({charaDataAsset.baseDmg})");
+    }
+
+    /// <summary>
+    /// 인게임 캐릭터의 타겟팅 우선순위 모드 실시간 변경
+    /// </summary>
+    public void SetTargetMode(TARGET_MODE mode)
+    {
+        if (targetFinder != null)
+            targetFinder.SetTargetMode(mode);
     }
 
     public virtual void Attack(Enemy enemy)
