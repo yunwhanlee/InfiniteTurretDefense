@@ -41,6 +41,9 @@ public class UI : MonoBehaviour
     [HideInInspector] public TowerUpgradeUIManager towerUpgUI; // 타워 업그레이드 UI 매니저
     [HideInInspector] public CharaUpgradeUIManager charaUpgUI; // 캐릭터 업그레이드 UI 매니저
     [HideInInspector] public CharaCollectionUIManager charaCltUI; // 캐릭터 카드콜레션 UI 매니저
+    [HideInInspector] public RebirthUIManager rebirthUI; // 환생 UI 매니저
+    [HideInInspector] public MagicCoreUIManager magicCoreUI; // 마력 코어 UI 매니저
+    [HideInInspector] public MonolithUIManager monolithUI; // 고대 비석 UI 매니저
 
     void Awake()
     {
@@ -48,6 +51,15 @@ public class UI : MonoBehaviour
         towerUpgUI = GameObject.Find("TowerUpgradeUIManager").GetComponent<TowerUpgradeUIManager>();
         charaUpgUI = GameObject.Find("CharaUpgradeUIManager").GetComponent<CharaUpgradeUIManager>();
         charaCltUI = GameObject.Find("CharaCollectionUIManager").GetComponent<CharaCollectionUIManager>();
+
+        GameObject rbObj = GameObject.Find("RebirthUIManager");
+        if (rbObj != null) rebirthUI = rbObj.GetComponent<RebirthUIManager>();
+
+        GameObject mcObj = GameObject.Find("MagicCoreUIManager");
+        if (mcObj != null) magicCoreUI = mcObj.GetComponent<MagicCoreUIManager>();
+
+        GameObject moObj = GameObject.Find("MonolithUIManager");
+        if (moObj != null) monolithUI = moObj.GetComponent<MonolithUIManager>();
     }
 
     void Start()
@@ -83,6 +95,32 @@ public class UI : MonoBehaviour
     public void OnClickCollectionBtn()
     {
         charaCltUI.ShowPanel();
+    }
+    /// <summary>
+    /// 햄버거 메뉴 > 환생 버튼 클릭
+    /// </summary>
+    public void OnClickRebirthBtn()
+    {
+        menuPanel.SetActive(false);
+        if (rebirthUI != null)
+            rebirthUI.ShowPanel();
+    }
+    /// <summary>
+    /// 좌상단 마력 코어 HUD 패널 클릭
+    /// </summary>
+    public void OnClickMagicCoreHudBtn()
+    {
+        if (magicCoreUI != null)
+            magicCoreUI.ShowPanel();
+    }
+    /// <summary>
+    /// 햄버거 메뉴 > 고대 비석 버튼 클릭
+    /// </summary>
+    public void OnClickMonolithBtn()
+    {
+        menuPanel.SetActive(false);
+        if (monolithUI != null)
+            monolithUI.ShowPanel();
     }
     public void OnClickGameoverPopUpScreen()
     {

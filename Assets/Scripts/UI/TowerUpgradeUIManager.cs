@@ -445,6 +445,27 @@ public class TowerUpgradeUIManager : MonoBehaviour
     }
 
     /// <summary>
+    /// 환생 시 성벽 3종 강화 레벨만 1로 초기화하고 전체 UI 동기화 (성벽 진화 티어 및 슬롯 해금 유지)
+    /// </summary>
+    public void ResetRunUpgradesForRebirth()
+    {
+        upgradeHpLv = 1;
+        upgradeArmorLv = 1;
+        upgradeHealLv = 1;
+
+        if (DB._ != null && DB._.userTowerUpgData != null)
+        {
+            DB._.userTowerUpgData.upgradeHpLv = 1;
+            DB._.userTowerUpgData.upgradeArmorLv = 1;
+            DB._.userTowerUpgData.upgradeHealLv = 1;
+        }
+
+        UpdatePlaceUI();
+        UpdateUpgradeUI();
+        UpdateWallEvolutionUI();
+    }
+
+    /// <summary>
     /// 배수 강화 토글 버튼 비주얼 갱신 (선택된 버튼 골드, 나머지 다크)
     /// </summary>
     public void UpdateMultiModeUI()

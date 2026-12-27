@@ -70,12 +70,24 @@ public class DB : MonoBehaviour
 
     [Header("메타 재화 (영구 유지)")]
     public int rebirthStone;  // 환생석
+    public int rebirthCnt;    // 누적 환생 횟수
     public int fastLightning; // 쾌속의 번개
     public int bossToken;     // 보스 토큰
     public int omniShard;     // 만능 조각
 
-    public UserTowerUpgData userTowerUpgData; // 유저 타워 데이터
-    public UserCharaData[] userCharaDataArr; // 유저 캐릭터 데이터 배열
+    [Header("마력 코어 보유 수량 (0:일반 ~ 4:신화, 5등급)")]
+    public int[] magicCoreCntArr = new int[5];
+
+    [Header("고대 비석 27노드 레벨 (파괴 9 · 수호 8 · 탐욕 10, 영구 유지)")]
+    public int[] monolithLvArr = new int[MonolithTreeData.TOTAL_NODE_CNT];
+
+    [Header("유물 40종 보유 및 강화 데이터 (영구 유지)")]
+    public UserRelicData[] userRelicArr = new UserRelicData[RelicData.TOTAL_RELIC_CNT];
+
+    [Header("유저 타워 데이터")]
+    public UserTowerUpgData userTowerUpgData;
+    [Header("유저 캐릭터 데이터")]
+    public UserCharaData[] userCharaDataArr;
 
     void Awake()
     {
@@ -87,6 +99,25 @@ public class DB : MonoBehaviour
 
         stage = 1;
         maxReachedStage = 1;
+        rebirthStone = 1000; // 테스트용 초기 환생석 (실제 서비스 시 0으로 초기화)
+        if (magicCoreCntArr == null || magicCoreCntArr.Length != 5)
+            magicCoreCntArr = new int[5];
+        if (monolithLvArr == null || monolithLvArr.Length != MonolithTreeData.TOTAL_NODE_CNT)
+            monolithLvArr = new int[MonolithTreeData.TOTAL_NODE_CNT];
+        // 초기 테스트 확인용 샘플 코어 (실제 서비스 시 0으로 초기화)
+        magicCoreCntArr[0] = 5;
+        magicCoreCntArr[1] = 2;
+        magicCoreCntArr[2] = 1;
+
+        // 유물 40종 초기화 (테스트 확인용 샘플 유물 4종 기본 보유)
+        if (userRelicArr == null || userRelicArr.Length != RelicData.TOTAL_RELIC_CNT)
+            userRelicArr = new UserRelicData[RelicData.TOTAL_RELIC_CNT];
+        for (int i = 0; i < userRelicArr.Length; i++)
+            if (userRelicArr[i] == null) userRelicArr[i] = new UserRelicData(0, 0);
+        userRelicArr[0]  = new UserRelicData(2, 4); // 일반: 가시 나무 방패
+        userRelicArr[11] = new UserRelicData(1, 3); // 희귀: 황금 오리 인형 (강화 가능)
+        userRelicArr[22] = new UserRelicData(1, 2); // 영웅: 자수정 룬 대검
+        userRelicArr[32] = new UserRelicData(2, 5); // 전설: 성광의 대검 (강화 가능)
 
         // 타워 업그레이드 데이터 로드 (3x3 총 9슬롯, 0번 중앙만 기본 오픈)
         userTowerUpgData = new UserTowerUpgData(
@@ -128,6 +159,146 @@ public class DB : MonoBehaviour
     {
         if (reachedStage > maxReachedStage)
             maxReachedStage = reachedStage;
+    }
+
+    /// <summary>
+    /// 특정 등급 마력 코어 수량 증감 (0:일반 ~ 4:신화)
+    /// </summary>
+    public void AddMagicCore(int gradeIdx, int delta)
+    {
+        if (magicCoreCntArr == null || magicCoreCntArr.Length != 5)
+            magicCoreCntArr = new int[5];
+        if (gradeIdx < 0 || gradeIdx >= magicCoreCntArr.Length)
+            return;
+
+        magicCoreCntArr[gradeIdx] = Mathf.Max(0, magicCoreCntArr[gradeIdx] + delta);
+    }
+
+    /// <summary>
+    /// 보유 중인 전체 마력 코어 총 개수 반환
+    /// </summary>
+    public int GetTotalMagicCoreCnt()
+    {
+        if (magicCoreCntArr == null) return 0;
+        int total = 0;
+        for (int i = 0; i < magicCoreCntArr.Length; i++)
+            total += Mathf.Max(0, magicCoreCntArr[i]);
+        return total;
+    }
+
+    /// <summary>
+    /// 비석 특정 노드 레벨 반환
+    /// </summary>
+    public int GetMonolithLv(int nodeIdx)
+    {
+        if (monolithLvArr == null || nodeIdx < 0 || nodeIdx >= monolithLvArr.Length)
+            return 0;
+        return monolithLvArr[nodeIdx];
+    }
+
+    /// <summary>
+    /// 비석 특정 노드 레벨 설정
+    /// </summary>
+    public void SetMonolithLv(int nodeIdx, int lv)
+    {
+        if (monolithLvArr == null || monolithLvArr.Length != MonolithTreeData.TOTAL_NODE_CNT)
+            monolithLvArr = new int[MonolithTreeData.TOTAL_NODE_CNT];
+        if (nodeIdx < 0 || nodeIdx >= monolithLvArr.Length) return;
+        monolithLvArr[nodeIdx] = Mathf.Max(0, lv);
+    }
+
+    /// <summary>
+    /// 비석 전체 노드 누적 강화 레벨 합계 반환
+    /// </summary>
+    public int GetTotalMonolithLv()
+    {
+        if (monolithLvArr == null) return 0;
+        int sum = 0;
+        for (int i = 0; i < monolithLvArr.Length; i++)
+            sum += monolithLvArr[i];
+        return sum;
+    }
+
+    /// <summary>
+    /// 비석 전체 노드 레벨 0으로 초기화
+    /// </summary>
+    public void ResetMonolithLevels()
+    {
+        if (monolithLvArr == null || monolithLvArr.Length != MonolithTreeData.TOTAL_NODE_CNT)
+            monolithLvArr = new int[MonolithTreeData.TOTAL_NODE_CNT];
+        for (int i = 0; i < monolithLvArr.Length; i++)
+            monolithLvArr[i] = 0;
+    }
+
+    /// <summary>
+    /// 특정 ID의 유저 유물 데이터 반환
+    /// </summary>
+    public UserRelicData GetUserRelic(int relicId)
+    {
+        if (userRelicArr == null || relicId < 0 || relicId >= userRelicArr.Length)
+            return null;
+        if (userRelicArr[relicId] == null)
+            userRelicArr[relicId] = new UserRelicData(0, 0);
+        return userRelicArr[relicId];
+    }
+
+    /// <summary>
+    /// 유물 획득 또는 중복 조각 지급 (최초 획득 시 Lv.1 자동 해금, 신규 획득 여부 반환)
+    /// </summary>
+    public bool GrantRelic(int relicId, int shardAmount = 1)
+    {
+        UserRelicData data = GetUserRelic(relicId);
+        if (data == null) return false;
+
+        if (!data.IsOwned)
+        {
+            data.lv = 1;
+            data.shardCnt += Mathf.Max(0, shardAmount - 1);
+            return true; // NEW 유물 최초 획득
+        }
+
+        data.shardCnt += Mathf.Max(1, shardAmount);
+        return false;
+    }
+
+    /// <summary>
+    /// 현재 보유 중인 고유 유물 개수 반환 (0~40)
+    /// </summary>
+    public int GetOwnedRelicCount()
+    {
+        if (userRelicArr == null) return 0;
+        int cnt = 0;
+        for (int i = 0; i < userRelicArr.Length; i++)
+            if (userRelicArr[i] != null && userRelicArr[i].IsOwned) cnt++;
+        return cnt;
+    }
+
+    /// <summary>
+    /// 환생 시 회차 데이터만 초기화 (성벽 티어·영웅 등급/카드·메타 재화·타겟팅은 영구 유지)
+    /// </summary>
+    public void ResetRunDataForRebirth(int startStage = 1)
+    {
+        stage = Mathf.Max(1, startStage);
+
+        // 성벽 강화 Lv 초기화 (wallTier 및 슬롯 해금 상태는 영구 유지)
+        if (userTowerUpgData != null)
+        {
+            userTowerUpgData.upgradeHpLv = 1;
+            userTowerUpgData.upgradeArmorLv = 1;
+            userTowerUpgData.upgradeHealLv = 1;
+        }
+
+        // 영웅 인게임 스킬 Lv만 초기화 (grade, cardCnt, place, targetMode는 영구 유지)
+        if (userCharaDataArr != null)
+        {
+            for (int i = 0; i < userCharaDataArr.Length; i++)
+            {
+                if (userCharaDataArr[i] == null || userCharaDataArr[i].skillLvArr == null)
+                    continue;
+                for (int s = 0; s < userCharaDataArr[i].skillLvArr.Length; s++)
+                    userCharaDataArr[i].skillLvArr[s] = (s == 0) ? 1 : 0;
+            }
+        }
     }
 #endregion
 }

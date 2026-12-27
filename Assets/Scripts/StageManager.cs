@@ -149,12 +149,27 @@ public class StageManager : MonoBehaviour
         wave = Mathf.Clamp(targetWave, 1, MAX_WAVE);
         mapType = (MAP_TYPE)((stage - 1) % (int)MAP_TYPE.MAX);
 
+        if (DB._ != null)
+        {
+            DB._.stage = stage;
+            DB._.UpdateMaxStage(stage);
+        }
+
         waveTime = 0f;
         statUpdateTimer = 0f;
         lastDisplayedSec = -1;
         waveState = (wave >= MAX_WAVE) ? WAVE_STATE.BOSS_FIGHT : WAVE_STATE.NORMAL;
 
         OnWaveEntered(isRestart);
+    }
+
+    /// <summary>
+    /// 환생 실행 시 필드 적 정리 후 시작 스테이지(기본 1스테이지) 1웨이브로 즉시 복귀
+    /// </summary>
+    public void ResetForRebirth(int startStage = 1)
+    {
+        GM._.emm.ClearAllEnemies();
+        EnterStage(Mathf.Max(1, startStage), 1, isRestart: true);
     }
 
     /// <summary>

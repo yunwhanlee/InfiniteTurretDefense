@@ -17,6 +17,9 @@ public class CharaCollectionUIManager : MonoBehaviour
     public Sprite tabActiveSpr;
     public Sprite tabInactiveSpr;
     public GameObject heroCardScrollObj; // 0번 탭 콘텐츠 (영웅 카드 목록)
+    public GameObject relicTabContentObj; // 2번 탭 콘텐츠 (유물 도감 40종)
+    public RelicCollectionUI relicUI;     // 유물 도감 탭 UI 컨트롤러
+    public TMPro.TextMeshProUGUI relicTabCountTxt; // 좌측 유물 탭 N/40 텍스트
 
     [Header("캐릭터 카드 배열 ※캐릭터 추가시 여기에 카드도 추가")]
     public CharaCard[] charaCardArr;
@@ -52,8 +55,8 @@ public class CharaCollectionUIManager : MonoBehaviour
 
         if (next == TAB_IDX.CHARA_LINK)
             Util._.ShowUnderBarMessage("캐릭터 링크 시너지 화면 준비 중입니다.");
-        else if (next == TAB_IDX.RELIC)
-            Util._.ShowUnderBarMessage("유물 도감(0/40)은 유물 리소스 완성 후 연동됩니다.");
+        else if (next == TAB_IDX.RELIC && relicUI != null)
+            relicUI.UpdateUI();
     }
 
     /// <summary>
@@ -146,10 +149,12 @@ public class CharaCollectionUIManager : MonoBehaviour
 
         if (heroCardScrollObj != null)
             heroCardScrollObj.SetActive(curTab == TAB_IDX.HERO_CARD);
+        if (relicTabContentObj != null)
+            relicTabContentObj.SetActive(curTab == TAB_IDX.RELIC);
     }
 
     /// <summary>
-    /// 캐릭터 콜렉션 카드 UI 업데이트
+    /// 캐릭터 콜렉션 카드 및 유물 도감 카운트 UI 업데이트
     /// </summary>
     public void UpdateUI()
     {
@@ -157,6 +162,10 @@ public class CharaCollectionUIManager : MonoBehaviour
         {
             charaCardArr[i].UpdateUI();
         }
+        if (relicTabCountTxt != null && DB._ != null)
+            relicTabCountTxt.text = $"{DB._.GetOwnedRelicCount()}/{RelicData.TOTAL_RELIC_CNT}";
+        if (relicUI != null && curTab == TAB_IDX.RELIC)
+            relicUI.UpdateUI();
     }
 
     /// <summary>
