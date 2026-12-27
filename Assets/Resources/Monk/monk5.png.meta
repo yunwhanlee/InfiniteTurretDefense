@@ -1,70 +1,31 @@
 fileFormatVersion: 2
-guid: 075fa4685cb81534b9b9429c84ca66e3
+guid: 37b4a7d67ca9f1547836ada988d5d6c3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 10153333323368704
-    second: monk_tier2_192x192_0
+      213: -8723542083008065382
+    second: monk_tier5_192x192_0
   - first:
-      213: 226566393171805
-    second: monk_tier2_192x192_1
+      213: 6886100874345261039
+    second: monk_tier5_192x192_1
   - first:
-      213: -5635728297225574118
-    second: monk_tier2_192x192_2
+      213: 4893013116540076837
+    second: monk_tier5_192x192_2
   - first:
-      213: -3466798758013696174
-    second: monk_tier2_192x192_3
+      213: -6898667643249634355
+    second: monk_tier5_192x192_3
   - first:
-      213: -8031731175425049233
-    second: monk_tier2_192x192_4
+      213: 4819928941406121602
+    second: monk_tier5_192x192_4
   - first:
-      213: 7045614583426994881
-    second: monk_tier2_192x192_5
+      213: 4495941214854879628
+    second: monk_tier5_192x192_5
   - first:
-      213: -9160147410030328108
-    second: monk_tier2_192x192_6
+      213: 6072369993187130061
+    second: monk_tier5_192x192_6
   - first:
-      213: -3084301869177177630
-    second: monk_tier2_192x192_7
-  - first:
-      213: 8695196159196805506
-    second: monk_tier2_192x192_8
-  - first:
-      213: -1040104524471013346
-    second: monk_tier2_192x192_9
-  - first:
-      213: 5376476320301832420
-    second: monk_tier2_192x192_10
-  - first:
-      213: 6024968942758406831
-    second: monk_tier2_192x192_11
-  - first:
-      213: -315645994313916941
-    second: monk_tier2_192x192_12
-  - first:
-      213: 5882702435383391178
-    second: monk_tier2_192x192_13
-  - first:
-      213: 3276424772897926621
-    second: monk_tier2_192x192_14
-  - first:
-      213: 4587376629868347408
-    second: monk_tier2_192x192_15
-  - first:
-      213: 6236202397685729881
-    second: monk_tier2_192x192_16
-  - first:
-      213: 5432687673282228905
-    second: monk_tier2_192x192_17
-  - first:
-      213: -3515208752633755563
-    second: monk_tier2_192x192_18
-  - first:
-      213: -1938744672525789543
-    second: monk_tier2_192x192_19
-  - first:
-      213: 2603145943165522883
-    second: monk_tier2_192x192_20
+      213: 2721063465050129584
+    second: monk_tier5_192x192_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -111,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 26
+  spritePixelsToUnits: 28
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -173,7 +134,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: monk_tier2_192x192_0
+      name: monk_tier5_192x192_0
       rect:
         serializedVersion: 2
         x: 0
@@ -188,14 +149,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 00986022762142000800000000000000
-      internalID: 10153333323368704
+      spriteID: a90122fd1b0cfe680800000000000000
+      internalID: -8723542083008065382
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: monk_tier2_192x192_1
+      name: monk_tier5_192x192_1
       rect:
         serializedVersion: 2
         x: 64
@@ -210,14 +171,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d5f02699f0ec00000800000000000000
-      internalID: 226566393171805
+      spriteID: fe72bd6d248509f50800000000000000
+      internalID: 6886100874345261039
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: monk_tier2_192x192_2
+      name: monk_tier5_192x192_2
       rect:
         serializedVersion: 2
         x: 0
@@ -232,14 +193,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a19a04919fed9c1b0800000000000000
-      internalID: -5635728297225574118
+      spriteID: 523c2b4518977e340800000000000000
+      internalID: 4893013116540076837
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: monk_tier2_192x192_3
+      name: monk_tier5_192x192_3
       rect:
         serializedVersion: 2
         x: 64
@@ -254,14 +215,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 25704d0c5e473efc0800000000000000
-      internalID: -3466798758013696174
+      spriteID: dc3df9444520340a0800000000000000
+      internalID: -6898667643249634355
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: monk_tier2_192x192_4
+      name: monk_tier5_192x192_4
       rect:
         serializedVersion: 2
         x: 128
@@ -276,14 +237,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f6dfb55cc0f898090800000000000000
-      internalID: -8031731175425049233
+      spriteID: 28ee22bc5d3d3e240800000000000000
+      internalID: 4819928941406121602
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: monk_tier2_192x192_5
+      name: monk_tier5_192x192_5
       rect:
         serializedVersion: 2
         x: 0
@@ -298,14 +259,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1c25a75622d07c160800000000000000
-      internalID: 7045614583426994881
+      spriteID: c899672e6bac46e30800000000000000
+      internalID: 4495941214854879628
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: monk_tier2_192x192_6
+      name: monk_tier5_192x192_6
       rect:
         serializedVersion: 2
         x: 64
@@ -320,14 +281,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4d68dee867e90e080800000000000000
-      internalID: -9160147410030328108
+      spriteID: dcaf8a40654654450800000000000000
+      internalID: 6072369993187130061
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: monk_tier2_192x192_7
+      name: monk_tier5_192x192_7
       rect:
         serializedVersion: 2
         x: 128
@@ -342,8 +303,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2e9fe939acb5235d0800000000000000
-      internalID: -3084301869177177630
+      spriteID: 0b44b9dfdc823c520800000000000000
+      internalID: 2721063465050129584
       vertices: []
       indices: 
       edges: []
@@ -352,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: cc2c75bf84eee144cab67ab2b7f440da
+    spriteID: b663291e31dec81458209be7278306d6
     internalID: 0
     vertices: []
     indices: 
@@ -364,14 +325,14 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      monk_tier2_192x192_0: 10153333323368704
-      monk_tier2_192x192_1: 226566393171805
-      monk_tier2_192x192_2: -5635728297225574118
-      monk_tier2_192x192_3: -3466798758013696174
-      monk_tier2_192x192_4: -8031731175425049233
-      monk_tier2_192x192_5: 7045614583426994881
-      monk_tier2_192x192_6: -9160147410030328108
-      monk_tier2_192x192_7: -3084301869177177630
+      monk_tier5_192x192_0: -8723542083008065382
+      monk_tier5_192x192_1: 6886100874345261039
+      monk_tier5_192x192_2: 4893013116540076837
+      monk_tier5_192x192_3: -6898667643249634355
+      monk_tier5_192x192_4: 4819928941406121602
+      monk_tier5_192x192_5: 4495941214854879628
+      monk_tier5_192x192_6: 6072369993187130061
+      monk_tier5_192x192_7: 2721063465050129584
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

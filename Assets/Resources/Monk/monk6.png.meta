@@ -1,31 +1,31 @@
 fileFormatVersion: 2
-guid: cacec7f68715526449de2fe60c1351d9
+guid: f187f8744580847439bae779bece44f8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3034703824514909139
-    second: Engineer2_sheet_0
+      213: -8332468236636113096
+    second: monk_tier6_192x192_0
   - first:
-      213: -6924329614398297923
-    second: Engineer2_sheet_1
+      213: 4664183704898950641
+    second: monk_tier6_192x192_1
   - first:
-      213: -4720629502109050492
-    second: Engineer2_sheet_2
+      213: 8994047560854522344
+    second: monk_tier6_192x192_2
   - first:
-      213: -2640943847992990249
-    second: Engineer2_sheet_3
+      213: -8510298555704906902
+    second: monk_tier6_192x192_3
   - first:
-      213: 5389663818776557055
-    second: Engineer2_sheet_4
+      213: -1037564470939969247
+    second: monk_tier6_192x192_4
   - first:
-      213: 3100256161398207575
-    second: Engineer2_sheet_5
+      213: -5429003310257690053
+    second: monk_tier6_192x192_5
   - first:
-      213: -3999196734771635701
-    second: Engineer2_sheet_6
+      213: -2717842243291910251
+    second: monk_tier6_192x192_6
   - first:
-      213: -661437495309306590
-    second: Engineer2_sheet_7
+      213: -173052574866245284
+    second: monk_tier6_192x192_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 26
+  spritePixelsToUnits: 28
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,7 +93,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 256
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 4
     textureCompression: 1
@@ -130,24 +130,11 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 256
-    resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Idle1
+      name: monk_tier6_192x192_0
       rect:
         serializedVersion: 2
         x: 0
@@ -155,21 +142,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d2cf44d33f092e5d0800000000000000
-      internalID: -3034703824514909139
+      spriteID: 837341d39402d5c80800000000000000
+      internalID: -8332468236636113096
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Idle2
+      name: monk_tier6_192x192_1
       rect:
         serializedVersion: 2
         x: 64
@@ -177,21 +164,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: db8621207e6d7ef90800000000000000
-      internalID: -6924329614398297923
+      spriteID: 1f5daa12e528ab040800000000000000
+      internalID: 4664183704898950641
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jump1
+      name: monk_tier6_192x192_2
       rect:
         serializedVersion: 2
         x: 0
@@ -199,21 +186,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4899f829a74fc7eb0800000000000000
-      internalID: -4720629502109050492
+      spriteID: 8e9c3b5aa9641dc70800000000000000
+      internalID: 8994047560854522344
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jump2
+      name: monk_tier6_192x192_3
       rect:
         serializedVersion: 2
         x: 64
@@ -221,21 +208,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7d5ef94009b795bd0800000000000000
-      internalID: -2640943847992990249
+      spriteID: a6b60b69d8855e980800000000000000
+      internalID: -8510298555704906902
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jump3
+      name: monk_tier6_192x192_4
       rect:
         serializedVersion: 2
         x: 128
@@ -243,21 +230,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ff5b3f000beebca40800000000000000
-      internalID: 5389663818776557055
+      spriteID: 1299e066c94d991f0800000000000000
+      internalID: -1037564470939969247
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fire1
+      name: monk_tier6_192x192_5
       rect:
         serializedVersion: 2
         x: 0
@@ -265,21 +252,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7543bdc8d82560b20800000000000000
-      internalID: 3100256161398207575
+      spriteID: b3aabafd04e48a4b0800000000000000
+      internalID: -5429003310257690053
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fire2
+      name: monk_tier6_192x192_6
       rect:
         serializedVersion: 2
         x: 64
@@ -287,15 +274,37 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b0ad80522cfff78c0800000000000000
-      internalID: -3999196734771635701
+      spriteID: 59fe80521e8484ad0800000000000000
+      internalID: -2717842243291910251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_tier6_192x192_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5971ab9991399df0800000000000000
+      internalID: -173052574866245284
       vertices: []
       indices: 
       edges: []
@@ -304,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 436b004fbfa2858469536a5c06443bf6
+    spriteID: 9bbf446dd82b074479687a15184265a9
     internalID: 0
     vertices: []
     indices: 
@@ -314,15 +323,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.125},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Fire1: 3100256161398207575
-      Fire2: -3999196734771635701
-      Idle1: -3034703824514909139
-      Idle2: -6924329614398297923
-      Jump1: -4720629502109050492
-      Jump2: -2640943847992990249
-      Jump3: 5389663818776557055
+      monk_tier6_192x192_0: -8332468236636113096
+      monk_tier6_192x192_1: 4664183704898950641
+      monk_tier6_192x192_2: 8994047560854522344
+      monk_tier6_192x192_3: -8510298555704906902
+      monk_tier6_192x192_4: -1037564470939969247
+      monk_tier6_192x192_5: -5429003310257690053
+      monk_tier6_192x192_6: -2717842243291910251
+      monk_tier6_192x192_7: -173052574866245284
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

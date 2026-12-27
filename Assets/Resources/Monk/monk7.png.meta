@@ -1,31 +1,31 @@
 fileFormatVersion: 2
-guid: 3d6466b078fd0f349a03e68e02961d66
+guid: 3d0d42e17f46acf45a81a4787036d3fc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6451771748863001407
-    second: Magician7_0
+      213: 1138452706312859259
+    second: monk_tier7_192x192_0
   - first:
-      213: -748372317770857216
-    second: Magician7_1
+      213: 5604795185510890061
+    second: monk_tier7_192x192_1
   - first:
-      213: 88222012493774233
-    second: Magician7_2
+      213: -3866374840285024282
+    second: monk_tier7_192x192_2
   - first:
-      213: 1702464321835772840
-    second: Magician7_3
+      213: -3114668389761385279
+    second: monk_tier7_192x192_3
   - first:
-      213: -4984877008971749612
-    second: Magician7_4
+      213: 3863801160545928100
+    second: monk_tier7_192x192_4
   - first:
-      213: 8752905002869483340
-    second: Magician7_5
+      213: -2381310280250629561
+    second: monk_tier7_192x192_5
   - first:
-      213: -4504610367835103622
-    second: Magician7_6
+      213: -2211254309907365325
+    second: monk_tier7_192x192_6
   - first:
-      213: -4109877609607440673
-    second: Magician7_7
+      213: -7931462073784991073
+    second: monk_tier7_192x192_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 26
+  spritePixelsToUnits: 28
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,7 +93,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 256
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 4
     textureCompression: 1
@@ -130,24 +130,11 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 256
-    resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Magician7_0
+      name: monk_tier7_192x192_0
       rect:
         serializedVersion: 2
         x: 0
@@ -155,21 +142,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1ccbe1107c3b676a0800000000000000
-      internalID: -6451771748863001407
+      spriteID: b7e2c5164b89ccf00800000000000000
+      internalID: 1138452706312859259
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Magician7_1
+      name: monk_tier7_192x192_1
       rect:
         serializedVersion: 2
         x: 64
@@ -177,43 +164,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 005488f875f3d95f0800000000000000
-      internalID: -748372317770857216
+      spriteID: d4a3237968b38cd40800000000000000
+      internalID: 5604795185510890061
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Magician7_2
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.125}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 99dbf04f37d693100800000000000000
-      internalID: 88222012493774233
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Magician7_3
+      name: monk_tier7_192x192_2
       rect:
         serializedVersion: 2
         x: 0
@@ -221,21 +186,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8ab2cc9d74e50a710800000000000000
-      internalID: 1702464321835772840
+      spriteID: 6efad445190e75ac0800000000000000
+      internalID: -3866374840285024282
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Magician7_4
+      name: monk_tier7_192x192_3
       rect:
         serializedVersion: 2
         x: 64
@@ -243,21 +208,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4172a3775c822dab0800000000000000
-      internalID: -4984877008971749612
+      spriteID: 1cc722b0a9976c4d0800000000000000
+      internalID: -3114668389761385279
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Magician7_5
+      name: monk_tier7_192x192_4
       rect:
         serializedVersion: 2
         x: 128
@@ -265,21 +230,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c4766c8a9b0987970800000000000000
-      internalID: 8752905002869483340
+      spriteID: 4a305192faafe9530800000000000000
+      internalID: 3863801160545928100
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Magician7_6
+      name: monk_tier7_192x192_5
       rect:
         serializedVersion: 2
         x: 0
@@ -287,21 +252,21 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a7e95a5acb86c71c0800000000000000
-      internalID: -4504610367835103622
+      spriteID: 742eca5bae2e3fed0800000000000000
+      internalID: -2381310280250629561
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Magician7_7
+      name: monk_tier7_192x192_6
       rect:
         serializedVersion: 2
         x: 64
@@ -309,15 +274,37 @@ TextureImporter:
         width: 64
         height: 64
       alignment: 9
-      pivot: {x: 0.5, y: 0.125}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fd65401d618c6f6c0800000000000000
-      internalID: -4109877609607440673
+      spriteID: 3328bedbbeb0051e0800000000000000
+      internalID: -2211254309907365325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: monk_tier7_192x192_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92009e3449cde190800000000000000
+      internalID: -7931462073784991073
       vertices: []
       indices: 
       edges: []
@@ -326,7 +313,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: d000cc218cd96ec41b7e7d911cbf6240
+    spriteID: e2fa81432187ec944ab8e124669703ef
     internalID: 0
     vertices: []
     indices: 
@@ -336,16 +323,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.125},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.10000000149011612},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Magician7_0: -6451771748863001407
-      Magician7_1: -748372317770857216
-      Magician7_2: 88222012493774233
-      Magician7_3: 1702464321835772840
-      Magician7_4: -4984877008971749612
-      Magician7_5: 8752905002869483340
-      Magician7_6: -4504610367835103622
-      Magician7_7: -4109877609607440673
+      monk_tier7_192x192_0: 1138452706312859259
+      monk_tier7_192x192_1: 5604795185510890061
+      monk_tier7_192x192_2: -3866374840285024282
+      monk_tier7_192x192_3: -3114668389761385279
+      monk_tier7_192x192_4: 3863801160545928100
+      monk_tier7_192x192_5: -2381310280250629561
+      monk_tier7_192x192_6: -2211254309907365325
+      monk_tier7_192x192_7: -7931462073784991073
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
