@@ -51,6 +51,9 @@ public class StageManager : MonoBehaviour
     public Image[] waveIconArr;                 // 웨이브 아이콘 1~10 (인덱스 9가 보스)
     public Sprite[] waveIconSprArr;             // 웨이브 아이콘 스프라이트 배열 : [0] OFF, [1] ON, [2] BOSS
 
+    [Header("스테이지 타일맵")]
+    public GameObject[] stageTileMapArr;        // 스테이지 타일맵
+
     [Header("스테이지1. 몬스터 스프라이트 에셋")]
     public SpriteLibraryAsset[] stage1_MonsterSprLibAstArr;
 
