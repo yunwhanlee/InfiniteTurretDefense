@@ -1,31 +1,28 @@
 fileFormatVersion: 2
-guid: d617d9fdd035a33448ae836a8848c4ab
+guid: 454bcb93f6aabb34daef54ab388ee351
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4900309501715832704
-    second: NinzaWeaponAsset_0
+      213: -6800805182838375309
+    second: MagicianOrbSheet_0
   - first:
-      213: 1995766835732996838
-    second: NinzaWeaponAsset_1
+      213: 587332849348670549
+    second: MagicianOrbSheet_1
   - first:
-      213: -5411897672707758285
-    second: NinzaWeaponAsset_2
+      213: -3967276577546628729
+    second: MagicianOrbSheet_2
   - first:
-      213: 2379494182067704086
-    second: NinzaWeaponAsset_3
+      213: -6642467260304522913
+    second: MagicianOrbSheet_3
   - first:
-      213: -7362888197062665486
-    second: NinzaWeaponAsset_4
+      213: -1101562550863014556
+    second: MagicianOrbSheet_4
   - first:
-      213: -9074250713814175723
-    second: NinzaWeaponAsset_5
+      213: 1345035719512335259
+    second: MagicianOrbSheet_5
   - first:
-      213: 9026024859737574785
-    second: NinzaWeaponAsset_6
-  - first:
-      213: -7218261417890325734
-    second: NinzaWeaponAsset_7
+      213: 3065947726962382166
+    second: MagicianOrbSheet_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -72,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 60
+  spritePixelsToUnits: 52
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -93,10 +90,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 256
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 4
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -130,194 +127,181 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 256
-    resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: NinzaWeaponAsset_0
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5075, y: 0.5075}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 08f5e336785610440800000000000000
-      internalID: 4900309501715832704
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NinzaWeaponAsset_1
-      rect:
-        serializedVersion: 2
-        x: 64
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.4925, y: 0.5075}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6e2ee52fc5362bb10800000000000000
-      internalID: 1995766835732996838
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NinzaWeaponAsset_2
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 128
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5, y: 0.5075}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 337ad797db315e4b0800000000000000
-      internalID: -5411897672707758285
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NinzaWeaponAsset_3
+      name: MagicianOrbSheet_0
       rect:
         serializedVersion: 2
         x: 0
         y: 64
-        width: 64
-        height: 64
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 611114bf959a50120800000000000000
-      internalID: 2379494182067704086
+      spriteID: 237f1cdd68072b643a9e9b6024a755c0
+      internalID: -6800805182838375309
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NinzaWeaponAsset_4
+      name: MagicianOrbSheet_1
       rect:
         serializedVersion: 2
-        x: 64
+        x: 32
         y: 64
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5075, y: 0.5075}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2fad92de134c1d990800000000000000
-      internalID: -7362888197062665486
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: NinzaWeaponAsset_5
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 64
-        width: 64
-        height: 64
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5107540ad09c11280800000000000000
-      internalID: -9074250713814175723
+      spriteID: 8df9a346200585a41b22f941aebd5de3
+      internalID: 587332849348670549
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NinzaWeaponAsset_6
+      name: MagicianOrbSheet_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daf8d76d5809ab545b7ae45d0fa20925
+      internalID: -3967276577546628729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicianOrbSheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9805ec4a79636e8469a4932d573dd74e
+      internalID: -6642467260304522913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicianOrbSheet_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45bceeb058143f740ac55f62f39936e0
+      internalID: -1101562550863014556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicianOrbSheet_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0251124c9527a4746a0a108fb7266f7d
+      internalID: 1345035719512335259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MagicianOrbSheet_6
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.492, y: 0.5071}
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 18dc08ab9c1e24d70800000000000000
-      internalID: 9026024859737574785
+      spriteID: 9d0abc02b9c3e4b479ae0d0a7fd40ff4
+      internalID: 3065947726962382166
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: NinzaWeaponAsset_7
+      name: MagicianOrbSheet_8
       rect:
         serializedVersion: 2
-        x: 64
+        x: 32
         y: 0
         width: 64
-        height: 64
-      alignment: 9
-      pivot: {x: 0.5076915, y: 0.492}
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a1b5db20c7593db90800000000000000
-      internalID: -7218261417890325734
+      spriteID: 23fee10e42f78144f8a4c03c654c2ac2
+      internalID: 987469907
       vertices: []
       indices: 
       edges: []
@@ -326,7 +310,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 70de947dc1594ee4da0e6c77f1d4b7cb
+    spriteID: 8ed7b3a3fef379c4488485ccc244300a
     internalID: 0
     vertices: []
     indices: 
@@ -336,16 +320,17 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      NinzaWeaponAsset_0: 4900309501715832704
-      NinzaWeaponAsset_1: 1995766835732996838
-      NinzaWeaponAsset_2: -5411897672707758285
-      NinzaWeaponAsset_3: 2379494182067704086
-      NinzaWeaponAsset_4: -7362888197062665486
-      NinzaWeaponAsset_5: -9074250713814175723
-      NinzaWeaponAsset_6: 9026024859737574785
-      NinzaWeaponAsset_7: -7218261417890325734
+      MagicianOrbSheet_0: -6800805182838375309
+      MagicianOrbSheet_1: 587332849348670549
+      MagicianOrbSheet_2: -3967276577546628729
+      MagicianOrbSheet_3: -6642467260304522913
+      MagicianOrbSheet_4: -1101562550863014556
+      MagicianOrbSheet_5: 1345035719512335259
+      MagicianOrbSheet_6: 3065947726962382166
+      MagicianOrbSheet_7: -648640083
+      MagicianOrbSheet_8: 987469907
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

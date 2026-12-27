@@ -31,7 +31,8 @@ public class MonolithUIManager : MonoBehaviour
     public Sprite tabActiveSpr;
     public Sprite tabInactiveSpr;
 
-    [Header("트리 영역 (연결선 풀 & 노드 슬롯 풀 10개)")]
+    [Header("트리 영역 (스크롤 뷰 · 연결선 풀 & 노드 슬롯 풀 10개)")]
+    public ScrollRect treeScrollRect;
     public RectTransform edgeContainer;
     public Image[] edgeImgPool;             // 최대 14개 연결선 풀
     public Button[] nodeBtnPool;            // 최대 10개 노드 슬롯 풀
@@ -104,6 +105,8 @@ public class MonolithUIManager : MonoBehaviour
             }
         }
         UpdateUI();
+        if (treeScrollRect != null)
+            treeScrollRect.verticalNormalizedPosition = 1f;
     }
 
     /// <summary>
@@ -114,6 +117,8 @@ public class MonolithUIManager : MonoBehaviour
         if (poolIdx < 0 || poolIdx >= curBranchNodeIndices.Count) return;
         selectedNodeIdx = curBranchNodeIndices[poolIdx];
         UpdateUI();
+        if (treeScrollRect != null)
+            treeScrollRect.verticalNormalizedPosition = 1f;
     }
 
     /// <summary>
@@ -202,6 +207,8 @@ public class MonolithUIManager : MonoBehaviour
         if (panelObj != null)
             panelObj.SetActive(true);
         UpdateUI();
+        if (treeScrollRect != null)
+            treeScrollRect.verticalNormalizedPosition = 1f;
     }
 
     /// <summary>
@@ -245,9 +252,9 @@ public class MonolithUIManager : MonoBehaviour
     /// </summary>
     private void RenderTreeGraph()
     {
-        // 트리 영역 좌표 테이블 (중앙 기준 X: -185 / 0 / +185, Y: 208 -> -176, 하단 여백 확보)
-        float[] colX = { -185f, 0f, 185f };
-        float[] rowY = { 208f, 112f, 16f, -80f, -176f };
+        // 3갈래(파괴/수호/탐욕) 공통 트리 좌표 (108x108 대형 노드, 가로 ±162, 세로 174px 여유 배치 — 글씨 겹침 0)
+        float[] colX = { -162f, 0f, 162f };
+        float[] rowY = { 366f, 192f, 18f, -156f, -330f };
 
         Dictionary<int, Vector2> posMap = new Dictionary<int, Vector2>();
 
@@ -336,7 +343,7 @@ public class MonolithUIManager : MonoBehaviour
 
                 RectTransform lrt = lineImg.rectTransform;
                 lrt.anchoredPosition = (a + b) * 0.5f;
-                lrt.sizeDelta = new Vector2(dist, 6f);
+                lrt.sizeDelta = new Vector2(dist, 7f);
                 lrt.localRotation = Quaternion.Euler(0f, 0f, angle);
 
                 bool lit = IsUnlocked(child, DB._.monolithLvArr);

@@ -1,28 +1,28 @@
 fileFormatVersion: 2
-guid: 97fea5047b075da429063a73389a8d63
+guid: 8ce02cf5de42b7b4fbd9cc9f97cabc16
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6771521017701282519
-    second: MissileAsset-sheet_0
+      213: 7343130690208261622
+    second: engineer_bullets_sheet_0
   - first:
-      213: 4753230134573123189
-    second: MissileAsset-sheet_1
+      213: -5112992288689701477
+    second: engineer_bullets_sheet_1
   - first:
-      213: 6067424347250962925
-    second: MissileAsset-sheet_2
+      213: -9100530843120135051
+    second: engineer_bullets_sheet_2
   - first:
-      213: -7021449385290666334
-    second: MissileAsset-sheet_3
+      213: 231174056901971466
+    second: engineer_bullets_sheet_3
   - first:
-      213: -2747814866030621267
-    second: MissileAsset-sheet_4
+      213: -7071921413578246525
+    second: engineer_bullets_sheet_4
   - first:
-      213: 6871440520522146861
-    second: MissileAsset-sheet_5
+      213: -5448108287315560110
+    second: engineer_bullets_sheet_5
   - first:
-      213: -4999330397807422549
-    second: MissileAsset-sheet_6
+      213: -8969270657883008422
+    second: engineer_bullets_sheet_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -69,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 80
+  spritePixelsToUnits: 52
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -90,10 +90,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 256
+    maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: 4
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -127,96 +127,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 256
-    resizeAlgorithm: 0
-    textureFormat: 4
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MissileAsset-sheet_0
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 128
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7d23d211d7649fd50800000000000000
-      internalID: 6771521017701282519
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MissileAsset-sheet_1
-      rect:
-        serializedVersion: 2
-        x: 64
-        y: 128
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 576c9eaaf9dd6f140800000000000000
-      internalID: 4753230134573123189
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MissileAsset-sheet_2
-      rect:
-        serializedVersion: 2
-        x: 128
-        y: 128
-        width: 64
-        height: 64
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: de133771c42d33450800000000000000
-      internalID: 6067424347250962925
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MissileAsset-sheet_3
+      name: engineer_bullets_sheet_0
       rect:
         serializedVersion: 2
         x: 0
         y: 64
-        width: 64
-        height: 64
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -225,20 +146,42 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2ae6d5d3cfcce8e90800000000000000
-      internalID: -7021449385290666334
+      spriteID: 6f5e129057a08e560800000000000000
+      internalID: 7343130690208261622
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MissileAsset-sheet_4
+      name: engineer_bullets_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9db65d6a900b09b0800000000000000
+      internalID: -5112992288689701477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engineer_bullets_sheet_2
       rect:
         serializedVersion: 2
         x: 64
         y: 64
-        width: 64
-        height: 64
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -247,20 +190,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dad05b910fccdd9d0800000000000000
-      internalID: -2747814866030621267
+      spriteID: 57496543a6b64b180800000000000000
+      internalID: -9100530843120135051
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MissileAsset-sheet_5
+      name: engineer_bullets_sheet_3
       rect:
         serializedVersion: 2
-        x: 128
-        y: 64
-        width: 64
-        height: 64
+        x: 0
+        y: 32
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -269,20 +212,64 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d24a2f83fb24c5f50800000000000000
-      internalID: 6871440520522146861
+      spriteID: a0e8de6749b453300800000000000000
+      internalID: 231174056901971466
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MissileAsset-sheet_6
+      name: engineer_bullets_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386b03861fc7bdd90800000000000000
+      internalID: -7071921413578246525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engineer_bullets_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259b1b4c06e6464b0800000000000000
+      internalID: -5448108287315560110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: engineer_bullets_sheet_6
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 64
-        height: 64
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -291,8 +278,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ba350e3ad7fce9ab0800000000000000
-      internalID: -4999330397807422549
+      spriteID: a529c8e9bdfb68380800000000000000
+      internalID: -8969270657883008422
       vertices: []
       indices: 
       edges: []
@@ -301,7 +288,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 9b5ba9041313e7a42b22f60e16962aea
+    spriteID: cd984ce6e09d8c946846d4ff0e3a38c7
     internalID: 0
     vertices: []
     indices: 
@@ -311,15 +298,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":3.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      MissileAsset-sheet_0: 6771521017701282519
-      MissileAsset-sheet_1: 4753230134573123189
-      MissileAsset-sheet_2: 6067424347250962925
-      MissileAsset-sheet_3: -7021449385290666334
-      MissileAsset-sheet_4: -2747814866030621267
-      MissileAsset-sheet_5: 6871440520522146861
-      MissileAsset-sheet_6: -4999330397807422549
+      engineer_bullets_sheet_0: 7343130690208261622
+      engineer_bullets_sheet_1: -5112992288689701477
+      engineer_bullets_sheet_2: -9100530843120135051
+      engineer_bullets_sheet_3: 231174056901971466
+      engineer_bullets_sheet_4: -7071921413578246525
+      engineer_bullets_sheet_5: -5448108287315560110
+      engineer_bullets_sheet_6: -8969270657883008422
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
